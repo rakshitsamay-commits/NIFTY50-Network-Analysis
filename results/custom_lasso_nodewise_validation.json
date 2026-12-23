@@ -1,0 +1,11 @@
+{
+  "setting": "one nodewise regression from Part A ER / diagonal-dominance, N=160, repetition 0",
+  "p": 40,
+  "N": 160,
+  "response_node_zero_based": 4,
+  "alpha": 0.1,
+  "max_abs_coefficient_difference": 8.99114116492683e-13,
+  "l2_coefficient_difference": 1.094242098451915e-12,
+  "custom_nonzero": 7,
+  "sklearn_nonzero": 7
+}

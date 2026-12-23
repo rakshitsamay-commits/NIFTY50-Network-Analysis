@@ -1,0 +1,2451 @@
+estimator,stock_i,stock_j,frequency,stable_80pct
+Graphical Lasso,ADANIENT,ADANIPORTS,1.0,True
+Graphical Lasso,ADANIENT,APOLLOHOSP,0.04,False
+Graphical Lasso,ADANIENT,ASIANPAINT,0.3,False
+Graphical Lasso,ADANIENT,AXISBANK,0.04,False
+Graphical Lasso,ADANIENT,BAJAJ-AUTO,0.13,False
+Graphical Lasso,ADANIENT,BAJAJFINSV,0.27,False
+Graphical Lasso,ADANIENT,BAJFINANCE,0.42,False
+Graphical Lasso,ADANIENT,BEL,0.32,False
+Graphical Lasso,ADANIENT,BHARTIARTL,0.03,False
+Graphical Lasso,ADANIENT,CIPLA,0.38,False
+Graphical Lasso,ADANIENT,COALINDIA,0.49,False
+Graphical Lasso,ADANIENT,DRREDDY,0.15,False
+Graphical Lasso,ADANIENT,EICHERMOT,0.22,False
+Graphical Lasso,ADANIENT,ETERNAL,0.62,False
+Graphical Lasso,ADANIENT,GRASIM,0.29,False
+Graphical Lasso,ADANIENT,HCLTECH,0.0,False
+Graphical Lasso,ADANIENT,HDFCBANK,0.19,False
+Graphical Lasso,ADANIENT,HDFCLIFE,0.04,False
+Graphical Lasso,ADANIENT,HEROMOTOCO,0.23,False
+Graphical Lasso,ADANIENT,HINDALCO,0.07,False
+Graphical Lasso,ADANIENT,HINDUNILVR,0.0,False
+Graphical Lasso,ADANIENT,ICICIBANK,0.02,False
+Graphical Lasso,ADANIENT,INDUSINDBK,0.35,False
+Graphical Lasso,ADANIENT,INFY,0.01,False
+Graphical Lasso,ADANIENT,ITC,0.12,False
+Graphical Lasso,ADANIENT,JIOFIN,0.89,True
+Graphical Lasso,ADANIENT,JSWSTEEL,0.15,False
+Graphical Lasso,ADANIENT,KOTAKBANK,0.03,False
+Graphical Lasso,ADANIENT,LT,0.17,False
+Graphical Lasso,ADANIENT,M&M,0.28,False
+Graphical Lasso,ADANIENT,MARUTI,0.3,False
+Graphical Lasso,ADANIENT,NESTLEIND,0.0,False
+Graphical Lasso,ADANIENT,NTPC,0.96,True
+Graphical Lasso,ADANIENT,ONGC,0.03,False
+Graphical Lasso,ADANIENT,POWERGRID,0.25,False
+Graphical Lasso,ADANIENT,RELIANCE,0.0,False
+Graphical Lasso,ADANIENT,SBILIFE,0.1,False
+Graphical Lasso,ADANIENT,SBIN,0.49,False
+Graphical Lasso,ADANIENT,SHRIRAMFIN,0.72,False
+Graphical Lasso,ADANIENT,SUNPHARMA,0.07,False
+Graphical Lasso,ADANIENT,TATACONSUM,0.05,False
+Graphical Lasso,ADANIENT,TATAMOTORS,0.28,False
+Graphical Lasso,ADANIENT,TATASTEEL,0.37,False
+Graphical Lasso,ADANIENT,TCS,0.0,False
+Graphical Lasso,ADANIENT,TECHM,0.1,False
+Graphical Lasso,ADANIENT,TITAN,0.0,False
+Graphical Lasso,ADANIENT,TRENT,0.51,False
+Graphical Lasso,ADANIENT,ULTRACEMCO,0.36,False
+Graphical Lasso,ADANIENT,WIPRO,0.04,False
+Graphical Lasso,ADANIPORTS,APOLLOHOSP,0.16,False
+Graphical Lasso,ADANIPORTS,ASIANPAINT,0.06,False
+Graphical Lasso,ADANIPORTS,AXISBANK,0.17,False
+Graphical Lasso,ADANIPORTS,BAJAJ-AUTO,0.05,False
+Graphical Lasso,ADANIPORTS,BAJAJFINSV,0.15,False
+Graphical Lasso,ADANIPORTS,BAJFINANCE,0.04,False
+Graphical Lasso,ADANIPORTS,BEL,0.92,True
+Graphical Lasso,ADANIPORTS,BHARTIARTL,0.09,False
+Graphical Lasso,ADANIPORTS,CIPLA,0.32,False
+Graphical Lasso,ADANIPORTS,COALINDIA,1.0,True
+Graphical Lasso,ADANIPORTS,DRREDDY,0.49,False
+Graphical Lasso,ADANIPORTS,EICHERMOT,0.11,False
+Graphical Lasso,ADANIPORTS,ETERNAL,0.41,False
+Graphical Lasso,ADANIPORTS,GRASIM,0.24,False
+Graphical Lasso,ADANIPORTS,HCLTECH,0.0,False
+Graphical Lasso,ADANIPORTS,HDFCBANK,0.62,False
+Graphical Lasso,ADANIPORTS,HDFCLIFE,0.05,False
+Graphical Lasso,ADANIPORTS,HEROMOTOCO,0.05,False
+Graphical Lasso,ADANIPORTS,HINDALCO,0.17,False
+Graphical Lasso,ADANIPORTS,HINDUNILVR,0.0,False
+Graphical Lasso,ADANIPORTS,ICICIBANK,0.24,False
+Graphical Lasso,ADANIPORTS,INDUSINDBK,0.3,False
+Graphical Lasso,ADANIPORTS,INFY,0.0,False
+Graphical Lasso,ADANIPORTS,ITC,0.47,False
+Graphical Lasso,ADANIPORTS,JIOFIN,0.92,True
+Graphical Lasso,ADANIPORTS,JSWSTEEL,0.05,False
+Graphical Lasso,ADANIPORTS,KOTAKBANK,0.0,False
+Graphical Lasso,ADANIPORTS,LT,0.32,False
+Graphical Lasso,ADANIPORTS,M&M,0.6,False
+Graphical Lasso,ADANIPORTS,MARUTI,0.27,False
+Graphical Lasso,ADANIPORTS,NESTLEIND,0.0,False
+Graphical Lasso,ADANIPORTS,NTPC,0.91,True
+Graphical Lasso,ADANIPORTS,ONGC,0.04,False
+Graphical Lasso,ADANIPORTS,POWERGRID,0.49,False
+Graphical Lasso,ADANIPORTS,RELIANCE,0.82,True
+Graphical Lasso,ADANIPORTS,SBILIFE,0.32,False
+Graphical Lasso,ADANIPORTS,SBIN,0.91,True
+Graphical Lasso,ADANIPORTS,SHRIRAMFIN,0.74,False
+Graphical Lasso,ADANIPORTS,SUNPHARMA,0.32,False
+Graphical Lasso,ADANIPORTS,TATACONSUM,0.04,False
+Graphical Lasso,ADANIPORTS,TATAMOTORS,0.73,False
+Graphical Lasso,ADANIPORTS,TATASTEEL,0.33,False
+Graphical Lasso,ADANIPORTS,TCS,0.0,False
+Graphical Lasso,ADANIPORTS,TECHM,0.0,False
+Graphical Lasso,ADANIPORTS,TITAN,0.14,False
+Graphical Lasso,ADANIPORTS,TRENT,0.12,False
+Graphical Lasso,ADANIPORTS,ULTRACEMCO,0.56,False
+Graphical Lasso,ADANIPORTS,WIPRO,0.03,False
+Graphical Lasso,APOLLOHOSP,ASIANPAINT,0.71,False
+Graphical Lasso,APOLLOHOSP,AXISBANK,0.07,False
+Graphical Lasso,APOLLOHOSP,BAJAJ-AUTO,0.42,False
+Graphical Lasso,APOLLOHOSP,BAJAJFINSV,0.05,False
+Graphical Lasso,APOLLOHOSP,BAJFINANCE,0.35,False
+Graphical Lasso,APOLLOHOSP,BEL,0.22,False
+Graphical Lasso,APOLLOHOSP,BHARTIARTL,0.61,False
+Graphical Lasso,APOLLOHOSP,CIPLA,0.35,False
+Graphical Lasso,APOLLOHOSP,COALINDIA,0.58,False
+Graphical Lasso,APOLLOHOSP,DRREDDY,0.36,False
+Graphical Lasso,APOLLOHOSP,EICHERMOT,0.83,True
+Graphical Lasso,APOLLOHOSP,ETERNAL,0.46,False
+Graphical Lasso,APOLLOHOSP,GRASIM,0.16,False
+Graphical Lasso,APOLLOHOSP,HCLTECH,0.45,False
+Graphical Lasso,APOLLOHOSP,HDFCBANK,0.1,False
+Graphical Lasso,APOLLOHOSP,HDFCLIFE,0.72,False
+Graphical Lasso,APOLLOHOSP,HEROMOTOCO,0.39,False
+Graphical Lasso,APOLLOHOSP,HINDALCO,0.1,False
+Graphical Lasso,APOLLOHOSP,HINDUNILVR,0.06,False
+Graphical Lasso,APOLLOHOSP,ICICIBANK,0.45,False
+Graphical Lasso,APOLLOHOSP,INDUSINDBK,0.0,False
+Graphical Lasso,APOLLOHOSP,INFY,0.0,False
+Graphical Lasso,APOLLOHOSP,ITC,0.06,False
+Graphical Lasso,APOLLOHOSP,JIOFIN,0.22,False
+Graphical Lasso,APOLLOHOSP,JSWSTEEL,0.11,False
+Graphical Lasso,APOLLOHOSP,KOTAKBANK,0.03,False
+Graphical Lasso,APOLLOHOSP,LT,0.56,False
+Graphical Lasso,APOLLOHOSP,M&M,0.12,False
+Graphical Lasso,APOLLOHOSP,MARUTI,0.03,False
+Graphical Lasso,APOLLOHOSP,NESTLEIND,0.18,False
+Graphical Lasso,APOLLOHOSP,NTPC,0.13,False
+Graphical Lasso,APOLLOHOSP,ONGC,0.12,False
+Graphical Lasso,APOLLOHOSP,POWERGRID,0.18,False
+Graphical Lasso,APOLLOHOSP,RELIANCE,0.18,False
+Graphical Lasso,APOLLOHOSP,SBILIFE,0.07,False
+Graphical Lasso,APOLLOHOSP,SBIN,0.15,False
+Graphical Lasso,APOLLOHOSP,SHRIRAMFIN,0.72,False
+Graphical Lasso,APOLLOHOSP,SUNPHARMA,0.42,False
+Graphical Lasso,APOLLOHOSP,TATACONSUM,0.61,False
+Graphical Lasso,APOLLOHOSP,TATAMOTORS,0.01,False
+Graphical Lasso,APOLLOHOSP,TATASTEEL,0.0,False
+Graphical Lasso,APOLLOHOSP,TCS,0.06,False
+Graphical Lasso,APOLLOHOSP,TECHM,0.05,False
+Graphical Lasso,APOLLOHOSP,TITAN,0.08,False
+Graphical Lasso,APOLLOHOSP,TRENT,0.0,False
+Graphical Lasso,APOLLOHOSP,ULTRACEMCO,0.98,True
+Graphical Lasso,APOLLOHOSP,WIPRO,0.24,False
+Graphical Lasso,ASIANPAINT,AXISBANK,0.02,False
+Graphical Lasso,ASIANPAINT,BAJAJ-AUTO,0.21,False
+Graphical Lasso,ASIANPAINT,BAJAJFINSV,0.74,False
+Graphical Lasso,ASIANPAINT,BAJFINANCE,0.04,False
+Graphical Lasso,ASIANPAINT,BEL,0.05,False
+Graphical Lasso,ASIANPAINT,BHARTIARTL,0.02,False
+Graphical Lasso,ASIANPAINT,CIPLA,0.35,False
+Graphical Lasso,ASIANPAINT,COALINDIA,0.04,False
+Graphical Lasso,ASIANPAINT,DRREDDY,0.0,False
+Graphical Lasso,ASIANPAINT,EICHERMOT,0.53,False
+Graphical Lasso,ASIANPAINT,ETERNAL,0.03,False
+Graphical Lasso,ASIANPAINT,GRASIM,0.3,False
+Graphical Lasso,ASIANPAINT,HCLTECH,0.07,False
+Graphical Lasso,ASIANPAINT,HDFCBANK,0.02,False
+Graphical Lasso,ASIANPAINT,HDFCLIFE,0.05,False
+Graphical Lasso,ASIANPAINT,HEROMOTOCO,0.4,False
+Graphical Lasso,ASIANPAINT,HINDALCO,0.0,False
+Graphical Lasso,ASIANPAINT,HINDUNILVR,0.93,True
+Graphical Lasso,ASIANPAINT,ICICIBANK,0.06,False
+Graphical Lasso,ASIANPAINT,INDUSINDBK,0.01,False
+Graphical Lasso,ASIANPAINT,INFY,0.01,False
+Graphical Lasso,ASIANPAINT,ITC,0.76,False
+Graphical Lasso,ASIANPAINT,JIOFIN,0.43,False
+Graphical Lasso,ASIANPAINT,JSWSTEEL,0.04,False
+Graphical Lasso,ASIANPAINT,KOTAKBANK,0.0,False
+Graphical Lasso,ASIANPAINT,LT,0.12,False
+Graphical Lasso,ASIANPAINT,M&M,0.0,False
+Graphical Lasso,ASIANPAINT,MARUTI,0.34,False
+Graphical Lasso,ASIANPAINT,NESTLEIND,0.97,True
+Graphical Lasso,ASIANPAINT,NTPC,0.89,True
+Graphical Lasso,ASIANPAINT,ONGC,0.0,False
+Graphical Lasso,ASIANPAINT,POWERGRID,0.08,False
+Graphical Lasso,ASIANPAINT,RELIANCE,0.99,True
+Graphical Lasso,ASIANPAINT,SBILIFE,0.0,False
+Graphical Lasso,ASIANPAINT,SBIN,0.0,False
+Graphical Lasso,ASIANPAINT,SHRIRAMFIN,0.12,False
+Graphical Lasso,ASIANPAINT,SUNPHARMA,0.37,False
+Graphical Lasso,ASIANPAINT,TATACONSUM,0.59,False
+Graphical Lasso,ASIANPAINT,TATAMOTORS,0.0,False
+Graphical Lasso,ASIANPAINT,TATASTEEL,0.06,False
+Graphical Lasso,ASIANPAINT,TCS,0.02,False
+Graphical Lasso,ASIANPAINT,TECHM,0.0,False
+Graphical Lasso,ASIANPAINT,TITAN,0.48,False
+Graphical Lasso,ASIANPAINT,TRENT,0.05,False
+Graphical Lasso,ASIANPAINT,ULTRACEMCO,0.17,False
+Graphical Lasso,ASIANPAINT,WIPRO,0.0,False
+Graphical Lasso,AXISBANK,BAJAJ-AUTO,0.6,False
+Graphical Lasso,AXISBANK,BAJAJFINSV,1.0,True
+Graphical Lasso,AXISBANK,BAJFINANCE,0.42,False
+Graphical Lasso,AXISBANK,BEL,0.04,False
+Graphical Lasso,AXISBANK,BHARTIARTL,0.04,False
+Graphical Lasso,AXISBANK,CIPLA,0.07,False
+Graphical Lasso,AXISBANK,COALINDIA,0.12,False
+Graphical Lasso,AXISBANK,DRREDDY,0.08,False
+Graphical Lasso,AXISBANK,EICHERMOT,0.72,False
+Graphical Lasso,AXISBANK,ETERNAL,0.0,False
+Graphical Lasso,AXISBANK,GRASIM,0.47,False
+Graphical Lasso,AXISBANK,HCLTECH,0.02,False
+Graphical Lasso,AXISBANK,HDFCBANK,1.0,True
+Graphical Lasso,AXISBANK,HDFCLIFE,0.19,False
+Graphical Lasso,AXISBANK,HEROMOTOCO,0.12,False
+Graphical Lasso,AXISBANK,HINDALCO,0.06,False
+Graphical Lasso,AXISBANK,HINDUNILVR,0.0,False
+Graphical Lasso,AXISBANK,ICICIBANK,0.99,True
+Graphical Lasso,AXISBANK,INDUSINDBK,0.24,False
+Graphical Lasso,AXISBANK,INFY,0.23,False
+Graphical Lasso,AXISBANK,ITC,0.02,False
+Graphical Lasso,AXISBANK,JIOFIN,0.7,False
+Graphical Lasso,AXISBANK,JSWSTEEL,0.14,False
+Graphical Lasso,AXISBANK,KOTAKBANK,0.88,True
+Graphical Lasso,AXISBANK,LT,0.02,False
+Graphical Lasso,AXISBANK,M&M,0.06,False
+Graphical Lasso,AXISBANK,MARUTI,0.24,False
+Graphical Lasso,AXISBANK,NESTLEIND,0.17,False
+Graphical Lasso,AXISBANK,NTPC,0.29,False
+Graphical Lasso,AXISBANK,ONGC,0.03,False
+Graphical Lasso,AXISBANK,POWERGRID,0.23,False
+Graphical Lasso,AXISBANK,RELIANCE,0.77,False
+Graphical Lasso,AXISBANK,SBILIFE,0.14,False
+Graphical Lasso,AXISBANK,SBIN,0.83,True
+Graphical Lasso,AXISBANK,SHRIRAMFIN,0.93,True
+Graphical Lasso,AXISBANK,SUNPHARMA,0.02,False
+Graphical Lasso,AXISBANK,TATACONSUM,0.09,False
+Graphical Lasso,AXISBANK,TATAMOTORS,0.15,False
+Graphical Lasso,AXISBANK,TATASTEEL,0.15,False
+Graphical Lasso,AXISBANK,TCS,0.06,False
+Graphical Lasso,AXISBANK,TECHM,0.02,False
+Graphical Lasso,AXISBANK,TITAN,0.0,False
+Graphical Lasso,AXISBANK,TRENT,0.18,False
+Graphical Lasso,AXISBANK,ULTRACEMCO,0.28,False
+Graphical Lasso,AXISBANK,WIPRO,0.02,False
+Graphical Lasso,BAJAJ-AUTO,BAJAJFINSV,0.3,False
+Graphical Lasso,BAJAJ-AUTO,BAJFINANCE,0.15,False
+Graphical Lasso,BAJAJ-AUTO,BEL,0.09,False
+Graphical Lasso,BAJAJ-AUTO,BHARTIARTL,0.82,True
+Graphical Lasso,BAJAJ-AUTO,CIPLA,0.06,False
+Graphical Lasso,BAJAJ-AUTO,COALINDIA,0.3,False
+Graphical Lasso,BAJAJ-AUTO,DRREDDY,0.11,False
+Graphical Lasso,BAJAJ-AUTO,EICHERMOT,0.84,True
+Graphical Lasso,BAJAJ-AUTO,ETERNAL,0.17,False
+Graphical Lasso,BAJAJ-AUTO,GRASIM,0.03,False
+Graphical Lasso,BAJAJ-AUTO,HCLTECH,0.16,False
+Graphical Lasso,BAJAJ-AUTO,HDFCBANK,0.2,False
+Graphical Lasso,BAJAJ-AUTO,HDFCLIFE,0.09,False
+Graphical Lasso,BAJAJ-AUTO,HEROMOTOCO,1.0,True
+Graphical Lasso,BAJAJ-AUTO,HINDALCO,0.08,False
+Graphical Lasso,BAJAJ-AUTO,HINDUNILVR,0.24,False
+Graphical Lasso,BAJAJ-AUTO,ICICIBANK,0.02,False
+Graphical Lasso,BAJAJ-AUTO,INDUSINDBK,0.03,False
+Graphical Lasso,BAJAJ-AUTO,INFY,0.01,False
+Graphical Lasso,BAJAJ-AUTO,ITC,0.01,False
+Graphical Lasso,BAJAJ-AUTO,JIOFIN,0.18,False
+Graphical Lasso,BAJAJ-AUTO,JSWSTEEL,0.42,False
+Graphical Lasso,BAJAJ-AUTO,KOTAKBANK,0.17,False
+Graphical Lasso,BAJAJ-AUTO,LT,0.05,False
+Graphical Lasso,BAJAJ-AUTO,M&M,0.82,True
+Graphical Lasso,BAJAJ-AUTO,MARUTI,1.0,True
+Graphical Lasso,BAJAJ-AUTO,NESTLEIND,0.9,True
+Graphical Lasso,BAJAJ-AUTO,NTPC,0.02,False
+Graphical Lasso,BAJAJ-AUTO,ONGC,0.15,False
+Graphical Lasso,BAJAJ-AUTO,POWERGRID,0.02,False
+Graphical Lasso,BAJAJ-AUTO,RELIANCE,0.41,False
+Graphical Lasso,BAJAJ-AUTO,SBILIFE,0.82,True
+Graphical Lasso,BAJAJ-AUTO,SBIN,0.0,False
+Graphical Lasso,BAJAJ-AUTO,SHRIRAMFIN,0.13,False
+Graphical Lasso,BAJAJ-AUTO,SUNPHARMA,0.38,False
+Graphical Lasso,BAJAJ-AUTO,TATACONSUM,0.24,False
+Graphical Lasso,BAJAJ-AUTO,TATAMOTORS,0.46,False
+Graphical Lasso,BAJAJ-AUTO,TATASTEEL,0.34,False
+Graphical Lasso,BAJAJ-AUTO,TCS,0.0,False
+Graphical Lasso,BAJAJ-AUTO,TECHM,0.06,False
+Graphical Lasso,BAJAJ-AUTO,TITAN,0.1,False
+Graphical Lasso,BAJAJ-AUTO,TRENT,0.78,False
+Graphical Lasso,BAJAJ-AUTO,ULTRACEMCO,0.57,False
+Graphical Lasso,BAJAJ-AUTO,WIPRO,0.02,False
+Graphical Lasso,BAJAJFINSV,BAJFINANCE,1.0,True
+Graphical Lasso,BAJAJFINSV,BEL,0.0,False
+Graphical Lasso,BAJAJFINSV,BHARTIARTL,0.07,False
+Graphical Lasso,BAJAJFINSV,CIPLA,0.03,False
+Graphical Lasso,BAJAJFINSV,COALINDIA,0.0,False
+Graphical Lasso,BAJAJFINSV,DRREDDY,0.0,False
+Graphical Lasso,BAJAJFINSV,EICHERMOT,0.64,False
+Graphical Lasso,BAJAJFINSV,ETERNAL,0.0,False
+Graphical Lasso,BAJAJFINSV,GRASIM,0.52,False
+Graphical Lasso,BAJAJFINSV,HCLTECH,0.47,False
+Graphical Lasso,BAJAJFINSV,HDFCBANK,0.17,False
+Graphical Lasso,BAJAJFINSV,HDFCLIFE,0.0,False
+Graphical Lasso,BAJAJFINSV,HEROMOTOCO,0.21,False
+Graphical Lasso,BAJAJFINSV,HINDALCO,0.01,False
+Graphical Lasso,BAJAJFINSV,HINDUNILVR,0.09,False
+Graphical Lasso,BAJAJFINSV,ICICIBANK,0.32,False
+Graphical Lasso,BAJAJFINSV,INDUSINDBK,0.51,False
+Graphical Lasso,BAJAJFINSV,INFY,0.57,False
+Graphical Lasso,BAJAJFINSV,ITC,0.0,False
+Graphical Lasso,BAJAJFINSV,JIOFIN,0.02,False
+Graphical Lasso,BAJAJFINSV,JSWSTEEL,0.16,False
+Graphical Lasso,BAJAJFINSV,KOTAKBANK,0.54,False
+Graphical Lasso,BAJAJFINSV,LT,0.01,False
+Graphical Lasso,BAJAJFINSV,M&M,0.39,False
+Graphical Lasso,BAJAJFINSV,MARUTI,0.56,False
+Graphical Lasso,BAJAJFINSV,NESTLEIND,0.3,False
+Graphical Lasso,BAJAJFINSV,NTPC,0.03,False
+Graphical Lasso,BAJAJFINSV,ONGC,0.02,False
+Graphical Lasso,BAJAJFINSV,POWERGRID,0.01,False
+Graphical Lasso,BAJAJFINSV,RELIANCE,0.57,False
+Graphical Lasso,BAJAJFINSV,SBILIFE,0.72,False
+Graphical Lasso,BAJAJFINSV,SBIN,0.39,False
+Graphical Lasso,BAJAJFINSV,SHRIRAMFIN,0.91,True
+Graphical Lasso,BAJAJFINSV,SUNPHARMA,0.03,False
+Graphical Lasso,BAJAJFINSV,TATACONSUM,0.62,False
+Graphical Lasso,BAJAJFINSV,TATAMOTORS,0.35,False
+Graphical Lasso,BAJAJFINSV,TATASTEEL,0.5,False
+Graphical Lasso,BAJAJFINSV,TCS,0.19,False
+Graphical Lasso,BAJAJFINSV,TECHM,0.09,False
+Graphical Lasso,BAJAJFINSV,TITAN,0.44,False
+Graphical Lasso,BAJAJFINSV,TRENT,0.14,False
+Graphical Lasso,BAJAJFINSV,ULTRACEMCO,0.7,False
+Graphical Lasso,BAJAJFINSV,WIPRO,0.23,False
+Graphical Lasso,BAJFINANCE,BEL,0.0,False
+Graphical Lasso,BAJFINANCE,BHARTIARTL,0.09,False
+Graphical Lasso,BAJFINANCE,CIPLA,0.0,False
+Graphical Lasso,BAJFINANCE,COALINDIA,0.02,False
+Graphical Lasso,BAJFINANCE,DRREDDY,0.0,False
+Graphical Lasso,BAJFINANCE,EICHERMOT,0.22,False
+Graphical Lasso,BAJFINANCE,ETERNAL,0.07,False
+Graphical Lasso,BAJFINANCE,GRASIM,0.43,False
+Graphical Lasso,BAJFINANCE,HCLTECH,0.0,False
+Graphical Lasso,BAJFINANCE,HDFCBANK,0.87,True
+Graphical Lasso,BAJFINANCE,HDFCLIFE,0.02,False
+Graphical Lasso,BAJFINANCE,HEROMOTOCO,0.07,False
+Graphical Lasso,BAJFINANCE,HINDALCO,0.0,False
+Graphical Lasso,BAJFINANCE,HINDUNILVR,0.0,False
+Graphical Lasso,BAJFINANCE,ICICIBANK,0.24,False
+Graphical Lasso,BAJFINANCE,INDUSINDBK,0.15,False
+Graphical Lasso,BAJFINANCE,INFY,0.07,False
+Graphical Lasso,BAJFINANCE,ITC,0.01,False
+Graphical Lasso,BAJFINANCE,JIOFIN,0.21,False
+Graphical Lasso,BAJFINANCE,JSWSTEEL,0.14,False
+Graphical Lasso,BAJFINANCE,KOTAKBANK,0.64,False
+Graphical Lasso,BAJFINANCE,LT,0.0,False
+Graphical Lasso,BAJFINANCE,M&M,0.44,False
+Graphical Lasso,BAJFINANCE,MARUTI,0.85,True
+Graphical Lasso,BAJFINANCE,NESTLEIND,0.08,False
+Graphical Lasso,BAJFINANCE,NTPC,0.05,False
+Graphical Lasso,BAJFINANCE,ONGC,0.03,False
+Graphical Lasso,BAJFINANCE,POWERGRID,0.0,False
+Graphical Lasso,BAJFINANCE,RELIANCE,0.04,False
+Graphical Lasso,BAJFINANCE,SBILIFE,0.72,False
+Graphical Lasso,BAJFINANCE,SBIN,0.38,False
+Graphical Lasso,BAJFINANCE,SHRIRAMFIN,1.0,True
+Graphical Lasso,BAJFINANCE,SUNPHARMA,0.01,False
+Graphical Lasso,BAJFINANCE,TATACONSUM,0.05,False
+Graphical Lasso,BAJFINANCE,TATAMOTORS,0.13,False
+Graphical Lasso,BAJFINANCE,TATASTEEL,0.06,False
+Graphical Lasso,BAJFINANCE,TCS,0.0,False
+Graphical Lasso,BAJFINANCE,TECHM,0.01,False
+Graphical Lasso,BAJFINANCE,TITAN,0.05,False
+Graphical Lasso,BAJFINANCE,TRENT,0.04,False
+Graphical Lasso,BAJFINANCE,ULTRACEMCO,0.26,False
+Graphical Lasso,BAJFINANCE,WIPRO,0.48,False
+Graphical Lasso,BEL,BHARTIARTL,0.02,False
+Graphical Lasso,BEL,CIPLA,0.12,False
+Graphical Lasso,BEL,COALINDIA,0.99,True
+Graphical Lasso,BEL,DRREDDY,0.0,False
+Graphical Lasso,BEL,EICHERMOT,0.22,False
+Graphical Lasso,BEL,ETERNAL,0.08,False
+Graphical Lasso,BEL,GRASIM,0.6,False
+Graphical Lasso,BEL,HCLTECH,0.0,False
+Graphical Lasso,BEL,HDFCBANK,0.05,False
+Graphical Lasso,BEL,HDFCLIFE,0.8,True
+Graphical Lasso,BEL,HEROMOTOCO,0.11,False
+Graphical Lasso,BEL,HINDALCO,0.38,False
+Graphical Lasso,BEL,HINDUNILVR,0.07,False
+Graphical Lasso,BEL,ICICIBANK,0.07,False
+Graphical Lasso,BEL,INDUSINDBK,0.02,False
+Graphical Lasso,BEL,INFY,0.01,False
+Graphical Lasso,BEL,ITC,0.07,False
+Graphical Lasso,BEL,JIOFIN,0.99,True
+Graphical Lasso,BEL,JSWSTEEL,0.0,False
+Graphical Lasso,BEL,KOTAKBANK,0.06,False
+Graphical Lasso,BEL,LT,0.96,True
+Graphical Lasso,BEL,M&M,0.28,False
+Graphical Lasso,BEL,MARUTI,0.0,False
+Graphical Lasso,BEL,NESTLEIND,0.03,False
+Graphical Lasso,BEL,NTPC,0.46,False
+Graphical Lasso,BEL,ONGC,0.7,False
+Graphical Lasso,BEL,POWERGRID,0.69,False
+Graphical Lasso,BEL,RELIANCE,0.22,False
+Graphical Lasso,BEL,SBILIFE,0.0,False
+Graphical Lasso,BEL,SBIN,1.0,True
+Graphical Lasso,BEL,SHRIRAMFIN,0.06,False
+Graphical Lasso,BEL,SUNPHARMA,0.18,False
+Graphical Lasso,BEL,TATACONSUM,0.06,False
+Graphical Lasso,BEL,TATAMOTORS,0.39,False
+Graphical Lasso,BEL,TATASTEEL,0.66,False
+Graphical Lasso,BEL,TCS,0.01,False
+Graphical Lasso,BEL,TECHM,0.03,False
+Graphical Lasso,BEL,TITAN,0.0,False
+Graphical Lasso,BEL,TRENT,0.55,False
+Graphical Lasso,BEL,ULTRACEMCO,0.64,False
+Graphical Lasso,BEL,WIPRO,0.01,False
+Graphical Lasso,BHARTIARTL,CIPLA,0.23,False
+Graphical Lasso,BHARTIARTL,COALINDIA,0.0,False
+Graphical Lasso,BHARTIARTL,DRREDDY,0.01,False
+Graphical Lasso,BHARTIARTL,EICHERMOT,0.25,False
+Graphical Lasso,BHARTIARTL,ETERNAL,0.01,False
+Graphical Lasso,BHARTIARTL,GRASIM,0.3,False
+Graphical Lasso,BHARTIARTL,HCLTECH,0.83,True
+Graphical Lasso,BHARTIARTL,HDFCBANK,0.06,False
+Graphical Lasso,BHARTIARTL,HDFCLIFE,0.68,False
+Graphical Lasso,BHARTIARTL,HEROMOTOCO,0.16,False
+Graphical Lasso,BHARTIARTL,HINDALCO,0.03,False
+Graphical Lasso,BHARTIARTL,HINDUNILVR,0.47,False
+Graphical Lasso,BHARTIARTL,ICICIBANK,0.95,True
+Graphical Lasso,BHARTIARTL,INDUSINDBK,0.01,False
+Graphical Lasso,BHARTIARTL,INFY,0.56,False
+Graphical Lasso,BHARTIARTL,ITC,0.16,False
+Graphical Lasso,BHARTIARTL,JIOFIN,0.01,False
+Graphical Lasso,BHARTIARTL,JSWSTEEL,0.93,True
+Graphical Lasso,BHARTIARTL,KOTAKBANK,0.35,False
+Graphical Lasso,BHARTIARTL,LT,0.01,False
+Graphical Lasso,BHARTIARTL,M&M,0.96,True
+Graphical Lasso,BHARTIARTL,MARUTI,0.72,False
+Graphical Lasso,BHARTIARTL,NESTLEIND,0.62,False
+Graphical Lasso,BHARTIARTL,NTPC,0.01,False
+Graphical Lasso,BHARTIARTL,ONGC,0.01,False
+Graphical Lasso,BHARTIARTL,POWERGRID,0.33,False
+Graphical Lasso,BHARTIARTL,RELIANCE,0.59,False
+Graphical Lasso,BHARTIARTL,SBILIFE,0.23,False
+Graphical Lasso,BHARTIARTL,SBIN,0.0,False
+Graphical Lasso,BHARTIARTL,SHRIRAMFIN,0.17,False
+Graphical Lasso,BHARTIARTL,SUNPHARMA,0.88,True
+Graphical Lasso,BHARTIARTL,TATACONSUM,0.66,False
+Graphical Lasso,BHARTIARTL,TATAMOTORS,0.07,False
+Graphical Lasso,BHARTIARTL,TATASTEEL,0.16,False
+Graphical Lasso,BHARTIARTL,TCS,0.3,False
+Graphical Lasso,BHARTIARTL,TECHM,0.4,False
+Graphical Lasso,BHARTIARTL,TITAN,0.8,True
+Graphical Lasso,BHARTIARTL,TRENT,0.14,False
+Graphical Lasso,BHARTIARTL,ULTRACEMCO,0.23,False
+Graphical Lasso,BHARTIARTL,WIPRO,0.2,False
+Graphical Lasso,CIPLA,COALINDIA,0.19,False
+Graphical Lasso,CIPLA,DRREDDY,1.0,True
+Graphical Lasso,CIPLA,EICHERMOT,0.09,False
+Graphical Lasso,CIPLA,ETERNAL,0.0,False
+Graphical Lasso,CIPLA,GRASIM,0.34,False
+Graphical Lasso,CIPLA,HCLTECH,0.0,False
+Graphical Lasso,CIPLA,HDFCBANK,0.0,False
+Graphical Lasso,CIPLA,HDFCLIFE,0.09,False
+Graphical Lasso,CIPLA,HEROMOTOCO,0.26,False
+Graphical Lasso,CIPLA,HINDALCO,0.07,False
+Graphical Lasso,CIPLA,HINDUNILVR,0.04,False
+Graphical Lasso,CIPLA,ICICIBANK,0.01,False
+Graphical Lasso,CIPLA,INDUSINDBK,0.13,False
+Graphical Lasso,CIPLA,INFY,0.11,False
+Graphical Lasso,CIPLA,ITC,0.06,False
+Graphical Lasso,CIPLA,JIOFIN,0.82,True
+Graphical Lasso,CIPLA,JSWSTEEL,0.25,False
+Graphical Lasso,CIPLA,KOTAKBANK,0.01,False
+Graphical Lasso,CIPLA,LT,0.76,False
+Graphical Lasso,CIPLA,M&M,0.78,False
+Graphical Lasso,CIPLA,MARUTI,0.0,False
+Graphical Lasso,CIPLA,NESTLEIND,0.01,False
+Graphical Lasso,CIPLA,NTPC,0.67,False
+Graphical Lasso,CIPLA,ONGC,0.2,False
+Graphical Lasso,CIPLA,POWERGRID,0.33,False
+Graphical Lasso,CIPLA,RELIANCE,0.33,False
+Graphical Lasso,CIPLA,SBILIFE,0.24,False
+Graphical Lasso,CIPLA,SBIN,0.06,False
+Graphical Lasso,CIPLA,SHRIRAMFIN,0.44,False
+Graphical Lasso,CIPLA,SUNPHARMA,0.99,True
+Graphical Lasso,CIPLA,TATACONSUM,0.0,False
+Graphical Lasso,CIPLA,TATAMOTORS,0.09,False
+Graphical Lasso,CIPLA,TATASTEEL,0.26,False
+Graphical Lasso,CIPLA,TCS,0.06,False
+Graphical Lasso,CIPLA,TECHM,0.18,False
+Graphical Lasso,CIPLA,TITAN,0.11,False
+Graphical Lasso,CIPLA,TRENT,0.13,False
+Graphical Lasso,CIPLA,ULTRACEMCO,0.25,False
+Graphical Lasso,CIPLA,WIPRO,0.09,False
+Graphical Lasso,COALINDIA,DRREDDY,0.49,False
+Graphical Lasso,COALINDIA,EICHERMOT,0.11,False
+Graphical Lasso,COALINDIA,ETERNAL,0.45,False
+Graphical Lasso,COALINDIA,GRASIM,0.25,False
+Graphical Lasso,COALINDIA,HCLTECH,0.0,False
+Graphical Lasso,COALINDIA,HDFCBANK,0.31,False
+Graphical Lasso,COALINDIA,HDFCLIFE,0.53,False
+Graphical Lasso,COALINDIA,HEROMOTOCO,0.29,False
+Graphical Lasso,COALINDIA,HINDALCO,0.82,True
+Graphical Lasso,COALINDIA,HINDUNILVR,0.0,False
+Graphical Lasso,COALINDIA,ICICIBANK,0.0,False
+Graphical Lasso,COALINDIA,INDUSINDBK,0.17,False
+Graphical Lasso,COALINDIA,INFY,0.0,False
+Graphical Lasso,COALINDIA,ITC,0.23,False
+Graphical Lasso,COALINDIA,JIOFIN,0.64,False
+Graphical Lasso,COALINDIA,JSWSTEEL,0.16,False
+Graphical Lasso,COALINDIA,KOTAKBANK,0.04,False
+Graphical Lasso,COALINDIA,LT,0.78,False
+Graphical Lasso,COALINDIA,M&M,0.0,False
+Graphical Lasso,COALINDIA,MARUTI,0.13,False
+Graphical Lasso,COALINDIA,NESTLEIND,0.0,False
+Graphical Lasso,COALINDIA,NTPC,1.0,True
+Graphical Lasso,COALINDIA,ONGC,1.0,True
+Graphical Lasso,COALINDIA,POWERGRID,0.95,True
+Graphical Lasso,COALINDIA,RELIANCE,0.87,True
+Graphical Lasso,COALINDIA,SBILIFE,0.23,False
+Graphical Lasso,COALINDIA,SBIN,0.19,False
+Graphical Lasso,COALINDIA,SHRIRAMFIN,0.33,False
+Graphical Lasso,COALINDIA,SUNPHARMA,0.13,False
+Graphical Lasso,COALINDIA,TATACONSUM,0.03,False
+Graphical Lasso,COALINDIA,TATAMOTORS,0.2,False
+Graphical Lasso,COALINDIA,TATASTEEL,1.0,True
+Graphical Lasso,COALINDIA,TCS,0.0,False
+Graphical Lasso,COALINDIA,TECHM,0.0,False
+Graphical Lasso,COALINDIA,TITAN,0.0,False
+Graphical Lasso,COALINDIA,TRENT,0.56,False
+Graphical Lasso,COALINDIA,ULTRACEMCO,0.2,False
+Graphical Lasso,COALINDIA,WIPRO,0.0,False
+Graphical Lasso,DRREDDY,EICHERMOT,0.15,False
+Graphical Lasso,DRREDDY,ETERNAL,0.31,False
+Graphical Lasso,DRREDDY,GRASIM,0.11,False
+Graphical Lasso,DRREDDY,HCLTECH,0.07,False
+Graphical Lasso,DRREDDY,HDFCBANK,0.02,False
+Graphical Lasso,DRREDDY,HDFCLIFE,0.0,False
+Graphical Lasso,DRREDDY,HEROMOTOCO,0.61,False
+Graphical Lasso,DRREDDY,HINDALCO,0.52,False
+Graphical Lasso,DRREDDY,HINDUNILVR,0.0,False
+Graphical Lasso,DRREDDY,ICICIBANK,0.01,False
+Graphical Lasso,DRREDDY,INDUSINDBK,0.12,False
+Graphical Lasso,DRREDDY,INFY,0.26,False
+Graphical Lasso,DRREDDY,ITC,0.0,False
+Graphical Lasso,DRREDDY,JIOFIN,0.02,False
+Graphical Lasso,DRREDDY,JSWSTEEL,0.34,False
+Graphical Lasso,DRREDDY,KOTAKBANK,0.0,False
+Graphical Lasso,DRREDDY,LT,0.3,False
+Graphical Lasso,DRREDDY,M&M,0.5,False
+Graphical Lasso,DRREDDY,MARUTI,0.11,False
+Graphical Lasso,DRREDDY,NESTLEIND,0.0,False
+Graphical Lasso,DRREDDY,NTPC,0.02,False
+Graphical Lasso,DRREDDY,ONGC,0.86,True
+Graphical Lasso,DRREDDY,POWERGRID,0.38,False
+Graphical Lasso,DRREDDY,RELIANCE,0.17,False
+Graphical Lasso,DRREDDY,SBILIFE,0.04,False
+Graphical Lasso,DRREDDY,SBIN,0.0,False
+Graphical Lasso,DRREDDY,SHRIRAMFIN,0.12,False
+Graphical Lasso,DRREDDY,SUNPHARMA,0.99,True
+Graphical Lasso,DRREDDY,TATACONSUM,0.03,False
+Graphical Lasso,DRREDDY,TATAMOTORS,0.3,False
+Graphical Lasso,DRREDDY,TATASTEEL,0.06,False
+Graphical Lasso,DRREDDY,TCS,0.24,False
+Graphical Lasso,DRREDDY,TECHM,0.11,False
+Graphical Lasso,DRREDDY,TITAN,0.05,False
+Graphical Lasso,DRREDDY,TRENT,0.42,False
+Graphical Lasso,DRREDDY,ULTRACEMCO,0.01,False
+Graphical Lasso,DRREDDY,WIPRO,0.46,False
+Graphical Lasso,EICHERMOT,ETERNAL,0.18,False
+Graphical Lasso,EICHERMOT,GRASIM,0.87,True
+Graphical Lasso,EICHERMOT,HCLTECH,0.02,False
+Graphical Lasso,EICHERMOT,HDFCBANK,0.0,False
+Graphical Lasso,EICHERMOT,HDFCLIFE,0.29,False
+Graphical Lasso,EICHERMOT,HEROMOTOCO,0.91,True
+Graphical Lasso,EICHERMOT,HINDALCO,0.14,False
+Graphical Lasso,EICHERMOT,HINDUNILVR,0.1,False
+Graphical Lasso,EICHERMOT,ICICIBANK,0.64,False
+Graphical Lasso,EICHERMOT,INDUSINDBK,0.23,False
+Graphical Lasso,EICHERMOT,INFY,0.01,False
+Graphical Lasso,EICHERMOT,ITC,0.58,False
+Graphical Lasso,EICHERMOT,JIOFIN,0.28,False
+Graphical Lasso,EICHERMOT,JSWSTEEL,0.73,False
+Graphical Lasso,EICHERMOT,KOTAKBANK,0.67,False
+Graphical Lasso,EICHERMOT,LT,0.21,False
+Graphical Lasso,EICHERMOT,M&M,0.99,True
+Graphical Lasso,EICHERMOT,MARUTI,0.76,False
+Graphical Lasso,EICHERMOT,NESTLEIND,0.21,False
+Graphical Lasso,EICHERMOT,NTPC,0.69,False
+Graphical Lasso,EICHERMOT,ONGC,0.09,False
+Graphical Lasso,EICHERMOT,POWERGRID,0.27,False
+Graphical Lasso,EICHERMOT,RELIANCE,0.53,False
+Graphical Lasso,EICHERMOT,SBILIFE,0.33,False
+Graphical Lasso,EICHERMOT,SBIN,0.17,False
+Graphical Lasso,EICHERMOT,SHRIRAMFIN,0.64,False
+Graphical Lasso,EICHERMOT,SUNPHARMA,0.52,False
+Graphical Lasso,EICHERMOT,TATACONSUM,0.17,False
+Graphical Lasso,EICHERMOT,TATAMOTORS,0.31,False
+Graphical Lasso,EICHERMOT,TATASTEEL,0.35,False
+Graphical Lasso,EICHERMOT,TCS,0.02,False
+Graphical Lasso,EICHERMOT,TECHM,0.17,False
+Graphical Lasso,EICHERMOT,TITAN,0.92,True
+Graphical Lasso,EICHERMOT,TRENT,0.82,True
+Graphical Lasso,EICHERMOT,ULTRACEMCO,0.14,False
+Graphical Lasso,EICHERMOT,WIPRO,0.66,False
+Graphical Lasso,ETERNAL,GRASIM,0.0,False
+Graphical Lasso,ETERNAL,HCLTECH,0.01,False
+Graphical Lasso,ETERNAL,HDFCBANK,0.9,True
+Graphical Lasso,ETERNAL,HDFCLIFE,0.1,False
+Graphical Lasso,ETERNAL,HEROMOTOCO,0.06,False
+Graphical Lasso,ETERNAL,HINDALCO,0.01,False
+Graphical Lasso,ETERNAL,HINDUNILVR,0.0,False
+Graphical Lasso,ETERNAL,ICICIBANK,0.31,False
+Graphical Lasso,ETERNAL,INDUSINDBK,0.01,False
+Graphical Lasso,ETERNAL,INFY,0.29,False
+Graphical Lasso,ETERNAL,ITC,0.18,False
+Graphical Lasso,ETERNAL,JIOFIN,0.96,True
+Graphical Lasso,ETERNAL,JSWSTEEL,0.0,False
+Graphical Lasso,ETERNAL,KOTAKBANK,0.08,False
+Graphical Lasso,ETERNAL,LT,0.02,False
+Graphical Lasso,ETERNAL,M&M,0.32,False
+Graphical Lasso,ETERNAL,MARUTI,0.46,False
+Graphical Lasso,ETERNAL,NESTLEIND,0.06,False
+Graphical Lasso,ETERNAL,NTPC,0.14,False
+Graphical Lasso,ETERNAL,ONGC,0.0,False
+Graphical Lasso,ETERNAL,POWERGRID,0.32,False
+Graphical Lasso,ETERNAL,RELIANCE,0.04,False
+Graphical Lasso,ETERNAL,SBILIFE,0.32,False
+Graphical Lasso,ETERNAL,SBIN,0.09,False
+Graphical Lasso,ETERNAL,SHRIRAMFIN,0.86,True
+Graphical Lasso,ETERNAL,SUNPHARMA,0.16,False
+Graphical Lasso,ETERNAL,TATACONSUM,0.04,False
+Graphical Lasso,ETERNAL,TATAMOTORS,0.02,False
+Graphical Lasso,ETERNAL,TATASTEEL,0.03,False
+Graphical Lasso,ETERNAL,TCS,0.04,False
+Graphical Lasso,ETERNAL,TECHM,0.34,False
+Graphical Lasso,ETERNAL,TITAN,0.29,False
+Graphical Lasso,ETERNAL,TRENT,0.79,False
+Graphical Lasso,ETERNAL,ULTRACEMCO,0.0,False
+Graphical Lasso,ETERNAL,WIPRO,0.09,False
+Graphical Lasso,GRASIM,HCLTECH,0.04,False
+Graphical Lasso,GRASIM,HDFCBANK,0.57,False
+Graphical Lasso,GRASIM,HDFCLIFE,0.68,False
+Graphical Lasso,GRASIM,HEROMOTOCO,0.3,False
+Graphical Lasso,GRASIM,HINDALCO,0.7,False
+Graphical Lasso,GRASIM,HINDUNILVR,0.0,False
+Graphical Lasso,GRASIM,ICICIBANK,0.38,False
+Graphical Lasso,GRASIM,INDUSINDBK,0.03,False
+Graphical Lasso,GRASIM,INFY,0.27,False
+Graphical Lasso,GRASIM,ITC,0.1,False
+Graphical Lasso,GRASIM,JIOFIN,0.08,False
+Graphical Lasso,GRASIM,JSWSTEEL,0.99,True
+Graphical Lasso,GRASIM,KOTAKBANK,0.14,False
+Graphical Lasso,GRASIM,LT,0.27,False
+Graphical Lasso,GRASIM,M&M,0.04,False
+Graphical Lasso,GRASIM,MARUTI,0.03,False
+Graphical Lasso,GRASIM,NESTLEIND,0.0,False
+Graphical Lasso,GRASIM,NTPC,0.69,False
+Graphical Lasso,GRASIM,ONGC,0.07,False
+Graphical Lasso,GRASIM,POWERGRID,0.2,False
+Graphical Lasso,GRASIM,RELIANCE,0.61,False
+Graphical Lasso,GRASIM,SBILIFE,0.17,False
+Graphical Lasso,GRASIM,SBIN,0.37,False
+Graphical Lasso,GRASIM,SHRIRAMFIN,0.64,False
+Graphical Lasso,GRASIM,SUNPHARMA,0.52,False
+Graphical Lasso,GRASIM,TATACONSUM,0.64,False
+Graphical Lasso,GRASIM,TATAMOTORS,0.03,False
+Graphical Lasso,GRASIM,TATASTEEL,0.41,False
+Graphical Lasso,GRASIM,TCS,0.09,False
+Graphical Lasso,GRASIM,TECHM,0.06,False
+Graphical Lasso,GRASIM,TITAN,0.6,False
+Graphical Lasso,GRASIM,TRENT,0.67,False
+Graphical Lasso,GRASIM,ULTRACEMCO,1.0,True
+Graphical Lasso,GRASIM,WIPRO,0.35,False
+Graphical Lasso,HCLTECH,HDFCBANK,0.0,False
+Graphical Lasso,HCLTECH,HDFCLIFE,0.0,False
+Graphical Lasso,HCLTECH,HEROMOTOCO,0.05,False
+Graphical Lasso,HCLTECH,HINDALCO,0.23,False
+Graphical Lasso,HCLTECH,HINDUNILVR,0.4,False
+Graphical Lasso,HCLTECH,ICICIBANK,0.22,False
+Graphical Lasso,HCLTECH,INDUSINDBK,0.01,False
+Graphical Lasso,HCLTECH,INFY,1.0,True
+Graphical Lasso,HCLTECH,ITC,0.21,False
+Graphical Lasso,HCLTECH,JIOFIN,0.04,False
+Graphical Lasso,HCLTECH,JSWSTEEL,0.29,False
+Graphical Lasso,HCLTECH,KOTAKBANK,0.06,False
+Graphical Lasso,HCLTECH,LT,0.4,False
+Graphical Lasso,HCLTECH,M&M,0.0,False
+Graphical Lasso,HCLTECH,MARUTI,0.05,False
+Graphical Lasso,HCLTECH,NESTLEIND,0.07,False
+Graphical Lasso,HCLTECH,NTPC,0.0,False
+Graphical Lasso,HCLTECH,ONGC,0.01,False
+Graphical Lasso,HCLTECH,POWERGRID,0.09,False
+Graphical Lasso,HCLTECH,RELIANCE,0.82,True
+Graphical Lasso,HCLTECH,SBILIFE,0.03,False
+Graphical Lasso,HCLTECH,SBIN,0.0,False
+Graphical Lasso,HCLTECH,SHRIRAMFIN,0.07,False
+Graphical Lasso,HCLTECH,SUNPHARMA,0.05,False
+Graphical Lasso,HCLTECH,TATACONSUM,0.19,False
+Graphical Lasso,HCLTECH,TATAMOTORS,0.2,False
+Graphical Lasso,HCLTECH,TATASTEEL,0.07,False
+Graphical Lasso,HCLTECH,TCS,1.0,True
+Graphical Lasso,HCLTECH,TECHM,1.0,True
+Graphical Lasso,HCLTECH,TITAN,0.62,False
+Graphical Lasso,HCLTECH,TRENT,0.07,False
+Graphical Lasso,HCLTECH,ULTRACEMCO,0.08,False
+Graphical Lasso,HCLTECH,WIPRO,0.85,True
+Graphical Lasso,HDFCBANK,HDFCLIFE,0.36,False
+Graphical Lasso,HDFCBANK,HEROMOTOCO,0.07,False
+Graphical Lasso,HDFCBANK,HINDALCO,0.11,False
+Graphical Lasso,HDFCBANK,HINDUNILVR,0.0,False
+Graphical Lasso,HDFCBANK,ICICIBANK,0.95,True
+Graphical Lasso,HDFCBANK,INDUSINDBK,0.0,False
+Graphical Lasso,HDFCBANK,INFY,0.0,False
+Graphical Lasso,HDFCBANK,ITC,0.01,False
+Graphical Lasso,HDFCBANK,JIOFIN,0.37,False
+Graphical Lasso,HDFCBANK,JSWSTEEL,0.19,False
+Graphical Lasso,HDFCBANK,KOTAKBANK,0.7,False
+Graphical Lasso,HDFCBANK,LT,0.69,False
+Graphical Lasso,HDFCBANK,M&M,0.23,False
+Graphical Lasso,HDFCBANK,MARUTI,0.22,False
+Graphical Lasso,HDFCBANK,NESTLEIND,0.0,False
+Graphical Lasso,HDFCBANK,NTPC,0.14,False
+Graphical Lasso,HDFCBANK,ONGC,0.0,False
+Graphical Lasso,HDFCBANK,POWERGRID,0.81,True
+Graphical Lasso,HDFCBANK,RELIANCE,0.31,False
+Graphical Lasso,HDFCBANK,SBILIFE,0.07,False
+Graphical Lasso,HDFCBANK,SBIN,0.2,False
+Graphical Lasso,HDFCBANK,SHRIRAMFIN,0.93,True
+Graphical Lasso,HDFCBANK,SUNPHARMA,0.0,False
+Graphical Lasso,HDFCBANK,TATACONSUM,0.18,False
+Graphical Lasso,HDFCBANK,TATAMOTORS,0.02,False
+Graphical Lasso,HDFCBANK,TATASTEEL,0.17,False
+Graphical Lasso,HDFCBANK,TCS,0.0,False
+Graphical Lasso,HDFCBANK,TECHM,0.06,False
+Graphical Lasso,HDFCBANK,TITAN,0.04,False
+Graphical Lasso,HDFCBANK,TRENT,0.06,False
+Graphical Lasso,HDFCBANK,ULTRACEMCO,0.49,False
+Graphical Lasso,HDFCBANK,WIPRO,0.02,False
+Graphical Lasso,HDFCLIFE,HEROMOTOCO,0.07,False
+Graphical Lasso,HDFCLIFE,HINDALCO,0.04,False
+Graphical Lasso,HDFCLIFE,HINDUNILVR,0.0,False
+Graphical Lasso,HDFCLIFE,ICICIBANK,0.63,False
+Graphical Lasso,HDFCLIFE,INDUSINDBK,0.03,False
+Graphical Lasso,HDFCLIFE,INFY,0.0,False
+Graphical Lasso,HDFCLIFE,ITC,0.22,False
+Graphical Lasso,HDFCLIFE,JIOFIN,0.87,True
+Graphical Lasso,HDFCLIFE,JSWSTEEL,0.03,False
+Graphical Lasso,HDFCLIFE,KOTAKBANK,0.24,False
+Graphical Lasso,HDFCLIFE,LT,0.12,False
+Graphical Lasso,HDFCLIFE,M&M,0.01,False
+Graphical Lasso,HDFCLIFE,MARUTI,0.01,False
+Graphical Lasso,HDFCLIFE,NESTLEIND,0.06,False
+Graphical Lasso,HDFCLIFE,NTPC,0.42,False
+Graphical Lasso,HDFCLIFE,ONGC,0.14,False
+Graphical Lasso,HDFCLIFE,POWERGRID,0.03,False
+Graphical Lasso,HDFCLIFE,RELIANCE,0.18,False
+Graphical Lasso,HDFCLIFE,SBILIFE,1.0,True
+Graphical Lasso,HDFCLIFE,SBIN,0.41,False
+Graphical Lasso,HDFCLIFE,SHRIRAMFIN,0.75,False
+Graphical Lasso,HDFCLIFE,SUNPHARMA,0.08,False
+Graphical Lasso,HDFCLIFE,TATACONSUM,0.0,False
+Graphical Lasso,HDFCLIFE,TATAMOTORS,0.07,False
+Graphical Lasso,HDFCLIFE,TATASTEEL,0.22,False
+Graphical Lasso,HDFCLIFE,TCS,0.0,False
+Graphical Lasso,HDFCLIFE,TECHM,0.0,False
+Graphical Lasso,HDFCLIFE,TITAN,0.0,False
+Graphical Lasso,HDFCLIFE,TRENT,0.07,False
+Graphical Lasso,HDFCLIFE,ULTRACEMCO,0.0,False
+Graphical Lasso,HDFCLIFE,WIPRO,0.04,False
+Graphical Lasso,HEROMOTOCO,HINDALCO,0.21,False
+Graphical Lasso,HEROMOTOCO,HINDUNILVR,0.08,False
+Graphical Lasso,HEROMOTOCO,ICICIBANK,0.01,False
+Graphical Lasso,HEROMOTOCO,INDUSINDBK,0.17,False
+Graphical Lasso,HEROMOTOCO,INFY,0.01,False
+Graphical Lasso,HEROMOTOCO,ITC,0.02,False
+Graphical Lasso,HEROMOTOCO,JIOFIN,0.91,True
+Graphical Lasso,HEROMOTOCO,JSWSTEEL,0.64,False
+Graphical Lasso,HEROMOTOCO,KOTAKBANK,0.16,False
+Graphical Lasso,HEROMOTOCO,LT,0.88,True
+Graphical Lasso,HEROMOTOCO,M&M,0.74,False
+Graphical Lasso,HEROMOTOCO,MARUTI,0.97,True
+Graphical Lasso,HEROMOTOCO,NESTLEIND,0.68,False
+Graphical Lasso,HEROMOTOCO,NTPC,0.01,False
+Graphical Lasso,HEROMOTOCO,ONGC,0.05,False
+Graphical Lasso,HEROMOTOCO,POWERGRID,0.11,False
+Graphical Lasso,HEROMOTOCO,RELIANCE,0.12,False
+Graphical Lasso,HEROMOTOCO,SBILIFE,0.02,False
+Graphical Lasso,HEROMOTOCO,SBIN,0.0,False
+Graphical Lasso,HEROMOTOCO,SHRIRAMFIN,0.23,False
+Graphical Lasso,HEROMOTOCO,SUNPHARMA,0.13,False
+Graphical Lasso,HEROMOTOCO,TATACONSUM,0.11,False
+Graphical Lasso,HEROMOTOCO,TATAMOTORS,0.26,False
+Graphical Lasso,HEROMOTOCO,TATASTEEL,0.31,False
+Graphical Lasso,HEROMOTOCO,TCS,0.0,False
+Graphical Lasso,HEROMOTOCO,TECHM,0.12,False
+Graphical Lasso,HEROMOTOCO,TITAN,0.86,True
+Graphical Lasso,HEROMOTOCO,TRENT,0.91,True
+Graphical Lasso,HEROMOTOCO,ULTRACEMCO,0.74,False
+Graphical Lasso,HEROMOTOCO,WIPRO,0.0,False
+Graphical Lasso,HINDALCO,HINDUNILVR,0.05,False
+Graphical Lasso,HINDALCO,ICICIBANK,0.01,False
+Graphical Lasso,HINDALCO,INDUSINDBK,0.03,False
+Graphical Lasso,HINDALCO,INFY,0.0,False
+Graphical Lasso,HINDALCO,ITC,0.0,False
+Graphical Lasso,HINDALCO,JIOFIN,0.05,False
+Graphical Lasso,HINDALCO,JSWSTEEL,1.0,True
+Graphical Lasso,HINDALCO,KOTAKBANK,0.03,False
+Graphical Lasso,HINDALCO,LT,0.7,False
+Graphical Lasso,HINDALCO,M&M,0.02,False
+Graphical Lasso,HINDALCO,MARUTI,0.2,False
+Graphical Lasso,HINDALCO,NESTLEIND,0.0,False
+Graphical Lasso,HINDALCO,NTPC,0.41,False
+Graphical Lasso,HINDALCO,ONGC,1.0,True
+Graphical Lasso,HINDALCO,POWERGRID,0.62,False
+Graphical Lasso,HINDALCO,RELIANCE,0.91,True
+Graphical Lasso,HINDALCO,SBILIFE,0.5,False
+Graphical Lasso,HINDALCO,SBIN,0.07,False
+Graphical Lasso,HINDALCO,SHRIRAMFIN,0.94,True
+Graphical Lasso,HINDALCO,SUNPHARMA,0.49,False
+Graphical Lasso,HINDALCO,TATACONSUM,0.01,False
+Graphical Lasso,HINDALCO,TATAMOTORS,0.58,False
+Graphical Lasso,HINDALCO,TATASTEEL,1.0,True
+Graphical Lasso,HINDALCO,TCS,0.03,False
+Graphical Lasso,HINDALCO,TECHM,0.16,False
+Graphical Lasso,HINDALCO,TITAN,0.11,False
+Graphical Lasso,HINDALCO,TRENT,0.3,False
+Graphical Lasso,HINDALCO,ULTRACEMCO,0.0,False
+Graphical Lasso,HINDALCO,WIPRO,0.43,False
+Graphical Lasso,HINDUNILVR,ICICIBANK,0.09,False
+Graphical Lasso,HINDUNILVR,INDUSINDBK,0.02,False
+Graphical Lasso,HINDUNILVR,INFY,0.04,False
+Graphical Lasso,HINDUNILVR,ITC,1.0,True
+Graphical Lasso,HINDUNILVR,JIOFIN,0.03,False
+Graphical Lasso,HINDUNILVR,JSWSTEEL,0.01,False
+Graphical Lasso,HINDUNILVR,KOTAKBANK,0.01,False
+Graphical Lasso,HINDUNILVR,LT,0.0,False
+Graphical Lasso,HINDUNILVR,M&M,0.03,False
+Graphical Lasso,HINDUNILVR,MARUTI,0.2,False
+Graphical Lasso,HINDUNILVR,NESTLEIND,1.0,True
+Graphical Lasso,HINDUNILVR,NTPC,0.0,False
+Graphical Lasso,HINDUNILVR,ONGC,0.0,False
+Graphical Lasso,HINDUNILVR,POWERGRID,0.05,False
+Graphical Lasso,HINDUNILVR,RELIANCE,0.01,False
+Graphical Lasso,HINDUNILVR,SBILIFE,0.37,False
+Graphical Lasso,HINDUNILVR,SBIN,0.0,False
+Graphical Lasso,HINDUNILVR,SHRIRAMFIN,0.0,False
+Graphical Lasso,HINDUNILVR,SUNPHARMA,0.0,False
+Graphical Lasso,HINDUNILVR,TATACONSUM,1.0,True
+Graphical Lasso,HINDUNILVR,TATAMOTORS,0.0,False
+Graphical Lasso,HINDUNILVR,TATASTEEL,0.01,False
+Graphical Lasso,HINDUNILVR,TCS,0.07,False
+Graphical Lasso,HINDUNILVR,TECHM,0.0,False
+Graphical Lasso,HINDUNILVR,TITAN,0.14,False
+Graphical Lasso,HINDUNILVR,TRENT,0.01,False
+Graphical Lasso,HINDUNILVR,ULTRACEMCO,0.12,False
+Graphical Lasso,HINDUNILVR,WIPRO,0.01,False
+Graphical Lasso,ICICIBANK,INDUSINDBK,0.02,False
+Graphical Lasso,ICICIBANK,INFY,0.21,False
+Graphical Lasso,ICICIBANK,ITC,0.29,False
+Graphical Lasso,ICICIBANK,JIOFIN,0.32,False
+Graphical Lasso,ICICIBANK,JSWSTEEL,0.14,False
+Graphical Lasso,ICICIBANK,KOTAKBANK,0.83,True
+Graphical Lasso,ICICIBANK,LT,0.28,False
+Graphical Lasso,ICICIBANK,M&M,0.91,True
+Graphical Lasso,ICICIBANK,MARUTI,0.09,False
+Graphical Lasso,ICICIBANK,NESTLEIND,0.35,False
+Graphical Lasso,ICICIBANK,NTPC,0.0,False
+Graphical Lasso,ICICIBANK,ONGC,0.0,False
+Graphical Lasso,ICICIBANK,POWERGRID,0.02,False
+Graphical Lasso,ICICIBANK,RELIANCE,0.76,False
+Graphical Lasso,ICICIBANK,SBILIFE,0.56,False
+Graphical Lasso,ICICIBANK,SBIN,0.93,True
+Graphical Lasso,ICICIBANK,SHRIRAMFIN,0.73,False
+Graphical Lasso,ICICIBANK,SUNPHARMA,0.12,False
+Graphical Lasso,ICICIBANK,TATACONSUM,0.17,False
+Graphical Lasso,ICICIBANK,TATAMOTORS,0.05,False
+Graphical Lasso,ICICIBANK,TATASTEEL,0.06,False
+Graphical Lasso,ICICIBANK,TCS,0.14,False
+Graphical Lasso,ICICIBANK,TECHM,0.0,False
+Graphical Lasso,ICICIBANK,TITAN,0.01,False
+Graphical Lasso,ICICIBANK,TRENT,0.14,False
+Graphical Lasso,ICICIBANK,ULTRACEMCO,0.55,False
+Graphical Lasso,ICICIBANK,WIPRO,0.03,False
+Graphical Lasso,INDUSINDBK,INFY,0.05,False
+Graphical Lasso,INDUSINDBK,ITC,0.03,False
+Graphical Lasso,INDUSINDBK,JIOFIN,0.45,False
+Graphical Lasso,INDUSINDBK,JSWSTEEL,0.0,False
+Graphical Lasso,INDUSINDBK,KOTAKBANK,0.02,False
+Graphical Lasso,INDUSINDBK,LT,0.15,False
+Graphical Lasso,INDUSINDBK,M&M,0.76,False
+Graphical Lasso,INDUSINDBK,MARUTI,0.25,False
+Graphical Lasso,INDUSINDBK,NESTLEIND,0.0,False
+Graphical Lasso,INDUSINDBK,NTPC,0.03,False
+Graphical Lasso,INDUSINDBK,ONGC,0.06,False
+Graphical Lasso,INDUSINDBK,POWERGRID,0.32,False
+Graphical Lasso,INDUSINDBK,RELIANCE,0.1,False
+Graphical Lasso,INDUSINDBK,SBILIFE,0.03,False
+Graphical Lasso,INDUSINDBK,SBIN,0.16,False
+Graphical Lasso,INDUSINDBK,SHRIRAMFIN,0.38,False
+Graphical Lasso,INDUSINDBK,SUNPHARMA,0.11,False
+Graphical Lasso,INDUSINDBK,TATACONSUM,0.1,False
+Graphical Lasso,INDUSINDBK,TATAMOTORS,0.12,False
+Graphical Lasso,INDUSINDBK,TATASTEEL,0.12,False
+Graphical Lasso,INDUSINDBK,TCS,0.01,False
+Graphical Lasso,INDUSINDBK,TECHM,0.01,False
+Graphical Lasso,INDUSINDBK,TITAN,0.3,False
+Graphical Lasso,INDUSINDBK,TRENT,0.12,False
+Graphical Lasso,INDUSINDBK,ULTRACEMCO,0.15,False
+Graphical Lasso,INDUSINDBK,WIPRO,0.05,False
+Graphical Lasso,INFY,ITC,0.03,False
+Graphical Lasso,INFY,JIOFIN,0.0,False
+Graphical Lasso,INFY,JSWSTEEL,0.24,False
+Graphical Lasso,INFY,KOTAKBANK,0.01,False
+Graphical Lasso,INFY,LT,0.11,False
+Graphical Lasso,INFY,M&M,0.74,False
+Graphical Lasso,INFY,MARUTI,0.25,False
+Graphical Lasso,INFY,NESTLEIND,0.01,False
+Graphical Lasso,INFY,NTPC,0.0,False
+Graphical Lasso,INFY,ONGC,0.01,False
+Graphical Lasso,INFY,POWERGRID,0.08,False
+Graphical Lasso,INFY,RELIANCE,0.03,False
+Graphical Lasso,INFY,SBILIFE,0.03,False
+Graphical Lasso,INFY,SBIN,0.0,False
+Graphical Lasso,INFY,SHRIRAMFIN,0.03,False
+Graphical Lasso,INFY,SUNPHARMA,0.01,False
+Graphical Lasso,INFY,TATACONSUM,0.14,False
+Graphical Lasso,INFY,TATAMOTORS,0.05,False
+Graphical Lasso,INFY,TATASTEEL,0.07,False
+Graphical Lasso,INFY,TCS,1.0,True
+Graphical Lasso,INFY,TECHM,1.0,True
+Graphical Lasso,INFY,TITAN,0.85,True
+Graphical Lasso,INFY,TRENT,0.33,False
+Graphical Lasso,INFY,ULTRACEMCO,0.04,False
+Graphical Lasso,INFY,WIPRO,0.74,False
+Graphical Lasso,ITC,JIOFIN,0.17,False
+Graphical Lasso,ITC,JSWSTEEL,0.01,False
+Graphical Lasso,ITC,KOTAKBANK,0.78,False
+Graphical Lasso,ITC,LT,0.01,False
+Graphical Lasso,ITC,M&M,0.46,False
+Graphical Lasso,ITC,MARUTI,0.43,False
+Graphical Lasso,ITC,NESTLEIND,0.95,True
+Graphical Lasso,ITC,NTPC,0.2,False
+Graphical Lasso,ITC,ONGC,0.0,False
+Graphical Lasso,ITC,POWERGRID,0.23,False
+Graphical Lasso,ITC,RELIANCE,0.92,True
+Graphical Lasso,ITC,SBILIFE,0.02,False
+Graphical Lasso,ITC,SBIN,0.16,False
+Graphical Lasso,ITC,SHRIRAMFIN,0.01,False
+Graphical Lasso,ITC,SUNPHARMA,0.0,False
+Graphical Lasso,ITC,TATACONSUM,0.74,False
+Graphical Lasso,ITC,TATAMOTORS,0.03,False
+Graphical Lasso,ITC,TATASTEEL,0.0,False
+Graphical Lasso,ITC,TCS,0.15,False
+Graphical Lasso,ITC,TECHM,0.0,False
+Graphical Lasso,ITC,TITAN,0.56,False
+Graphical Lasso,ITC,TRENT,0.29,False
+Graphical Lasso,ITC,ULTRACEMCO,0.24,False
+Graphical Lasso,ITC,WIPRO,0.03,False
+Graphical Lasso,JIOFIN,JSWSTEEL,0.0,False
+Graphical Lasso,JIOFIN,KOTAKBANK,0.21,False
+Graphical Lasso,JIOFIN,LT,0.53,False
+Graphical Lasso,JIOFIN,M&M,0.32,False
+Graphical Lasso,JIOFIN,MARUTI,0.05,False
+Graphical Lasso,JIOFIN,NESTLEIND,0.11,False
+Graphical Lasso,JIOFIN,NTPC,0.37,False
+Graphical Lasso,JIOFIN,ONGC,0.38,False
+Graphical Lasso,JIOFIN,POWERGRID,0.3,False
+Graphical Lasso,JIOFIN,RELIANCE,1.0,True
+Graphical Lasso,JIOFIN,SBILIFE,0.39,False
+Graphical Lasso,JIOFIN,SBIN,0.95,True
+Graphical Lasso,JIOFIN,SHRIRAMFIN,0.49,False
+Graphical Lasso,JIOFIN,SUNPHARMA,0.24,False
+Graphical Lasso,JIOFIN,TATACONSUM,0.02,False
+Graphical Lasso,JIOFIN,TATAMOTORS,0.77,False
+Graphical Lasso,JIOFIN,TATASTEEL,0.79,False
+Graphical Lasso,JIOFIN,TCS,0.03,False
+Graphical Lasso,JIOFIN,TECHM,0.1,False
+Graphical Lasso,JIOFIN,TITAN,0.07,False
+Graphical Lasso,JIOFIN,TRENT,0.21,False
+Graphical Lasso,JIOFIN,ULTRACEMCO,0.21,False
+Graphical Lasso,JIOFIN,WIPRO,0.03,False
+Graphical Lasso,JSWSTEEL,KOTAKBANK,0.67,False
+Graphical Lasso,JSWSTEEL,LT,0.51,False
+Graphical Lasso,JSWSTEEL,M&M,0.56,False
+Graphical Lasso,JSWSTEEL,MARUTI,0.16,False
+Graphical Lasso,JSWSTEEL,NESTLEIND,0.07,False
+Graphical Lasso,JSWSTEEL,NTPC,0.63,False
+Graphical Lasso,JSWSTEEL,ONGC,0.34,False
+Graphical Lasso,JSWSTEEL,POWERGRID,0.52,False
+Graphical Lasso,JSWSTEEL,RELIANCE,0.06,False
+Graphical Lasso,JSWSTEEL,SBILIFE,0.08,False
+Graphical Lasso,JSWSTEEL,SBIN,0.06,False
+Graphical Lasso,JSWSTEEL,SHRIRAMFIN,0.36,False
+Graphical Lasso,JSWSTEEL,SUNPHARMA,0.03,False
+Graphical Lasso,JSWSTEEL,TATACONSUM,0.12,False
+Graphical Lasso,JSWSTEEL,TATAMOTORS,0.34,False
+Graphical Lasso,JSWSTEEL,TATASTEEL,1.0,True
+Graphical Lasso,JSWSTEEL,TCS,0.02,False
+Graphical Lasso,JSWSTEEL,TECHM,0.73,False
+Graphical Lasso,JSWSTEEL,TITAN,0.77,False
+Graphical Lasso,JSWSTEEL,TRENT,0.21,False
+Graphical Lasso,JSWSTEEL,ULTRACEMCO,0.55,False
+Graphical Lasso,JSWSTEEL,WIPRO,0.8,True
+Graphical Lasso,KOTAKBANK,LT,0.29,False
+Graphical Lasso,KOTAKBANK,M&M,0.1,False
+Graphical Lasso,KOTAKBANK,MARUTI,0.08,False
+Graphical Lasso,KOTAKBANK,NESTLEIND,0.05,False
+Graphical Lasso,KOTAKBANK,NTPC,0.76,False
+Graphical Lasso,KOTAKBANK,ONGC,0.05,False
+Graphical Lasso,KOTAKBANK,POWERGRID,0.12,False
+Graphical Lasso,KOTAKBANK,RELIANCE,0.42,False
+Graphical Lasso,KOTAKBANK,SBILIFE,0.43,False
+Graphical Lasso,KOTAKBANK,SBIN,0.99,True
+Graphical Lasso,KOTAKBANK,SHRIRAMFIN,0.01,False
+Graphical Lasso,KOTAKBANK,SUNPHARMA,0.05,False
+Graphical Lasso,KOTAKBANK,TATACONSUM,0.49,False
+Graphical Lasso,KOTAKBANK,TATAMOTORS,0.34,False
+Graphical Lasso,KOTAKBANK,TATASTEEL,0.0,False
+Graphical Lasso,KOTAKBANK,TCS,0.0,False
+Graphical Lasso,KOTAKBANK,TECHM,0.03,False
+Graphical Lasso,KOTAKBANK,TITAN,0.01,False
+Graphical Lasso,KOTAKBANK,TRENT,0.06,False
+Graphical Lasso,KOTAKBANK,ULTRACEMCO,0.53,False
+Graphical Lasso,KOTAKBANK,WIPRO,0.49,False
+Graphical Lasso,LT,M&M,0.08,False
+Graphical Lasso,LT,MARUTI,0.09,False
+Graphical Lasso,LT,NESTLEIND,0.03,False
+Graphical Lasso,LT,NTPC,0.77,False
+Graphical Lasso,LT,ONGC,0.99,True
+Graphical Lasso,LT,POWERGRID,0.63,False
+Graphical Lasso,LT,RELIANCE,0.94,True
+Graphical Lasso,LT,SBILIFE,0.45,False
+Graphical Lasso,LT,SBIN,1.0,True
+Graphical Lasso,LT,SHRIRAMFIN,0.3,False
+Graphical Lasso,LT,SUNPHARMA,0.04,False
+Graphical Lasso,LT,TATACONSUM,0.11,False
+Graphical Lasso,LT,TATAMOTORS,0.91,True
+Graphical Lasso,LT,TATASTEEL,0.59,False
+Graphical Lasso,LT,TCS,0.24,False
+Graphical Lasso,LT,TECHM,0.07,False
+Graphical Lasso,LT,TITAN,0.09,False
+Graphical Lasso,LT,TRENT,0.13,False
+Graphical Lasso,LT,ULTRACEMCO,0.19,False
+Graphical Lasso,LT,WIPRO,0.66,False
+Graphical Lasso,M&M,MARUTI,1.0,True
+Graphical Lasso,M&M,NESTLEIND,0.73,False
+Graphical Lasso,M&M,NTPC,0.0,False
+Graphical Lasso,M&M,ONGC,0.0,False
+Graphical Lasso,M&M,POWERGRID,0.15,False
+Graphical Lasso,M&M,RELIANCE,0.01,False
+Graphical Lasso,M&M,SBILIFE,0.01,False
+Graphical Lasso,M&M,SBIN,0.13,False
+Graphical Lasso,M&M,SHRIRAMFIN,0.41,False
+Graphical Lasso,M&M,SUNPHARMA,0.39,False
+Graphical Lasso,M&M,TATACONSUM,0.02,False
+Graphical Lasso,M&M,TATAMOTORS,0.81,True
+Graphical Lasso,M&M,TATASTEEL,0.36,False
+Graphical Lasso,M&M,TCS,0.12,False
+Graphical Lasso,M&M,TECHM,0.35,False
+Graphical Lasso,M&M,TITAN,0.48,False
+Graphical Lasso,M&M,TRENT,0.88,True
+Graphical Lasso,M&M,ULTRACEMCO,0.96,True
+Graphical Lasso,M&M,WIPRO,0.17,False
+Graphical Lasso,MARUTI,NESTLEIND,0.42,False
+Graphical Lasso,MARUTI,NTPC,0.02,False
+Graphical Lasso,MARUTI,ONGC,0.09,False
+Graphical Lasso,MARUTI,POWERGRID,0.45,False
+Graphical Lasso,MARUTI,RELIANCE,0.64,False
+Graphical Lasso,MARUTI,SBILIFE,0.34,False
+Graphical Lasso,MARUTI,SBIN,0.02,False
+Graphical Lasso,MARUTI,SHRIRAMFIN,0.03,False
+Graphical Lasso,MARUTI,SUNPHARMA,0.16,False
+Graphical Lasso,MARUTI,TATACONSUM,0.68,False
+Graphical Lasso,MARUTI,TATAMOTORS,0.95,True
+Graphical Lasso,MARUTI,TATASTEEL,0.13,False
+Graphical Lasso,MARUTI,TCS,0.08,False
+Graphical Lasso,MARUTI,TECHM,0.15,False
+Graphical Lasso,MARUTI,TITAN,0.74,False
+Graphical Lasso,MARUTI,TRENT,0.06,False
+Graphical Lasso,MARUTI,ULTRACEMCO,0.2,False
+Graphical Lasso,MARUTI,WIPRO,0.01,False
+Graphical Lasso,NESTLEIND,NTPC,0.01,False
+Graphical Lasso,NESTLEIND,ONGC,0.0,False
+Graphical Lasso,NESTLEIND,POWERGRID,0.79,False
+Graphical Lasso,NESTLEIND,RELIANCE,0.54,False
+Graphical Lasso,NESTLEIND,SBILIFE,0.2,False
+Graphical Lasso,NESTLEIND,SBIN,0.0,False
+Graphical Lasso,NESTLEIND,SHRIRAMFIN,0.04,False
+Graphical Lasso,NESTLEIND,SUNPHARMA,0.07,False
+Graphical Lasso,NESTLEIND,TATACONSUM,0.98,True
+Graphical Lasso,NESTLEIND,TATAMOTORS,0.0,False
+Graphical Lasso,NESTLEIND,TATASTEEL,0.0,False
+Graphical Lasso,NESTLEIND,TCS,0.03,False
+Graphical Lasso,NESTLEIND,TECHM,0.0,False
+Graphical Lasso,NESTLEIND,TITAN,0.82,True
+Graphical Lasso,NESTLEIND,TRENT,0.0,False
+Graphical Lasso,NESTLEIND,ULTRACEMCO,0.3,False
+Graphical Lasso,NESTLEIND,WIPRO,0.01,False
+Graphical Lasso,NTPC,ONGC,0.79,False
+Graphical Lasso,NTPC,POWERGRID,1.0,True
+Graphical Lasso,NTPC,RELIANCE,0.32,False
+Graphical Lasso,NTPC,SBILIFE,0.12,False
+Graphical Lasso,NTPC,SBIN,0.85,True
+Graphical Lasso,NTPC,SHRIRAMFIN,0.31,False
+Graphical Lasso,NTPC,SUNPHARMA,0.32,False
+Graphical Lasso,NTPC,TATACONSUM,0.02,False
+Graphical Lasso,NTPC,TATAMOTORS,0.34,False
+Graphical Lasso,NTPC,TATASTEEL,0.72,False
+Graphical Lasso,NTPC,TCS,0.01,False
+Graphical Lasso,NTPC,TECHM,0.03,False
+Graphical Lasso,NTPC,TITAN,0.2,False
+Graphical Lasso,NTPC,TRENT,0.03,False
+Graphical Lasso,NTPC,ULTRACEMCO,0.54,False
+Graphical Lasso,NTPC,WIPRO,0.07,False
+Graphical Lasso,ONGC,POWERGRID,0.15,False
+Graphical Lasso,ONGC,RELIANCE,0.96,True
+Graphical Lasso,ONGC,SBILIFE,0.71,False
+Graphical Lasso,ONGC,SBIN,0.73,False
+Graphical Lasso,ONGC,SHRIRAMFIN,0.0,False
+Graphical Lasso,ONGC,SUNPHARMA,0.03,False
+Graphical Lasso,ONGC,TATACONSUM,0.08,False
+Graphical Lasso,ONGC,TATAMOTORS,0.98,True
+Graphical Lasso,ONGC,TATASTEEL,0.52,False
+Graphical Lasso,ONGC,TCS,0.34,False
+Graphical Lasso,ONGC,TECHM,0.05,False
+Graphical Lasso,ONGC,TITAN,0.01,False
+Graphical Lasso,ONGC,TRENT,0.16,False
+Graphical Lasso,ONGC,ULTRACEMCO,0.0,False
+Graphical Lasso,ONGC,WIPRO,0.29,False
+Graphical Lasso,POWERGRID,RELIANCE,0.39,False
+Graphical Lasso,POWERGRID,SBILIFE,0.03,False
+Graphical Lasso,POWERGRID,SBIN,0.28,False
+Graphical Lasso,POWERGRID,SHRIRAMFIN,0.2,False
+Graphical Lasso,POWERGRID,SUNPHARMA,0.25,False
+Graphical Lasso,POWERGRID,TATACONSUM,0.02,False
+Graphical Lasso,POWERGRID,TATAMOTORS,0.21,False
+Graphical Lasso,POWERGRID,TATASTEEL,0.82,True
+Graphical Lasso,POWERGRID,TCS,0.06,False
+Graphical Lasso,POWERGRID,TECHM,0.13,False
+Graphical Lasso,POWERGRID,TITAN,0.13,False
+Graphical Lasso,POWERGRID,TRENT,0.14,False
+Graphical Lasso,POWERGRID,ULTRACEMCO,0.97,True
+Graphical Lasso,POWERGRID,WIPRO,0.13,False
+Graphical Lasso,RELIANCE,SBILIFE,0.76,False
+Graphical Lasso,RELIANCE,SBIN,0.65,False
+Graphical Lasso,RELIANCE,SHRIRAMFIN,0.02,False
+Graphical Lasso,RELIANCE,SUNPHARMA,0.41,False
+Graphical Lasso,RELIANCE,TATACONSUM,0.28,False
+Graphical Lasso,RELIANCE,TATAMOTORS,0.48,False
+Graphical Lasso,RELIANCE,TATASTEEL,0.48,False
+Graphical Lasso,RELIANCE,TCS,0.82,True
+Graphical Lasso,RELIANCE,TECHM,0.08,False
+Graphical Lasso,RELIANCE,TITAN,0.07,False
+Graphical Lasso,RELIANCE,TRENT,0.17,False
+Graphical Lasso,RELIANCE,ULTRACEMCO,0.03,False
+Graphical Lasso,RELIANCE,WIPRO,0.46,False
+Graphical Lasso,SBILIFE,SBIN,0.4,False
+Graphical Lasso,SBILIFE,SHRIRAMFIN,0.46,False
+Graphical Lasso,SBILIFE,SUNPHARMA,0.37,False
+Graphical Lasso,SBILIFE,TATACONSUM,0.0,False
+Graphical Lasso,SBILIFE,TATAMOTORS,0.43,False
+Graphical Lasso,SBILIFE,TATASTEEL,0.12,False
+Graphical Lasso,SBILIFE,TCS,0.04,False
+Graphical Lasso,SBILIFE,TECHM,0.09,False
+Graphical Lasso,SBILIFE,TITAN,0.11,False
+Graphical Lasso,SBILIFE,TRENT,0.01,False
+Graphical Lasso,SBILIFE,ULTRACEMCO,0.0,False
+Graphical Lasso,SBILIFE,WIPRO,0.0,False
+Graphical Lasso,SBIN,SHRIRAMFIN,0.9,True
+Graphical Lasso,SBIN,SUNPHARMA,0.0,False
+Graphical Lasso,SBIN,TATACONSUM,0.0,False
+Graphical Lasso,SBIN,TATAMOTORS,0.39,False
+Graphical Lasso,SBIN,TATASTEEL,0.22,False
+Graphical Lasso,SBIN,TCS,0.07,False
+Graphical Lasso,SBIN,TECHM,0.08,False
+Graphical Lasso,SBIN,TITAN,0.08,False
+Graphical Lasso,SBIN,TRENT,0.3,False
+Graphical Lasso,SBIN,ULTRACEMCO,0.14,False
+Graphical Lasso,SBIN,WIPRO,0.2,False
+Graphical Lasso,SHRIRAMFIN,SUNPHARMA,0.15,False
+Graphical Lasso,SHRIRAMFIN,TATACONSUM,0.01,False
+Graphical Lasso,SHRIRAMFIN,TATAMOTORS,0.18,False
+Graphical Lasso,SHRIRAMFIN,TATASTEEL,0.65,False
+Graphical Lasso,SHRIRAMFIN,TCS,0.01,False
+Graphical Lasso,SHRIRAMFIN,TECHM,0.0,False
+Graphical Lasso,SHRIRAMFIN,TITAN,0.01,False
+Graphical Lasso,SHRIRAMFIN,TRENT,0.19,False
+Graphical Lasso,SHRIRAMFIN,ULTRACEMCO,0.71,False
+Graphical Lasso,SHRIRAMFIN,WIPRO,0.13,False
+Graphical Lasso,SUNPHARMA,TATACONSUM,0.0,False
+Graphical Lasso,SUNPHARMA,TATAMOTORS,0.67,False
+Graphical Lasso,SUNPHARMA,TATASTEEL,0.26,False
+Graphical Lasso,SUNPHARMA,TCS,0.05,False
+Graphical Lasso,SUNPHARMA,TECHM,0.08,False
+Graphical Lasso,SUNPHARMA,TITAN,0.43,False
+Graphical Lasso,SUNPHARMA,TRENT,0.06,False
+Graphical Lasso,SUNPHARMA,ULTRACEMCO,0.65,False
+Graphical Lasso,SUNPHARMA,WIPRO,0.06,False
+Graphical Lasso,TATACONSUM,TATAMOTORS,0.01,False
+Graphical Lasso,TATACONSUM,TATASTEEL,0.01,False
+Graphical Lasso,TATACONSUM,TCS,0.24,False
+Graphical Lasso,TATACONSUM,TECHM,0.12,False
+Graphical Lasso,TATACONSUM,TITAN,1.0,True
+Graphical Lasso,TATACONSUM,TRENT,0.16,False
+Graphical Lasso,TATACONSUM,ULTRACEMCO,0.22,False
+Graphical Lasso,TATACONSUM,WIPRO,0.04,False
+Graphical Lasso,TATAMOTORS,TATASTEEL,0.98,True
+Graphical Lasso,TATAMOTORS,TCS,0.17,False
+Graphical Lasso,TATAMOTORS,TECHM,0.76,False
+Graphical Lasso,TATAMOTORS,TITAN,0.53,False
+Graphical Lasso,TATAMOTORS,TRENT,0.67,False
+Graphical Lasso,TATAMOTORS,ULTRACEMCO,0.38,False
+Graphical Lasso,TATAMOTORS,WIPRO,0.34,False
+Graphical Lasso,TATASTEEL,TCS,0.04,False
+Graphical Lasso,TATASTEEL,TECHM,0.26,False
+Graphical Lasso,TATASTEEL,TITAN,0.19,False
+Graphical Lasso,TATASTEEL,TRENT,0.67,False
+Graphical Lasso,TATASTEEL,ULTRACEMCO,0.38,False
+Graphical Lasso,TATASTEEL,WIPRO,0.39,False
+Graphical Lasso,TCS,TECHM,1.0,True
+Graphical Lasso,TCS,TITAN,0.09,False
+Graphical Lasso,TCS,TRENT,0.02,False
+Graphical Lasso,TCS,ULTRACEMCO,0.01,False
+Graphical Lasso,TCS,WIPRO,1.0,True
+Graphical Lasso,TECHM,TITAN,0.08,False
+Graphical Lasso,TECHM,TRENT,0.41,False
+Graphical Lasso,TECHM,ULTRACEMCO,0.04,False
+Graphical Lasso,TECHM,WIPRO,1.0,True
+Graphical Lasso,TITAN,TRENT,0.28,False
+Graphical Lasso,TITAN,ULTRACEMCO,0.49,False
+Graphical Lasso,TITAN,WIPRO,0.15,False
+Graphical Lasso,TRENT,ULTRACEMCO,0.38,False
+Graphical Lasso,TRENT,WIPRO,0.0,False
+Graphical Lasso,ULTRACEMCO,WIPRO,0.01,False
+Neighbourhood selection (OR),ADANIENT,ADANIPORTS,1.0,True
+Neighbourhood selection (OR),ADANIENT,APOLLOHOSP,0.0,False
+Neighbourhood selection (OR),ADANIENT,ASIANPAINT,0.18,False
+Neighbourhood selection (OR),ADANIENT,AXISBANK,0.02,False
+Neighbourhood selection (OR),ADANIENT,BAJAJ-AUTO,0.03,False
+Neighbourhood selection (OR),ADANIENT,BAJAJFINSV,0.05,False
+Neighbourhood selection (OR),ADANIENT,BAJFINANCE,0.09,False
+Neighbourhood selection (OR),ADANIENT,BEL,0.14,False
+Neighbourhood selection (OR),ADANIENT,BHARTIARTL,0.01,False
+Neighbourhood selection (OR),ADANIENT,CIPLA,0.22,False
+Neighbourhood selection (OR),ADANIENT,COALINDIA,0.22,False
+Neighbourhood selection (OR),ADANIENT,DRREDDY,0.06,False
+Neighbourhood selection (OR),ADANIENT,EICHERMOT,0.07,False
+Neighbourhood selection (OR),ADANIENT,ETERNAL,0.34,False
+Neighbourhood selection (OR),ADANIENT,GRASIM,0.13,False
+Neighbourhood selection (OR),ADANIENT,HCLTECH,0.0,False
+Neighbourhood selection (OR),ADANIENT,HDFCBANK,0.1,False
+Neighbourhood selection (OR),ADANIENT,HDFCLIFE,0.05,False
+Neighbourhood selection (OR),ADANIENT,HEROMOTOCO,0.1,False
+Neighbourhood selection (OR),ADANIENT,HINDALCO,0.0,False
+Neighbourhood selection (OR),ADANIENT,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),ADANIENT,ICICIBANK,0.0,False
+Neighbourhood selection (OR),ADANIENT,INDUSINDBK,0.25,False
+Neighbourhood selection (OR),ADANIENT,INFY,0.0,False
+Neighbourhood selection (OR),ADANIENT,ITC,0.05,False
+Neighbourhood selection (OR),ADANIENT,JIOFIN,0.71,False
+Neighbourhood selection (OR),ADANIENT,JSWSTEEL,0.21,False
+Neighbourhood selection (OR),ADANIENT,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),ADANIENT,LT,0.08,False
+Neighbourhood selection (OR),ADANIENT,M&M,0.17,False
+Neighbourhood selection (OR),ADANIENT,MARUTI,0.14,False
+Neighbourhood selection (OR),ADANIENT,NESTLEIND,0.0,False
+Neighbourhood selection (OR),ADANIENT,NTPC,0.78,False
+Neighbourhood selection (OR),ADANIENT,ONGC,0.0,False
+Neighbourhood selection (OR),ADANIENT,POWERGRID,0.07,False
+Neighbourhood selection (OR),ADANIENT,RELIANCE,0.0,False
+Neighbourhood selection (OR),ADANIENT,SBILIFE,0.03,False
+Neighbourhood selection (OR),ADANIENT,SBIN,0.22,False
+Neighbourhood selection (OR),ADANIENT,SHRIRAMFIN,0.52,False
+Neighbourhood selection (OR),ADANIENT,SUNPHARMA,0.02,False
+Neighbourhood selection (OR),ADANIENT,TATACONSUM,0.09,False
+Neighbourhood selection (OR),ADANIENT,TATAMOTORS,0.09,False
+Neighbourhood selection (OR),ADANIENT,TATASTEEL,0.18,False
+Neighbourhood selection (OR),ADANIENT,TCS,0.0,False
+Neighbourhood selection (OR),ADANIENT,TECHM,0.1,False
+Neighbourhood selection (OR),ADANIENT,TITAN,0.0,False
+Neighbourhood selection (OR),ADANIENT,TRENT,0.34,False
+Neighbourhood selection (OR),ADANIENT,ULTRACEMCO,0.15,False
+Neighbourhood selection (OR),ADANIENT,WIPRO,0.02,False
+Neighbourhood selection (OR),ADANIPORTS,APOLLOHOSP,0.09,False
+Neighbourhood selection (OR),ADANIPORTS,ASIANPAINT,0.02,False
+Neighbourhood selection (OR),ADANIPORTS,AXISBANK,0.07,False
+Neighbourhood selection (OR),ADANIPORTS,BAJAJ-AUTO,0.02,False
+Neighbourhood selection (OR),ADANIPORTS,BAJAJFINSV,0.08,False
+Neighbourhood selection (OR),ADANIPORTS,BAJFINANCE,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,BEL,0.72,False
+Neighbourhood selection (OR),ADANIPORTS,BHARTIARTL,0.08,False
+Neighbourhood selection (OR),ADANIPORTS,CIPLA,0.08,False
+Neighbourhood selection (OR),ADANIPORTS,COALINDIA,0.98,True
+Neighbourhood selection (OR),ADANIPORTS,DRREDDY,0.26,False
+Neighbourhood selection (OR),ADANIPORTS,EICHERMOT,0.02,False
+Neighbourhood selection (OR),ADANIPORTS,ETERNAL,0.15,False
+Neighbourhood selection (OR),ADANIPORTS,GRASIM,0.1,False
+Neighbourhood selection (OR),ADANIPORTS,HCLTECH,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,HDFCBANK,0.38,False
+Neighbourhood selection (OR),ADANIPORTS,HDFCLIFE,0.02,False
+Neighbourhood selection (OR),ADANIPORTS,HEROMOTOCO,0.04,False
+Neighbourhood selection (OR),ADANIPORTS,HINDALCO,0.1,False
+Neighbourhood selection (OR),ADANIPORTS,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,ICICIBANK,0.2,False
+Neighbourhood selection (OR),ADANIPORTS,INDUSINDBK,0.18,False
+Neighbourhood selection (OR),ADANIPORTS,INFY,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,ITC,0.39,False
+Neighbourhood selection (OR),ADANIPORTS,JIOFIN,0.66,False
+Neighbourhood selection (OR),ADANIPORTS,JSWSTEEL,0.01,False
+Neighbourhood selection (OR),ADANIPORTS,KOTAKBANK,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,LT,0.15,False
+Neighbourhood selection (OR),ADANIPORTS,M&M,0.43,False
+Neighbourhood selection (OR),ADANIPORTS,MARUTI,0.16,False
+Neighbourhood selection (OR),ADANIPORTS,NESTLEIND,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,NTPC,0.68,False
+Neighbourhood selection (OR),ADANIPORTS,ONGC,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,POWERGRID,0.41,False
+Neighbourhood selection (OR),ADANIPORTS,RELIANCE,0.8,True
+Neighbourhood selection (OR),ADANIPORTS,SBILIFE,0.18,False
+Neighbourhood selection (OR),ADANIPORTS,SBIN,0.86,True
+Neighbourhood selection (OR),ADANIPORTS,SHRIRAMFIN,0.44,False
+Neighbourhood selection (OR),ADANIPORTS,SUNPHARMA,0.19,False
+Neighbourhood selection (OR),ADANIPORTS,TATACONSUM,0.01,False
+Neighbourhood selection (OR),ADANIPORTS,TATAMOTORS,0.47,False
+Neighbourhood selection (OR),ADANIPORTS,TATASTEEL,0.24,False
+Neighbourhood selection (OR),ADANIPORTS,TCS,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,TECHM,0.0,False
+Neighbourhood selection (OR),ADANIPORTS,TITAN,0.04,False
+Neighbourhood selection (OR),ADANIPORTS,TRENT,0.06,False
+Neighbourhood selection (OR),ADANIPORTS,ULTRACEMCO,0.5,False
+Neighbourhood selection (OR),ADANIPORTS,WIPRO,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,ASIANPAINT,0.64,False
+Neighbourhood selection (OR),APOLLOHOSP,AXISBANK,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,BAJAJ-AUTO,0.16,False
+Neighbourhood selection (OR),APOLLOHOSP,BAJAJFINSV,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,BAJFINANCE,0.17,False
+Neighbourhood selection (OR),APOLLOHOSP,BEL,0.07,False
+Neighbourhood selection (OR),APOLLOHOSP,BHARTIARTL,0.39,False
+Neighbourhood selection (OR),APOLLOHOSP,CIPLA,0.09,False
+Neighbourhood selection (OR),APOLLOHOSP,COALINDIA,0.46,False
+Neighbourhood selection (OR),APOLLOHOSP,DRREDDY,0.26,False
+Neighbourhood selection (OR),APOLLOHOSP,EICHERMOT,0.7,False
+Neighbourhood selection (OR),APOLLOHOSP,ETERNAL,0.4,False
+Neighbourhood selection (OR),APOLLOHOSP,GRASIM,0.04,False
+Neighbourhood selection (OR),APOLLOHOSP,HCLTECH,0.27,False
+Neighbourhood selection (OR),APOLLOHOSP,HDFCBANK,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,HDFCLIFE,0.61,False
+Neighbourhood selection (OR),APOLLOHOSP,HEROMOTOCO,0.1,False
+Neighbourhood selection (OR),APOLLOHOSP,HINDALCO,0.19,False
+Neighbourhood selection (OR),APOLLOHOSP,HINDUNILVR,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,ICICIBANK,0.3,False
+Neighbourhood selection (OR),APOLLOHOSP,INDUSINDBK,0.0,False
+Neighbourhood selection (OR),APOLLOHOSP,INFY,0.0,False
+Neighbourhood selection (OR),APOLLOHOSP,ITC,0.02,False
+Neighbourhood selection (OR),APOLLOHOSP,JIOFIN,0.05,False
+Neighbourhood selection (OR),APOLLOHOSP,JSWSTEEL,0.05,False
+Neighbourhood selection (OR),APOLLOHOSP,KOTAKBANK,0.02,False
+Neighbourhood selection (OR),APOLLOHOSP,LT,0.31,False
+Neighbourhood selection (OR),APOLLOHOSP,M&M,0.03,False
+Neighbourhood selection (OR),APOLLOHOSP,MARUTI,0.01,False
+Neighbourhood selection (OR),APOLLOHOSP,NESTLEIND,0.07,False
+Neighbourhood selection (OR),APOLLOHOSP,NTPC,0.07,False
+Neighbourhood selection (OR),APOLLOHOSP,ONGC,0.1,False
+Neighbourhood selection (OR),APOLLOHOSP,POWERGRID,0.08,False
+Neighbourhood selection (OR),APOLLOHOSP,RELIANCE,0.08,False
+Neighbourhood selection (OR),APOLLOHOSP,SBILIFE,0.02,False
+Neighbourhood selection (OR),APOLLOHOSP,SBIN,0.13,False
+Neighbourhood selection (OR),APOLLOHOSP,SHRIRAMFIN,0.58,False
+Neighbourhood selection (OR),APOLLOHOSP,SUNPHARMA,0.17,False
+Neighbourhood selection (OR),APOLLOHOSP,TATACONSUM,0.45,False
+Neighbourhood selection (OR),APOLLOHOSP,TATAMOTORS,0.0,False
+Neighbourhood selection (OR),APOLLOHOSP,TATASTEEL,0.0,False
+Neighbourhood selection (OR),APOLLOHOSP,TCS,0.02,False
+Neighbourhood selection (OR),APOLLOHOSP,TECHM,0.05,False
+Neighbourhood selection (OR),APOLLOHOSP,TITAN,0.03,False
+Neighbourhood selection (OR),APOLLOHOSP,TRENT,0.0,False
+Neighbourhood selection (OR),APOLLOHOSP,ULTRACEMCO,0.98,True
+Neighbourhood selection (OR),APOLLOHOSP,WIPRO,0.14,False
+Neighbourhood selection (OR),ASIANPAINT,AXISBANK,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,BAJAJ-AUTO,0.06,False
+Neighbourhood selection (OR),ASIANPAINT,BAJAJFINSV,0.46,False
+Neighbourhood selection (OR),ASIANPAINT,BAJFINANCE,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,BEL,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,BHARTIARTL,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,CIPLA,0.21,False
+Neighbourhood selection (OR),ASIANPAINT,COALINDIA,0.01,False
+Neighbourhood selection (OR),ASIANPAINT,DRREDDY,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,EICHERMOT,0.31,False
+Neighbourhood selection (OR),ASIANPAINT,ETERNAL,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,GRASIM,0.14,False
+Neighbourhood selection (OR),ASIANPAINT,HCLTECH,0.03,False
+Neighbourhood selection (OR),ASIANPAINT,HDFCBANK,0.02,False
+Neighbourhood selection (OR),ASIANPAINT,HDFCLIFE,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,HEROMOTOCO,0.19,False
+Neighbourhood selection (OR),ASIANPAINT,HINDALCO,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,HINDUNILVR,0.85,True
+Neighbourhood selection (OR),ASIANPAINT,ICICIBANK,0.05,False
+Neighbourhood selection (OR),ASIANPAINT,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),ASIANPAINT,INFY,0.01,False
+Neighbourhood selection (OR),ASIANPAINT,ITC,0.55,False
+Neighbourhood selection (OR),ASIANPAINT,JIOFIN,0.3,False
+Neighbourhood selection (OR),ASIANPAINT,JSWSTEEL,0.04,False
+Neighbourhood selection (OR),ASIANPAINT,KOTAKBANK,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,LT,0.1,False
+Neighbourhood selection (OR),ASIANPAINT,M&M,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,MARUTI,0.21,False
+Neighbourhood selection (OR),ASIANPAINT,NESTLEIND,0.89,True
+Neighbourhood selection (OR),ASIANPAINT,NTPC,0.86,True
+Neighbourhood selection (OR),ASIANPAINT,ONGC,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,POWERGRID,0.03,False
+Neighbourhood selection (OR),ASIANPAINT,RELIANCE,0.96,True
+Neighbourhood selection (OR),ASIANPAINT,SBILIFE,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,SBIN,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,SHRIRAMFIN,0.11,False
+Neighbourhood selection (OR),ASIANPAINT,SUNPHARMA,0.21,False
+Neighbourhood selection (OR),ASIANPAINT,TATACONSUM,0.36,False
+Neighbourhood selection (OR),ASIANPAINT,TATAMOTORS,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,TATASTEEL,0.04,False
+Neighbourhood selection (OR),ASIANPAINT,TCS,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,TECHM,0.0,False
+Neighbourhood selection (OR),ASIANPAINT,TITAN,0.31,False
+Neighbourhood selection (OR),ASIANPAINT,TRENT,0.04,False
+Neighbourhood selection (OR),ASIANPAINT,ULTRACEMCO,0.06,False
+Neighbourhood selection (OR),ASIANPAINT,WIPRO,0.0,False
+Neighbourhood selection (OR),AXISBANK,BAJAJ-AUTO,0.42,False
+Neighbourhood selection (OR),AXISBANK,BAJAJFINSV,0.96,True
+Neighbourhood selection (OR),AXISBANK,BAJFINANCE,0.09,False
+Neighbourhood selection (OR),AXISBANK,BEL,0.03,False
+Neighbourhood selection (OR),AXISBANK,BHARTIARTL,0.01,False
+Neighbourhood selection (OR),AXISBANK,CIPLA,0.07,False
+Neighbourhood selection (OR),AXISBANK,COALINDIA,0.12,False
+Neighbourhood selection (OR),AXISBANK,DRREDDY,0.05,False
+Neighbourhood selection (OR),AXISBANK,EICHERMOT,0.61,False
+Neighbourhood selection (OR),AXISBANK,ETERNAL,0.0,False
+Neighbourhood selection (OR),AXISBANK,GRASIM,0.25,False
+Neighbourhood selection (OR),AXISBANK,HCLTECH,0.0,False
+Neighbourhood selection (OR),AXISBANK,HDFCBANK,0.99,True
+Neighbourhood selection (OR),AXISBANK,HDFCLIFE,0.09,False
+Neighbourhood selection (OR),AXISBANK,HEROMOTOCO,0.05,False
+Neighbourhood selection (OR),AXISBANK,HINDALCO,0.01,False
+Neighbourhood selection (OR),AXISBANK,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),AXISBANK,ICICIBANK,0.99,True
+Neighbourhood selection (OR),AXISBANK,INDUSINDBK,0.2,False
+Neighbourhood selection (OR),AXISBANK,INFY,0.14,False
+Neighbourhood selection (OR),AXISBANK,ITC,0.0,False
+Neighbourhood selection (OR),AXISBANK,JIOFIN,0.45,False
+Neighbourhood selection (OR),AXISBANK,JSWSTEEL,0.06,False
+Neighbourhood selection (OR),AXISBANK,KOTAKBANK,0.71,False
+Neighbourhood selection (OR),AXISBANK,LT,0.01,False
+Neighbourhood selection (OR),AXISBANK,M&M,0.0,False
+Neighbourhood selection (OR),AXISBANK,MARUTI,0.14,False
+Neighbourhood selection (OR),AXISBANK,NESTLEIND,0.12,False
+Neighbourhood selection (OR),AXISBANK,NTPC,0.22,False
+Neighbourhood selection (OR),AXISBANK,ONGC,0.08,False
+Neighbourhood selection (OR),AXISBANK,POWERGRID,0.12,False
+Neighbourhood selection (OR),AXISBANK,RELIANCE,0.67,False
+Neighbourhood selection (OR),AXISBANK,SBILIFE,0.06,False
+Neighbourhood selection (OR),AXISBANK,SBIN,0.53,False
+Neighbourhood selection (OR),AXISBANK,SHRIRAMFIN,0.82,True
+Neighbourhood selection (OR),AXISBANK,SUNPHARMA,0.04,False
+Neighbourhood selection (OR),AXISBANK,TATACONSUM,0.04,False
+Neighbourhood selection (OR),AXISBANK,TATAMOTORS,0.11,False
+Neighbourhood selection (OR),AXISBANK,TATASTEEL,0.09,False
+Neighbourhood selection (OR),AXISBANK,TCS,0.02,False
+Neighbourhood selection (OR),AXISBANK,TECHM,0.0,False
+Neighbourhood selection (OR),AXISBANK,TITAN,0.0,False
+Neighbourhood selection (OR),AXISBANK,TRENT,0.12,False
+Neighbourhood selection (OR),AXISBANK,ULTRACEMCO,0.11,False
+Neighbourhood selection (OR),AXISBANK,WIPRO,0.02,False
+Neighbourhood selection (OR),BAJAJ-AUTO,BAJAJFINSV,0.17,False
+Neighbourhood selection (OR),BAJAJ-AUTO,BAJFINANCE,0.07,False
+Neighbourhood selection (OR),BAJAJ-AUTO,BEL,0.06,False
+Neighbourhood selection (OR),BAJAJ-AUTO,BHARTIARTL,0.64,False
+Neighbourhood selection (OR),BAJAJ-AUTO,CIPLA,0.01,False
+Neighbourhood selection (OR),BAJAJ-AUTO,COALINDIA,0.19,False
+Neighbourhood selection (OR),BAJAJ-AUTO,DRREDDY,0.08,False
+Neighbourhood selection (OR),BAJAJ-AUTO,EICHERMOT,0.63,False
+Neighbourhood selection (OR),BAJAJ-AUTO,ETERNAL,0.09,False
+Neighbourhood selection (OR),BAJAJ-AUTO,GRASIM,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,HCLTECH,0.15,False
+Neighbourhood selection (OR),BAJAJ-AUTO,HDFCBANK,0.07,False
+Neighbourhood selection (OR),BAJAJ-AUTO,HDFCLIFE,0.06,False
+Neighbourhood selection (OR),BAJAJ-AUTO,HEROMOTOCO,1.0,True
+Neighbourhood selection (OR),BAJAJ-AUTO,HINDALCO,0.02,False
+Neighbourhood selection (OR),BAJAJ-AUTO,HINDUNILVR,0.06,False
+Neighbourhood selection (OR),BAJAJ-AUTO,ICICIBANK,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,INDUSINDBK,0.02,False
+Neighbourhood selection (OR),BAJAJ-AUTO,INFY,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,ITC,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,JIOFIN,0.07,False
+Neighbourhood selection (OR),BAJAJ-AUTO,JSWSTEEL,0.16,False
+Neighbourhood selection (OR),BAJAJ-AUTO,KOTAKBANK,0.08,False
+Neighbourhood selection (OR),BAJAJ-AUTO,LT,0.03,False
+Neighbourhood selection (OR),BAJAJ-AUTO,M&M,0.57,False
+Neighbourhood selection (OR),BAJAJ-AUTO,MARUTI,0.97,True
+Neighbourhood selection (OR),BAJAJ-AUTO,NESTLEIND,0.78,False
+Neighbourhood selection (OR),BAJAJ-AUTO,NTPC,0.01,False
+Neighbourhood selection (OR),BAJAJ-AUTO,ONGC,0.09,False
+Neighbourhood selection (OR),BAJAJ-AUTO,POWERGRID,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,RELIANCE,0.29,False
+Neighbourhood selection (OR),BAJAJ-AUTO,SBILIFE,0.54,False
+Neighbourhood selection (OR),BAJAJ-AUTO,SBIN,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,SHRIRAMFIN,0.05,False
+Neighbourhood selection (OR),BAJAJ-AUTO,SUNPHARMA,0.2,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TATACONSUM,0.08,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TATAMOTORS,0.28,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TATASTEEL,0.13,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TCS,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TECHM,0.01,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TITAN,0.0,False
+Neighbourhood selection (OR),BAJAJ-AUTO,TRENT,0.47,False
+Neighbourhood selection (OR),BAJAJ-AUTO,ULTRACEMCO,0.29,False
+Neighbourhood selection (OR),BAJAJ-AUTO,WIPRO,0.01,False
+Neighbourhood selection (OR),BAJAJFINSV,BAJFINANCE,1.0,True
+Neighbourhood selection (OR),BAJAJFINSV,BEL,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,BHARTIARTL,0.04,False
+Neighbourhood selection (OR),BAJAJFINSV,CIPLA,0.02,False
+Neighbourhood selection (OR),BAJAJFINSV,COALINDIA,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,DRREDDY,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,EICHERMOT,0.57,False
+Neighbourhood selection (OR),BAJAJFINSV,ETERNAL,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,GRASIM,0.2,False
+Neighbourhood selection (OR),BAJAJFINSV,HCLTECH,0.47,False
+Neighbourhood selection (OR),BAJAJFINSV,HDFCBANK,0.03,False
+Neighbourhood selection (OR),BAJAJFINSV,HDFCLIFE,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,HEROMOTOCO,0.08,False
+Neighbourhood selection (OR),BAJAJFINSV,HINDALCO,0.01,False
+Neighbourhood selection (OR),BAJAJFINSV,HINDUNILVR,0.07,False
+Neighbourhood selection (OR),BAJAJFINSV,ICICIBANK,0.13,False
+Neighbourhood selection (OR),BAJAJFINSV,INDUSINDBK,0.44,False
+Neighbourhood selection (OR),BAJAJFINSV,INFY,0.2,False
+Neighbourhood selection (OR),BAJAJFINSV,ITC,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,JIOFIN,0.03,False
+Neighbourhood selection (OR),BAJAJFINSV,JSWSTEEL,0.06,False
+Neighbourhood selection (OR),BAJAJFINSV,KOTAKBANK,0.34,False
+Neighbourhood selection (OR),BAJAJFINSV,LT,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,M&M,0.15,False
+Neighbourhood selection (OR),BAJAJFINSV,MARUTI,0.32,False
+Neighbourhood selection (OR),BAJAJFINSV,NESTLEIND,0.14,False
+Neighbourhood selection (OR),BAJAJFINSV,NTPC,0.03,False
+Neighbourhood selection (OR),BAJAJFINSV,ONGC,0.03,False
+Neighbourhood selection (OR),BAJAJFINSV,POWERGRID,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,RELIANCE,0.39,False
+Neighbourhood selection (OR),BAJAJFINSV,SBILIFE,0.7,False
+Neighbourhood selection (OR),BAJAJFINSV,SBIN,0.27,False
+Neighbourhood selection (OR),BAJAJFINSV,SHRIRAMFIN,0.65,False
+Neighbourhood selection (OR),BAJAJFINSV,SUNPHARMA,0.02,False
+Neighbourhood selection (OR),BAJAJFINSV,TATACONSUM,0.32,False
+Neighbourhood selection (OR),BAJAJFINSV,TATAMOTORS,0.27,False
+Neighbourhood selection (OR),BAJAJFINSV,TATASTEEL,0.53,False
+Neighbourhood selection (OR),BAJAJFINSV,TCS,0.08,False
+Neighbourhood selection (OR),BAJAJFINSV,TECHM,0.0,False
+Neighbourhood selection (OR),BAJAJFINSV,TITAN,0.22,False
+Neighbourhood selection (OR),BAJAJFINSV,TRENT,0.04,False
+Neighbourhood selection (OR),BAJAJFINSV,ULTRACEMCO,0.47,False
+Neighbourhood selection (OR),BAJAJFINSV,WIPRO,0.05,False
+Neighbourhood selection (OR),BAJFINANCE,BEL,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,BHARTIARTL,0.06,False
+Neighbourhood selection (OR),BAJFINANCE,CIPLA,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,COALINDIA,0.01,False
+Neighbourhood selection (OR),BAJFINANCE,DRREDDY,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,EICHERMOT,0.09,False
+Neighbourhood selection (OR),BAJFINANCE,ETERNAL,0.06,False
+Neighbourhood selection (OR),BAJFINANCE,GRASIM,0.23,False
+Neighbourhood selection (OR),BAJFINANCE,HCLTECH,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,HDFCBANK,0.77,False
+Neighbourhood selection (OR),BAJFINANCE,HDFCLIFE,0.02,False
+Neighbourhood selection (OR),BAJFINANCE,HEROMOTOCO,0.01,False
+Neighbourhood selection (OR),BAJFINANCE,HINDALCO,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,ICICIBANK,0.05,False
+Neighbourhood selection (OR),BAJFINANCE,INDUSINDBK,0.07,False
+Neighbourhood selection (OR),BAJFINANCE,INFY,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,ITC,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,JIOFIN,0.15,False
+Neighbourhood selection (OR),BAJFINANCE,JSWSTEEL,0.1,False
+Neighbourhood selection (OR),BAJFINANCE,KOTAKBANK,0.47,False
+Neighbourhood selection (OR),BAJFINANCE,LT,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,M&M,0.23,False
+Neighbourhood selection (OR),BAJFINANCE,MARUTI,0.71,False
+Neighbourhood selection (OR),BAJFINANCE,NESTLEIND,0.06,False
+Neighbourhood selection (OR),BAJFINANCE,NTPC,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,ONGC,0.01,False
+Neighbourhood selection (OR),BAJFINANCE,POWERGRID,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,RELIANCE,0.01,False
+Neighbourhood selection (OR),BAJFINANCE,SBILIFE,0.42,False
+Neighbourhood selection (OR),BAJFINANCE,SBIN,0.2,False
+Neighbourhood selection (OR),BAJFINANCE,SHRIRAMFIN,0.99,True
+Neighbourhood selection (OR),BAJFINANCE,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,TATACONSUM,0.05,False
+Neighbourhood selection (OR),BAJFINANCE,TATAMOTORS,0.05,False
+Neighbourhood selection (OR),BAJFINANCE,TATASTEEL,0.03,False
+Neighbourhood selection (OR),BAJFINANCE,TCS,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,TECHM,0.0,False
+Neighbourhood selection (OR),BAJFINANCE,TITAN,0.03,False
+Neighbourhood selection (OR),BAJFINANCE,TRENT,0.01,False
+Neighbourhood selection (OR),BAJFINANCE,ULTRACEMCO,0.05,False
+Neighbourhood selection (OR),BAJFINANCE,WIPRO,0.26,False
+Neighbourhood selection (OR),BEL,BHARTIARTL,0.02,False
+Neighbourhood selection (OR),BEL,CIPLA,0.05,False
+Neighbourhood selection (OR),BEL,COALINDIA,0.9,True
+Neighbourhood selection (OR),BEL,DRREDDY,0.0,False
+Neighbourhood selection (OR),BEL,EICHERMOT,0.15,False
+Neighbourhood selection (OR),BEL,ETERNAL,0.05,False
+Neighbourhood selection (OR),BEL,GRASIM,0.33,False
+Neighbourhood selection (OR),BEL,HCLTECH,0.0,False
+Neighbourhood selection (OR),BEL,HDFCBANK,0.01,False
+Neighbourhood selection (OR),BEL,HDFCLIFE,0.9,True
+Neighbourhood selection (OR),BEL,HEROMOTOCO,0.04,False
+Neighbourhood selection (OR),BEL,HINDALCO,0.26,False
+Neighbourhood selection (OR),BEL,HINDUNILVR,0.05,False
+Neighbourhood selection (OR),BEL,ICICIBANK,0.01,False
+Neighbourhood selection (OR),BEL,INDUSINDBK,0.0,False
+Neighbourhood selection (OR),BEL,INFY,0.0,False
+Neighbourhood selection (OR),BEL,ITC,0.06,False
+Neighbourhood selection (OR),BEL,JIOFIN,0.96,True
+Neighbourhood selection (OR),BEL,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),BEL,KOTAKBANK,0.02,False
+Neighbourhood selection (OR),BEL,LT,0.91,True
+Neighbourhood selection (OR),BEL,M&M,0.27,False
+Neighbourhood selection (OR),BEL,MARUTI,0.0,False
+Neighbourhood selection (OR),BEL,NESTLEIND,0.08,False
+Neighbourhood selection (OR),BEL,NTPC,0.21,False
+Neighbourhood selection (OR),BEL,ONGC,0.38,False
+Neighbourhood selection (OR),BEL,POWERGRID,0.44,False
+Neighbourhood selection (OR),BEL,RELIANCE,0.11,False
+Neighbourhood selection (OR),BEL,SBILIFE,0.0,False
+Neighbourhood selection (OR),BEL,SBIN,1.0,True
+Neighbourhood selection (OR),BEL,SHRIRAMFIN,0.01,False
+Neighbourhood selection (OR),BEL,SUNPHARMA,0.15,False
+Neighbourhood selection (OR),BEL,TATACONSUM,0.06,False
+Neighbourhood selection (OR),BEL,TATAMOTORS,0.22,False
+Neighbourhood selection (OR),BEL,TATASTEEL,0.44,False
+Neighbourhood selection (OR),BEL,TCS,0.0,False
+Neighbourhood selection (OR),BEL,TECHM,0.06,False
+Neighbourhood selection (OR),BEL,TITAN,0.0,False
+Neighbourhood selection (OR),BEL,TRENT,0.44,False
+Neighbourhood selection (OR),BEL,ULTRACEMCO,0.41,False
+Neighbourhood selection (OR),BEL,WIPRO,0.02,False
+Neighbourhood selection (OR),BHARTIARTL,CIPLA,0.14,False
+Neighbourhood selection (OR),BHARTIARTL,COALINDIA,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,DRREDDY,0.0,False
+Neighbourhood selection (OR),BHARTIARTL,EICHERMOT,0.09,False
+Neighbourhood selection (OR),BHARTIARTL,ETERNAL,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,GRASIM,0.12,False
+Neighbourhood selection (OR),BHARTIARTL,HCLTECH,0.56,False
+Neighbourhood selection (OR),BHARTIARTL,HDFCBANK,0.02,False
+Neighbourhood selection (OR),BHARTIARTL,HDFCLIFE,0.51,False
+Neighbourhood selection (OR),BHARTIARTL,HEROMOTOCO,0.08,False
+Neighbourhood selection (OR),BHARTIARTL,HINDALCO,0.03,False
+Neighbourhood selection (OR),BHARTIARTL,HINDUNILVR,0.44,False
+Neighbourhood selection (OR),BHARTIARTL,ICICIBANK,0.94,True
+Neighbourhood selection (OR),BHARTIARTL,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,INFY,0.38,False
+Neighbourhood selection (OR),BHARTIARTL,ITC,0.05,False
+Neighbourhood selection (OR),BHARTIARTL,JIOFIN,0.0,False
+Neighbourhood selection (OR),BHARTIARTL,JSWSTEEL,0.81,True
+Neighbourhood selection (OR),BHARTIARTL,KOTAKBANK,0.21,False
+Neighbourhood selection (OR),BHARTIARTL,LT,0.0,False
+Neighbourhood selection (OR),BHARTIARTL,M&M,0.84,True
+Neighbourhood selection (OR),BHARTIARTL,MARUTI,0.58,False
+Neighbourhood selection (OR),BHARTIARTL,NESTLEIND,0.42,False
+Neighbourhood selection (OR),BHARTIARTL,NTPC,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,ONGC,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,POWERGRID,0.22,False
+Neighbourhood selection (OR),BHARTIARTL,RELIANCE,0.39,False
+Neighbourhood selection (OR),BHARTIARTL,SBILIFE,0.07,False
+Neighbourhood selection (OR),BHARTIARTL,SBIN,0.0,False
+Neighbourhood selection (OR),BHARTIARTL,SHRIRAMFIN,0.1,False
+Neighbourhood selection (OR),BHARTIARTL,SUNPHARMA,0.74,False
+Neighbourhood selection (OR),BHARTIARTL,TATACONSUM,0.4,False
+Neighbourhood selection (OR),BHARTIARTL,TATAMOTORS,0.01,False
+Neighbourhood selection (OR),BHARTIARTL,TATASTEEL,0.12,False
+Neighbourhood selection (OR),BHARTIARTL,TCS,0.15,False
+Neighbourhood selection (OR),BHARTIARTL,TECHM,0.28,False
+Neighbourhood selection (OR),BHARTIARTL,TITAN,0.6,False
+Neighbourhood selection (OR),BHARTIARTL,TRENT,0.07,False
+Neighbourhood selection (OR),BHARTIARTL,ULTRACEMCO,0.1,False
+Neighbourhood selection (OR),BHARTIARTL,WIPRO,0.13,False
+Neighbourhood selection (OR),CIPLA,COALINDIA,0.04,False
+Neighbourhood selection (OR),CIPLA,DRREDDY,1.0,True
+Neighbourhood selection (OR),CIPLA,EICHERMOT,0.04,False
+Neighbourhood selection (OR),CIPLA,ETERNAL,0.0,False
+Neighbourhood selection (OR),CIPLA,GRASIM,0.14,False
+Neighbourhood selection (OR),CIPLA,HCLTECH,0.0,False
+Neighbourhood selection (OR),CIPLA,HDFCBANK,0.0,False
+Neighbourhood selection (OR),CIPLA,HDFCLIFE,0.05,False
+Neighbourhood selection (OR),CIPLA,HEROMOTOCO,0.05,False
+Neighbourhood selection (OR),CIPLA,HINDALCO,0.02,False
+Neighbourhood selection (OR),CIPLA,HINDUNILVR,0.04,False
+Neighbourhood selection (OR),CIPLA,ICICIBANK,0.01,False
+Neighbourhood selection (OR),CIPLA,INDUSINDBK,0.1,False
+Neighbourhood selection (OR),CIPLA,INFY,0.07,False
+Neighbourhood selection (OR),CIPLA,ITC,0.02,False
+Neighbourhood selection (OR),CIPLA,JIOFIN,0.69,False
+Neighbourhood selection (OR),CIPLA,JSWSTEEL,0.08,False
+Neighbourhood selection (OR),CIPLA,KOTAKBANK,0.0,False
+Neighbourhood selection (OR),CIPLA,LT,0.59,False
+Neighbourhood selection (OR),CIPLA,M&M,0.69,False
+Neighbourhood selection (OR),CIPLA,MARUTI,0.0,False
+Neighbourhood selection (OR),CIPLA,NESTLEIND,0.0,False
+Neighbourhood selection (OR),CIPLA,NTPC,0.36,False
+Neighbourhood selection (OR),CIPLA,ONGC,0.09,False
+Neighbourhood selection (OR),CIPLA,POWERGRID,0.11,False
+Neighbourhood selection (OR),CIPLA,RELIANCE,0.17,False
+Neighbourhood selection (OR),CIPLA,SBILIFE,0.12,False
+Neighbourhood selection (OR),CIPLA,SBIN,0.1,False
+Neighbourhood selection (OR),CIPLA,SHRIRAMFIN,0.33,False
+Neighbourhood selection (OR),CIPLA,SUNPHARMA,0.92,True
+Neighbourhood selection (OR),CIPLA,TATACONSUM,0.0,False
+Neighbourhood selection (OR),CIPLA,TATAMOTORS,0.03,False
+Neighbourhood selection (OR),CIPLA,TATASTEEL,0.11,False
+Neighbourhood selection (OR),CIPLA,TCS,0.01,False
+Neighbourhood selection (OR),CIPLA,TECHM,0.09,False
+Neighbourhood selection (OR),CIPLA,TITAN,0.05,False
+Neighbourhood selection (OR),CIPLA,TRENT,0.04,False
+Neighbourhood selection (OR),CIPLA,ULTRACEMCO,0.12,False
+Neighbourhood selection (OR),CIPLA,WIPRO,0.02,False
+Neighbourhood selection (OR),COALINDIA,DRREDDY,0.3,False
+Neighbourhood selection (OR),COALINDIA,EICHERMOT,0.08,False
+Neighbourhood selection (OR),COALINDIA,ETERNAL,0.34,False
+Neighbourhood selection (OR),COALINDIA,GRASIM,0.08,False
+Neighbourhood selection (OR),COALINDIA,HCLTECH,0.0,False
+Neighbourhood selection (OR),COALINDIA,HDFCBANK,0.27,False
+Neighbourhood selection (OR),COALINDIA,HDFCLIFE,0.18,False
+Neighbourhood selection (OR),COALINDIA,HEROMOTOCO,0.14,False
+Neighbourhood selection (OR),COALINDIA,HINDALCO,0.44,False
+Neighbourhood selection (OR),COALINDIA,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),COALINDIA,ICICIBANK,0.0,False
+Neighbourhood selection (OR),COALINDIA,INDUSINDBK,0.13,False
+Neighbourhood selection (OR),COALINDIA,INFY,0.0,False
+Neighbourhood selection (OR),COALINDIA,ITC,0.28,False
+Neighbourhood selection (OR),COALINDIA,JIOFIN,0.39,False
+Neighbourhood selection (OR),COALINDIA,JSWSTEEL,0.03,False
+Neighbourhood selection (OR),COALINDIA,KOTAKBANK,0.02,False
+Neighbourhood selection (OR),COALINDIA,LT,0.56,False
+Neighbourhood selection (OR),COALINDIA,M&M,0.0,False
+Neighbourhood selection (OR),COALINDIA,MARUTI,0.11,False
+Neighbourhood selection (OR),COALINDIA,NESTLEIND,0.0,False
+Neighbourhood selection (OR),COALINDIA,NTPC,0.85,True
+Neighbourhood selection (OR),COALINDIA,ONGC,1.0,True
+Neighbourhood selection (OR),COALINDIA,POWERGRID,0.8,True
+Neighbourhood selection (OR),COALINDIA,RELIANCE,0.73,False
+Neighbourhood selection (OR),COALINDIA,SBILIFE,0.1,False
+Neighbourhood selection (OR),COALINDIA,SBIN,0.07,False
+Neighbourhood selection (OR),COALINDIA,SHRIRAMFIN,0.25,False
+Neighbourhood selection (OR),COALINDIA,SUNPHARMA,0.08,False
+Neighbourhood selection (OR),COALINDIA,TATACONSUM,0.03,False
+Neighbourhood selection (OR),COALINDIA,TATAMOTORS,0.09,False
+Neighbourhood selection (OR),COALINDIA,TATASTEEL,0.94,True
+Neighbourhood selection (OR),COALINDIA,TCS,0.0,False
+Neighbourhood selection (OR),COALINDIA,TECHM,0.0,False
+Neighbourhood selection (OR),COALINDIA,TITAN,0.0,False
+Neighbourhood selection (OR),COALINDIA,TRENT,0.38,False
+Neighbourhood selection (OR),COALINDIA,ULTRACEMCO,0.08,False
+Neighbourhood selection (OR),COALINDIA,WIPRO,0.01,False
+Neighbourhood selection (OR),DRREDDY,EICHERMOT,0.08,False
+Neighbourhood selection (OR),DRREDDY,ETERNAL,0.27,False
+Neighbourhood selection (OR),DRREDDY,GRASIM,0.03,False
+Neighbourhood selection (OR),DRREDDY,HCLTECH,0.08,False
+Neighbourhood selection (OR),DRREDDY,HDFCBANK,0.02,False
+Neighbourhood selection (OR),DRREDDY,HDFCLIFE,0.0,False
+Neighbourhood selection (OR),DRREDDY,HEROMOTOCO,0.36,False
+Neighbourhood selection (OR),DRREDDY,HINDALCO,0.31,False
+Neighbourhood selection (OR),DRREDDY,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),DRREDDY,ICICIBANK,0.01,False
+Neighbourhood selection (OR),DRREDDY,INDUSINDBK,0.08,False
+Neighbourhood selection (OR),DRREDDY,INFY,0.13,False
+Neighbourhood selection (OR),DRREDDY,ITC,0.0,False
+Neighbourhood selection (OR),DRREDDY,JIOFIN,0.01,False
+Neighbourhood selection (OR),DRREDDY,JSWSTEEL,0.2,False
+Neighbourhood selection (OR),DRREDDY,KOTAKBANK,0.0,False
+Neighbourhood selection (OR),DRREDDY,LT,0.08,False
+Neighbourhood selection (OR),DRREDDY,M&M,0.28,False
+Neighbourhood selection (OR),DRREDDY,MARUTI,0.09,False
+Neighbourhood selection (OR),DRREDDY,NESTLEIND,0.0,False
+Neighbourhood selection (OR),DRREDDY,NTPC,0.01,False
+Neighbourhood selection (OR),DRREDDY,ONGC,0.64,False
+Neighbourhood selection (OR),DRREDDY,POWERGRID,0.19,False
+Neighbourhood selection (OR),DRREDDY,RELIANCE,0.05,False
+Neighbourhood selection (OR),DRREDDY,SBILIFE,0.04,False
+Neighbourhood selection (OR),DRREDDY,SBIN,0.0,False
+Neighbourhood selection (OR),DRREDDY,SHRIRAMFIN,0.04,False
+Neighbourhood selection (OR),DRREDDY,SUNPHARMA,0.93,True
+Neighbourhood selection (OR),DRREDDY,TATACONSUM,0.02,False
+Neighbourhood selection (OR),DRREDDY,TATAMOTORS,0.15,False
+Neighbourhood selection (OR),DRREDDY,TATASTEEL,0.0,False
+Neighbourhood selection (OR),DRREDDY,TCS,0.18,False
+Neighbourhood selection (OR),DRREDDY,TECHM,0.0,False
+Neighbourhood selection (OR),DRREDDY,TITAN,0.01,False
+Neighbourhood selection (OR),DRREDDY,TRENT,0.19,False
+Neighbourhood selection (OR),DRREDDY,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),DRREDDY,WIPRO,0.31,False
+Neighbourhood selection (OR),EICHERMOT,ETERNAL,0.08,False
+Neighbourhood selection (OR),EICHERMOT,GRASIM,0.78,False
+Neighbourhood selection (OR),EICHERMOT,HCLTECH,0.01,False
+Neighbourhood selection (OR),EICHERMOT,HDFCBANK,0.0,False
+Neighbourhood selection (OR),EICHERMOT,HDFCLIFE,0.08,False
+Neighbourhood selection (OR),EICHERMOT,HEROMOTOCO,0.68,False
+Neighbourhood selection (OR),EICHERMOT,HINDALCO,0.15,False
+Neighbourhood selection (OR),EICHERMOT,HINDUNILVR,0.09,False
+Neighbourhood selection (OR),EICHERMOT,ICICIBANK,0.45,False
+Neighbourhood selection (OR),EICHERMOT,INDUSINDBK,0.16,False
+Neighbourhood selection (OR),EICHERMOT,INFY,0.0,False
+Neighbourhood selection (OR),EICHERMOT,ITC,0.34,False
+Neighbourhood selection (OR),EICHERMOT,JIOFIN,0.24,False
+Neighbourhood selection (OR),EICHERMOT,JSWSTEEL,0.48,False
+Neighbourhood selection (OR),EICHERMOT,KOTAKBANK,0.45,False
+Neighbourhood selection (OR),EICHERMOT,LT,0.13,False
+Neighbourhood selection (OR),EICHERMOT,M&M,0.92,True
+Neighbourhood selection (OR),EICHERMOT,MARUTI,0.66,False
+Neighbourhood selection (OR),EICHERMOT,NESTLEIND,0.09,False
+Neighbourhood selection (OR),EICHERMOT,NTPC,0.56,False
+Neighbourhood selection (OR),EICHERMOT,ONGC,0.05,False
+Neighbourhood selection (OR),EICHERMOT,POWERGRID,0.14,False
+Neighbourhood selection (OR),EICHERMOT,RELIANCE,0.35,False
+Neighbourhood selection (OR),EICHERMOT,SBILIFE,0.12,False
+Neighbourhood selection (OR),EICHERMOT,SBIN,0.08,False
+Neighbourhood selection (OR),EICHERMOT,SHRIRAMFIN,0.47,False
+Neighbourhood selection (OR),EICHERMOT,SUNPHARMA,0.3,False
+Neighbourhood selection (OR),EICHERMOT,TATACONSUM,0.08,False
+Neighbourhood selection (OR),EICHERMOT,TATAMOTORS,0.14,False
+Neighbourhood selection (OR),EICHERMOT,TATASTEEL,0.17,False
+Neighbourhood selection (OR),EICHERMOT,TCS,0.02,False
+Neighbourhood selection (OR),EICHERMOT,TECHM,0.07,False
+Neighbourhood selection (OR),EICHERMOT,TITAN,0.8,True
+Neighbourhood selection (OR),EICHERMOT,TRENT,0.73,False
+Neighbourhood selection (OR),EICHERMOT,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),EICHERMOT,WIPRO,0.41,False
+Neighbourhood selection (OR),ETERNAL,GRASIM,0.0,False
+Neighbourhood selection (OR),ETERNAL,HCLTECH,0.0,False
+Neighbourhood selection (OR),ETERNAL,HDFCBANK,0.77,False
+Neighbourhood selection (OR),ETERNAL,HDFCLIFE,0.02,False
+Neighbourhood selection (OR),ETERNAL,HEROMOTOCO,0.01,False
+Neighbourhood selection (OR),ETERNAL,HINDALCO,0.0,False
+Neighbourhood selection (OR),ETERNAL,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),ETERNAL,ICICIBANK,0.25,False
+Neighbourhood selection (OR),ETERNAL,INDUSINDBK,0.0,False
+Neighbourhood selection (OR),ETERNAL,INFY,0.23,False
+Neighbourhood selection (OR),ETERNAL,ITC,0.1,False
+Neighbourhood selection (OR),ETERNAL,JIOFIN,0.95,True
+Neighbourhood selection (OR),ETERNAL,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),ETERNAL,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),ETERNAL,LT,0.01,False
+Neighbourhood selection (OR),ETERNAL,M&M,0.12,False
+Neighbourhood selection (OR),ETERNAL,MARUTI,0.42,False
+Neighbourhood selection (OR),ETERNAL,NESTLEIND,0.04,False
+Neighbourhood selection (OR),ETERNAL,NTPC,0.08,False
+Neighbourhood selection (OR),ETERNAL,ONGC,0.0,False
+Neighbourhood selection (OR),ETERNAL,POWERGRID,0.19,False
+Neighbourhood selection (OR),ETERNAL,RELIANCE,0.01,False
+Neighbourhood selection (OR),ETERNAL,SBILIFE,0.25,False
+Neighbourhood selection (OR),ETERNAL,SBIN,0.03,False
+Neighbourhood selection (OR),ETERNAL,SHRIRAMFIN,0.69,False
+Neighbourhood selection (OR),ETERNAL,SUNPHARMA,0.09,False
+Neighbourhood selection (OR),ETERNAL,TATACONSUM,0.03,False
+Neighbourhood selection (OR),ETERNAL,TATAMOTORS,0.0,False
+Neighbourhood selection (OR),ETERNAL,TATASTEEL,0.01,False
+Neighbourhood selection (OR),ETERNAL,TCS,0.04,False
+Neighbourhood selection (OR),ETERNAL,TECHM,0.18,False
+Neighbourhood selection (OR),ETERNAL,TITAN,0.21,False
+Neighbourhood selection (OR),ETERNAL,TRENT,0.68,False
+Neighbourhood selection (OR),ETERNAL,ULTRACEMCO,0.01,False
+Neighbourhood selection (OR),ETERNAL,WIPRO,0.05,False
+Neighbourhood selection (OR),GRASIM,HCLTECH,0.02,False
+Neighbourhood selection (OR),GRASIM,HDFCBANK,0.36,False
+Neighbourhood selection (OR),GRASIM,HDFCLIFE,0.5,False
+Neighbourhood selection (OR),GRASIM,HEROMOTOCO,0.19,False
+Neighbourhood selection (OR),GRASIM,HINDALCO,0.8,True
+Neighbourhood selection (OR),GRASIM,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),GRASIM,ICICIBANK,0.23,False
+Neighbourhood selection (OR),GRASIM,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),GRASIM,INFY,0.11,False
+Neighbourhood selection (OR),GRASIM,ITC,0.09,False
+Neighbourhood selection (OR),GRASIM,JIOFIN,0.05,False
+Neighbourhood selection (OR),GRASIM,JSWSTEEL,0.96,True
+Neighbourhood selection (OR),GRASIM,KOTAKBANK,0.04,False
+Neighbourhood selection (OR),GRASIM,LT,0.12,False
+Neighbourhood selection (OR),GRASIM,M&M,0.01,False
+Neighbourhood selection (OR),GRASIM,MARUTI,0.01,False
+Neighbourhood selection (OR),GRASIM,NESTLEIND,0.0,False
+Neighbourhood selection (OR),GRASIM,NTPC,0.41,False
+Neighbourhood selection (OR),GRASIM,ONGC,0.05,False
+Neighbourhood selection (OR),GRASIM,POWERGRID,0.06,False
+Neighbourhood selection (OR),GRASIM,RELIANCE,0.45,False
+Neighbourhood selection (OR),GRASIM,SBILIFE,0.06,False
+Neighbourhood selection (OR),GRASIM,SBIN,0.16,False
+Neighbourhood selection (OR),GRASIM,SHRIRAMFIN,0.27,False
+Neighbourhood selection (OR),GRASIM,SUNPHARMA,0.31,False
+Neighbourhood selection (OR),GRASIM,TATACONSUM,0.52,False
+Neighbourhood selection (OR),GRASIM,TATAMOTORS,0.02,False
+Neighbourhood selection (OR),GRASIM,TATASTEEL,0.12,False
+Neighbourhood selection (OR),GRASIM,TCS,0.03,False
+Neighbourhood selection (OR),GRASIM,TECHM,0.03,False
+Neighbourhood selection (OR),GRASIM,TITAN,0.27,False
+Neighbourhood selection (OR),GRASIM,TRENT,0.55,False
+Neighbourhood selection (OR),GRASIM,ULTRACEMCO,1.0,True
+Neighbourhood selection (OR),GRASIM,WIPRO,0.28,False
+Neighbourhood selection (OR),HCLTECH,HDFCBANK,0.0,False
+Neighbourhood selection (OR),HCLTECH,HDFCLIFE,0.0,False
+Neighbourhood selection (OR),HCLTECH,HEROMOTOCO,0.02,False
+Neighbourhood selection (OR),HCLTECH,HINDALCO,0.11,False
+Neighbourhood selection (OR),HCLTECH,HINDUNILVR,0.28,False
+Neighbourhood selection (OR),HCLTECH,ICICIBANK,0.16,False
+Neighbourhood selection (OR),HCLTECH,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),HCLTECH,INFY,1.0,True
+Neighbourhood selection (OR),HCLTECH,ITC,0.07,False
+Neighbourhood selection (OR),HCLTECH,JIOFIN,0.02,False
+Neighbourhood selection (OR),HCLTECH,JSWSTEEL,0.17,False
+Neighbourhood selection (OR),HCLTECH,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),HCLTECH,LT,0.39,False
+Neighbourhood selection (OR),HCLTECH,M&M,0.0,False
+Neighbourhood selection (OR),HCLTECH,MARUTI,0.01,False
+Neighbourhood selection (OR),HCLTECH,NESTLEIND,0.04,False
+Neighbourhood selection (OR),HCLTECH,NTPC,0.0,False
+Neighbourhood selection (OR),HCLTECH,ONGC,0.0,False
+Neighbourhood selection (OR),HCLTECH,POWERGRID,0.07,False
+Neighbourhood selection (OR),HCLTECH,RELIANCE,0.61,False
+Neighbourhood selection (OR),HCLTECH,SBILIFE,0.02,False
+Neighbourhood selection (OR),HCLTECH,SBIN,0.0,False
+Neighbourhood selection (OR),HCLTECH,SHRIRAMFIN,0.05,False
+Neighbourhood selection (OR),HCLTECH,SUNPHARMA,0.03,False
+Neighbourhood selection (OR),HCLTECH,TATACONSUM,0.02,False
+Neighbourhood selection (OR),HCLTECH,TATAMOTORS,0.11,False
+Neighbourhood selection (OR),HCLTECH,TATASTEEL,0.0,False
+Neighbourhood selection (OR),HCLTECH,TCS,1.0,True
+Neighbourhood selection (OR),HCLTECH,TECHM,0.99,True
+Neighbourhood selection (OR),HCLTECH,TITAN,0.35,False
+Neighbourhood selection (OR),HCLTECH,TRENT,0.03,False
+Neighbourhood selection (OR),HCLTECH,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),HCLTECH,WIPRO,0.39,False
+Neighbourhood selection (OR),HDFCBANK,HDFCLIFE,0.08,False
+Neighbourhood selection (OR),HDFCBANK,HEROMOTOCO,0.01,False
+Neighbourhood selection (OR),HDFCBANK,HINDALCO,0.07,False
+Neighbourhood selection (OR),HDFCBANK,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),HDFCBANK,ICICIBANK,0.85,True
+Neighbourhood selection (OR),HDFCBANK,INDUSINDBK,0.0,False
+Neighbourhood selection (OR),HDFCBANK,INFY,0.0,False
+Neighbourhood selection (OR),HDFCBANK,ITC,0.01,False
+Neighbourhood selection (OR),HDFCBANK,JIOFIN,0.28,False
+Neighbourhood selection (OR),HDFCBANK,JSWSTEEL,0.17,False
+Neighbourhood selection (OR),HDFCBANK,KOTAKBANK,0.53,False
+Neighbourhood selection (OR),HDFCBANK,LT,0.65,False
+Neighbourhood selection (OR),HDFCBANK,M&M,0.11,False
+Neighbourhood selection (OR),HDFCBANK,MARUTI,0.1,False
+Neighbourhood selection (OR),HDFCBANK,NESTLEIND,0.0,False
+Neighbourhood selection (OR),HDFCBANK,NTPC,0.05,False
+Neighbourhood selection (OR),HDFCBANK,ONGC,0.0,False
+Neighbourhood selection (OR),HDFCBANK,POWERGRID,0.65,False
+Neighbourhood selection (OR),HDFCBANK,RELIANCE,0.19,False
+Neighbourhood selection (OR),HDFCBANK,SBILIFE,0.0,False
+Neighbourhood selection (OR),HDFCBANK,SBIN,0.08,False
+Neighbourhood selection (OR),HDFCBANK,SHRIRAMFIN,0.75,False
+Neighbourhood selection (OR),HDFCBANK,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),HDFCBANK,TATACONSUM,0.22,False
+Neighbourhood selection (OR),HDFCBANK,TATAMOTORS,0.01,False
+Neighbourhood selection (OR),HDFCBANK,TATASTEEL,0.12,False
+Neighbourhood selection (OR),HDFCBANK,TCS,0.0,False
+Neighbourhood selection (OR),HDFCBANK,TECHM,0.04,False
+Neighbourhood selection (OR),HDFCBANK,TITAN,0.03,False
+Neighbourhood selection (OR),HDFCBANK,TRENT,0.01,False
+Neighbourhood selection (OR),HDFCBANK,ULTRACEMCO,0.27,False
+Neighbourhood selection (OR),HDFCBANK,WIPRO,0.02,False
+Neighbourhood selection (OR),HDFCLIFE,HEROMOTOCO,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,HINDALCO,0.01,False
+Neighbourhood selection (OR),HDFCLIFE,HINDUNILVR,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,ICICIBANK,0.22,False
+Neighbourhood selection (OR),HDFCLIFE,INDUSINDBK,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,INFY,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,ITC,0.17,False
+Neighbourhood selection (OR),HDFCLIFE,JIOFIN,0.55,False
+Neighbourhood selection (OR),HDFCLIFE,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,KOTAKBANK,0.06,False
+Neighbourhood selection (OR),HDFCLIFE,LT,0.02,False
+Neighbourhood selection (OR),HDFCLIFE,M&M,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,MARUTI,0.01,False
+Neighbourhood selection (OR),HDFCLIFE,NESTLEIND,0.02,False
+Neighbourhood selection (OR),HDFCLIFE,NTPC,0.19,False
+Neighbourhood selection (OR),HDFCLIFE,ONGC,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,POWERGRID,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,RELIANCE,0.04,False
+Neighbourhood selection (OR),HDFCLIFE,SBILIFE,1.0,True
+Neighbourhood selection (OR),HDFCLIFE,SBIN,0.11,False
+Neighbourhood selection (OR),HDFCLIFE,SHRIRAMFIN,0.43,False
+Neighbourhood selection (OR),HDFCLIFE,SUNPHARMA,0.05,False
+Neighbourhood selection (OR),HDFCLIFE,TATACONSUM,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,TATAMOTORS,0.02,False
+Neighbourhood selection (OR),HDFCLIFE,TATASTEEL,0.06,False
+Neighbourhood selection (OR),HDFCLIFE,TCS,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,TECHM,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,TITAN,0.0,False
+Neighbourhood selection (OR),HDFCLIFE,TRENT,0.03,False
+Neighbourhood selection (OR),HDFCLIFE,ULTRACEMCO,0.01,False
+Neighbourhood selection (OR),HDFCLIFE,WIPRO,0.02,False
+Neighbourhood selection (OR),HEROMOTOCO,HINDALCO,0.12,False
+Neighbourhood selection (OR),HEROMOTOCO,HINDUNILVR,0.01,False
+Neighbourhood selection (OR),HEROMOTOCO,ICICIBANK,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,INDUSINDBK,0.13,False
+Neighbourhood selection (OR),HEROMOTOCO,INFY,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,ITC,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,JIOFIN,0.8,True
+Neighbourhood selection (OR),HEROMOTOCO,JSWSTEEL,0.44,False
+Neighbourhood selection (OR),HEROMOTOCO,KOTAKBANK,0.09,False
+Neighbourhood selection (OR),HEROMOTOCO,LT,0.85,True
+Neighbourhood selection (OR),HEROMOTOCO,M&M,0.55,False
+Neighbourhood selection (OR),HEROMOTOCO,MARUTI,0.82,True
+Neighbourhood selection (OR),HEROMOTOCO,NESTLEIND,0.47,False
+Neighbourhood selection (OR),HEROMOTOCO,NTPC,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,ONGC,0.03,False
+Neighbourhood selection (OR),HEROMOTOCO,POWERGRID,0.05,False
+Neighbourhood selection (OR),HEROMOTOCO,RELIANCE,0.03,False
+Neighbourhood selection (OR),HEROMOTOCO,SBILIFE,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,SBIN,0.01,False
+Neighbourhood selection (OR),HEROMOTOCO,SHRIRAMFIN,0.07,False
+Neighbourhood selection (OR),HEROMOTOCO,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,TATACONSUM,0.04,False
+Neighbourhood selection (OR),HEROMOTOCO,TATAMOTORS,0.12,False
+Neighbourhood selection (OR),HEROMOTOCO,TATASTEEL,0.1,False
+Neighbourhood selection (OR),HEROMOTOCO,TCS,0.0,False
+Neighbourhood selection (OR),HEROMOTOCO,TECHM,0.05,False
+Neighbourhood selection (OR),HEROMOTOCO,TITAN,0.66,False
+Neighbourhood selection (OR),HEROMOTOCO,TRENT,0.63,False
+Neighbourhood selection (OR),HEROMOTOCO,ULTRACEMCO,0.3,False
+Neighbourhood selection (OR),HEROMOTOCO,WIPRO,0.0,False
+Neighbourhood selection (OR),HINDALCO,HINDUNILVR,0.01,False
+Neighbourhood selection (OR),HINDALCO,ICICIBANK,0.0,False
+Neighbourhood selection (OR),HINDALCO,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),HINDALCO,INFY,0.0,False
+Neighbourhood selection (OR),HINDALCO,ITC,0.0,False
+Neighbourhood selection (OR),HINDALCO,JIOFIN,0.03,False
+Neighbourhood selection (OR),HINDALCO,JSWSTEEL,0.95,True
+Neighbourhood selection (OR),HINDALCO,KOTAKBANK,0.02,False
+Neighbourhood selection (OR),HINDALCO,LT,0.5,False
+Neighbourhood selection (OR),HINDALCO,M&M,0.0,False
+Neighbourhood selection (OR),HINDALCO,MARUTI,0.13,False
+Neighbourhood selection (OR),HINDALCO,NESTLEIND,0.0,False
+Neighbourhood selection (OR),HINDALCO,NTPC,0.24,False
+Neighbourhood selection (OR),HINDALCO,ONGC,0.95,True
+Neighbourhood selection (OR),HINDALCO,POWERGRID,0.49,False
+Neighbourhood selection (OR),HINDALCO,RELIANCE,0.85,True
+Neighbourhood selection (OR),HINDALCO,SBILIFE,0.42,False
+Neighbourhood selection (OR),HINDALCO,SBIN,0.03,False
+Neighbourhood selection (OR),HINDALCO,SHRIRAMFIN,0.98,True
+Neighbourhood selection (OR),HINDALCO,SUNPHARMA,0.36,False
+Neighbourhood selection (OR),HINDALCO,TATACONSUM,0.01,False
+Neighbourhood selection (OR),HINDALCO,TATAMOTORS,0.3,False
+Neighbourhood selection (OR),HINDALCO,TATASTEEL,1.0,True
+Neighbourhood selection (OR),HINDALCO,TCS,0.02,False
+Neighbourhood selection (OR),HINDALCO,TECHM,0.02,False
+Neighbourhood selection (OR),HINDALCO,TITAN,0.09,False
+Neighbourhood selection (OR),HINDALCO,TRENT,0.19,False
+Neighbourhood selection (OR),HINDALCO,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),HINDALCO,WIPRO,0.32,False
+Neighbourhood selection (OR),HINDUNILVR,ICICIBANK,0.05,False
+Neighbourhood selection (OR),HINDUNILVR,INDUSINDBK,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,INFY,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,ITC,1.0,True
+Neighbourhood selection (OR),HINDUNILVR,JIOFIN,0.03,False
+Neighbourhood selection (OR),HINDUNILVR,JSWSTEEL,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,LT,0.02,False
+Neighbourhood selection (OR),HINDUNILVR,M&M,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,MARUTI,0.08,False
+Neighbourhood selection (OR),HINDUNILVR,NESTLEIND,1.0,True
+Neighbourhood selection (OR),HINDUNILVR,NTPC,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,ONGC,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,POWERGRID,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,RELIANCE,0.02,False
+Neighbourhood selection (OR),HINDUNILVR,SBILIFE,0.31,False
+Neighbourhood selection (OR),HINDUNILVR,SBIN,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,SHRIRAMFIN,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,TATACONSUM,0.99,True
+Neighbourhood selection (OR),HINDUNILVR,TATAMOTORS,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,TATASTEEL,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,TCS,0.01,False
+Neighbourhood selection (OR),HINDUNILVR,TECHM,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,TITAN,0.07,False
+Neighbourhood selection (OR),HINDUNILVR,TRENT,0.0,False
+Neighbourhood selection (OR),HINDUNILVR,ULTRACEMCO,0.11,False
+Neighbourhood selection (OR),HINDUNILVR,WIPRO,0.0,False
+Neighbourhood selection (OR),ICICIBANK,INDUSINDBK,0.09,False
+Neighbourhood selection (OR),ICICIBANK,INFY,0.07,False
+Neighbourhood selection (OR),ICICIBANK,ITC,0.2,False
+Neighbourhood selection (OR),ICICIBANK,JIOFIN,0.19,False
+Neighbourhood selection (OR),ICICIBANK,JSWSTEEL,0.03,False
+Neighbourhood selection (OR),ICICIBANK,KOTAKBANK,0.6,False
+Neighbourhood selection (OR),ICICIBANK,LT,0.22,False
+Neighbourhood selection (OR),ICICIBANK,M&M,0.85,True
+Neighbourhood selection (OR),ICICIBANK,MARUTI,0.02,False
+Neighbourhood selection (OR),ICICIBANK,NESTLEIND,0.25,False
+Neighbourhood selection (OR),ICICIBANK,NTPC,0.01,False
+Neighbourhood selection (OR),ICICIBANK,ONGC,0.0,False
+Neighbourhood selection (OR),ICICIBANK,POWERGRID,0.01,False
+Neighbourhood selection (OR),ICICIBANK,RELIANCE,0.65,False
+Neighbourhood selection (OR),ICICIBANK,SBILIFE,0.36,False
+Neighbourhood selection (OR),ICICIBANK,SBIN,0.86,True
+Neighbourhood selection (OR),ICICIBANK,SHRIRAMFIN,0.49,False
+Neighbourhood selection (OR),ICICIBANK,SUNPHARMA,0.18,False
+Neighbourhood selection (OR),ICICIBANK,TATACONSUM,0.05,False
+Neighbourhood selection (OR),ICICIBANK,TATAMOTORS,0.03,False
+Neighbourhood selection (OR),ICICIBANK,TATASTEEL,0.0,False
+Neighbourhood selection (OR),ICICIBANK,TCS,0.04,False
+Neighbourhood selection (OR),ICICIBANK,TECHM,0.0,False
+Neighbourhood selection (OR),ICICIBANK,TITAN,0.0,False
+Neighbourhood selection (OR),ICICIBANK,TRENT,0.09,False
+Neighbourhood selection (OR),ICICIBANK,ULTRACEMCO,0.21,False
+Neighbourhood selection (OR),ICICIBANK,WIPRO,0.01,False
+Neighbourhood selection (OR),INDUSINDBK,INFY,0.02,False
+Neighbourhood selection (OR),INDUSINDBK,ITC,0.02,False
+Neighbourhood selection (OR),INDUSINDBK,JIOFIN,0.36,False
+Neighbourhood selection (OR),INDUSINDBK,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),INDUSINDBK,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),INDUSINDBK,LT,0.13,False
+Neighbourhood selection (OR),INDUSINDBK,M&M,0.65,False
+Neighbourhood selection (OR),INDUSINDBK,MARUTI,0.13,False
+Neighbourhood selection (OR),INDUSINDBK,NESTLEIND,0.0,False
+Neighbourhood selection (OR),INDUSINDBK,NTPC,0.03,False
+Neighbourhood selection (OR),INDUSINDBK,ONGC,0.05,False
+Neighbourhood selection (OR),INDUSINDBK,POWERGRID,0.28,False
+Neighbourhood selection (OR),INDUSINDBK,RELIANCE,0.06,False
+Neighbourhood selection (OR),INDUSINDBK,SBILIFE,0.02,False
+Neighbourhood selection (OR),INDUSINDBK,SBIN,0.1,False
+Neighbourhood selection (OR),INDUSINDBK,SHRIRAMFIN,0.34,False
+Neighbourhood selection (OR),INDUSINDBK,SUNPHARMA,0.08,False
+Neighbourhood selection (OR),INDUSINDBK,TATACONSUM,0.08,False
+Neighbourhood selection (OR),INDUSINDBK,TATAMOTORS,0.06,False
+Neighbourhood selection (OR),INDUSINDBK,TATASTEEL,0.06,False
+Neighbourhood selection (OR),INDUSINDBK,TCS,0.0,False
+Neighbourhood selection (OR),INDUSINDBK,TECHM,0.0,False
+Neighbourhood selection (OR),INDUSINDBK,TITAN,0.23,False
+Neighbourhood selection (OR),INDUSINDBK,TRENT,0.07,False
+Neighbourhood selection (OR),INDUSINDBK,ULTRACEMCO,0.06,False
+Neighbourhood selection (OR),INDUSINDBK,WIPRO,0.0,False
+Neighbourhood selection (OR),INFY,ITC,0.01,False
+Neighbourhood selection (OR),INFY,JIOFIN,0.0,False
+Neighbourhood selection (OR),INFY,JSWSTEEL,0.13,False
+Neighbourhood selection (OR),INFY,KOTAKBANK,0.01,False
+Neighbourhood selection (OR),INFY,LT,0.06,False
+Neighbourhood selection (OR),INFY,M&M,0.59,False
+Neighbourhood selection (OR),INFY,MARUTI,0.11,False
+Neighbourhood selection (OR),INFY,NESTLEIND,0.0,False
+Neighbourhood selection (OR),INFY,NTPC,0.0,False
+Neighbourhood selection (OR),INFY,ONGC,0.06,False
+Neighbourhood selection (OR),INFY,POWERGRID,0.12,False
+Neighbourhood selection (OR),INFY,RELIANCE,0.01,False
+Neighbourhood selection (OR),INFY,SBILIFE,0.02,False
+Neighbourhood selection (OR),INFY,SBIN,0.0,False
+Neighbourhood selection (OR),INFY,SHRIRAMFIN,0.02,False
+Neighbourhood selection (OR),INFY,SUNPHARMA,0.01,False
+Neighbourhood selection (OR),INFY,TATACONSUM,0.03,False
+Neighbourhood selection (OR),INFY,TATAMOTORS,0.03,False
+Neighbourhood selection (OR),INFY,TATASTEEL,0.0,False
+Neighbourhood selection (OR),INFY,TCS,1.0,True
+Neighbourhood selection (OR),INFY,TECHM,0.99,True
+Neighbourhood selection (OR),INFY,TITAN,0.72,False
+Neighbourhood selection (OR),INFY,TRENT,0.24,False
+Neighbourhood selection (OR),INFY,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),INFY,WIPRO,0.42,False
+Neighbourhood selection (OR),ITC,JIOFIN,0.14,False
+Neighbourhood selection (OR),ITC,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),ITC,KOTAKBANK,0.68,False
+Neighbourhood selection (OR),ITC,LT,0.0,False
+Neighbourhood selection (OR),ITC,M&M,0.22,False
+Neighbourhood selection (OR),ITC,MARUTI,0.19,False
+Neighbourhood selection (OR),ITC,NESTLEIND,0.81,True
+Neighbourhood selection (OR),ITC,NTPC,0.09,False
+Neighbourhood selection (OR),ITC,ONGC,0.0,False
+Neighbourhood selection (OR),ITC,POWERGRID,0.09,False
+Neighbourhood selection (OR),ITC,RELIANCE,0.81,True
+Neighbourhood selection (OR),ITC,SBILIFE,0.0,False
+Neighbourhood selection (OR),ITC,SBIN,0.21,False
+Neighbourhood selection (OR),ITC,SHRIRAMFIN,0.01,False
+Neighbourhood selection (OR),ITC,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),ITC,TATACONSUM,0.45,False
+Neighbourhood selection (OR),ITC,TATAMOTORS,0.02,False
+Neighbourhood selection (OR),ITC,TATASTEEL,0.03,False
+Neighbourhood selection (OR),ITC,TCS,0.04,False
+Neighbourhood selection (OR),ITC,TECHM,0.0,False
+Neighbourhood selection (OR),ITC,TITAN,0.41,False
+Neighbourhood selection (OR),ITC,TRENT,0.21,False
+Neighbourhood selection (OR),ITC,ULTRACEMCO,0.06,False
+Neighbourhood selection (OR),ITC,WIPRO,0.02,False
+Neighbourhood selection (OR),JIOFIN,JSWSTEEL,0.0,False
+Neighbourhood selection (OR),JIOFIN,KOTAKBANK,0.14,False
+Neighbourhood selection (OR),JIOFIN,LT,0.19,False
+Neighbourhood selection (OR),JIOFIN,M&M,0.16,False
+Neighbourhood selection (OR),JIOFIN,MARUTI,0.03,False
+Neighbourhood selection (OR),JIOFIN,NESTLEIND,0.16,False
+Neighbourhood selection (OR),JIOFIN,NTPC,0.17,False
+Neighbourhood selection (OR),JIOFIN,ONGC,0.2,False
+Neighbourhood selection (OR),JIOFIN,POWERGRID,0.13,False
+Neighbourhood selection (OR),JIOFIN,RELIANCE,1.0,True
+Neighbourhood selection (OR),JIOFIN,SBILIFE,0.18,False
+Neighbourhood selection (OR),JIOFIN,SBIN,0.79,False
+Neighbourhood selection (OR),JIOFIN,SHRIRAMFIN,0.24,False
+Neighbourhood selection (OR),JIOFIN,SUNPHARMA,0.12,False
+Neighbourhood selection (OR),JIOFIN,TATACONSUM,0.0,False
+Neighbourhood selection (OR),JIOFIN,TATAMOTORS,0.55,False
+Neighbourhood selection (OR),JIOFIN,TATASTEEL,0.71,False
+Neighbourhood selection (OR),JIOFIN,TCS,0.0,False
+Neighbourhood selection (OR),JIOFIN,TECHM,0.07,False
+Neighbourhood selection (OR),JIOFIN,TITAN,0.05,False
+Neighbourhood selection (OR),JIOFIN,TRENT,0.09,False
+Neighbourhood selection (OR),JIOFIN,ULTRACEMCO,0.12,False
+Neighbourhood selection (OR),JIOFIN,WIPRO,0.02,False
+Neighbourhood selection (OR),JSWSTEEL,KOTAKBANK,0.65,False
+Neighbourhood selection (OR),JSWSTEEL,LT,0.34,False
+Neighbourhood selection (OR),JSWSTEEL,M&M,0.26,False
+Neighbourhood selection (OR),JSWSTEEL,MARUTI,0.08,False
+Neighbourhood selection (OR),JSWSTEEL,NESTLEIND,0.17,False
+Neighbourhood selection (OR),JSWSTEEL,NTPC,0.36,False
+Neighbourhood selection (OR),JSWSTEEL,ONGC,0.16,False
+Neighbourhood selection (OR),JSWSTEEL,POWERGRID,0.29,False
+Neighbourhood selection (OR),JSWSTEEL,RELIANCE,0.02,False
+Neighbourhood selection (OR),JSWSTEEL,SBILIFE,0.03,False
+Neighbourhood selection (OR),JSWSTEEL,SBIN,0.02,False
+Neighbourhood selection (OR),JSWSTEEL,SHRIRAMFIN,0.16,False
+Neighbourhood selection (OR),JSWSTEEL,SUNPHARMA,0.01,False
+Neighbourhood selection (OR),JSWSTEEL,TATACONSUM,0.05,False
+Neighbourhood selection (OR),JSWSTEEL,TATAMOTORS,0.11,False
+Neighbourhood selection (OR),JSWSTEEL,TATASTEEL,1.0,True
+Neighbourhood selection (OR),JSWSTEEL,TCS,0.01,False
+Neighbourhood selection (OR),JSWSTEEL,TECHM,0.31,False
+Neighbourhood selection (OR),JSWSTEEL,TITAN,0.5,False
+Neighbourhood selection (OR),JSWSTEEL,TRENT,0.1,False
+Neighbourhood selection (OR),JSWSTEEL,ULTRACEMCO,0.3,False
+Neighbourhood selection (OR),JSWSTEEL,WIPRO,0.46,False
+Neighbourhood selection (OR),KOTAKBANK,LT,0.11,False
+Neighbourhood selection (OR),KOTAKBANK,M&M,0.04,False
+Neighbourhood selection (OR),KOTAKBANK,MARUTI,0.03,False
+Neighbourhood selection (OR),KOTAKBANK,NESTLEIND,0.04,False
+Neighbourhood selection (OR),KOTAKBANK,NTPC,0.63,False
+Neighbourhood selection (OR),KOTAKBANK,ONGC,0.01,False
+Neighbourhood selection (OR),KOTAKBANK,POWERGRID,0.07,False
+Neighbourhood selection (OR),KOTAKBANK,RELIANCE,0.26,False
+Neighbourhood selection (OR),KOTAKBANK,SBILIFE,0.27,False
+Neighbourhood selection (OR),KOTAKBANK,SBIN,0.98,True
+Neighbourhood selection (OR),KOTAKBANK,SHRIRAMFIN,0.0,False
+Neighbourhood selection (OR),KOTAKBANK,SUNPHARMA,0.03,False
+Neighbourhood selection (OR),KOTAKBANK,TATACONSUM,0.4,False
+Neighbourhood selection (OR),KOTAKBANK,TATAMOTORS,0.21,False
+Neighbourhood selection (OR),KOTAKBANK,TATASTEEL,0.0,False
+Neighbourhood selection (OR),KOTAKBANK,TCS,0.0,False
+Neighbourhood selection (OR),KOTAKBANK,TECHM,0.02,False
+Neighbourhood selection (OR),KOTAKBANK,TITAN,0.01,False
+Neighbourhood selection (OR),KOTAKBANK,TRENT,0.0,False
+Neighbourhood selection (OR),KOTAKBANK,ULTRACEMCO,0.32,False
+Neighbourhood selection (OR),KOTAKBANK,WIPRO,0.44,False
+Neighbourhood selection (OR),LT,M&M,0.06,False
+Neighbourhood selection (OR),LT,MARUTI,0.03,False
+Neighbourhood selection (OR),LT,NESTLEIND,0.02,False
+Neighbourhood selection (OR),LT,NTPC,0.46,False
+Neighbourhood selection (OR),LT,ONGC,0.9,True
+Neighbourhood selection (OR),LT,POWERGRID,0.34,False
+Neighbourhood selection (OR),LT,RELIANCE,0.82,True
+Neighbourhood selection (OR),LT,SBILIFE,0.23,False
+Neighbourhood selection (OR),LT,SBIN,0.94,True
+Neighbourhood selection (OR),LT,SHRIRAMFIN,0.2,False
+Neighbourhood selection (OR),LT,SUNPHARMA,0.02,False
+Neighbourhood selection (OR),LT,TATACONSUM,0.13,False
+Neighbourhood selection (OR),LT,TATAMOTORS,0.79,False
+Neighbourhood selection (OR),LT,TATASTEEL,0.24,False
+Neighbourhood selection (OR),LT,TCS,0.09,False
+Neighbourhood selection (OR),LT,TECHM,0.0,False
+Neighbourhood selection (OR),LT,TITAN,0.05,False
+Neighbourhood selection (OR),LT,TRENT,0.08,False
+Neighbourhood selection (OR),LT,ULTRACEMCO,0.14,False
+Neighbourhood selection (OR),LT,WIPRO,0.47,False
+Neighbourhood selection (OR),M&M,MARUTI,0.94,True
+Neighbourhood selection (OR),M&M,NESTLEIND,0.6,False
+Neighbourhood selection (OR),M&M,NTPC,0.0,False
+Neighbourhood selection (OR),M&M,ONGC,0.0,False
+Neighbourhood selection (OR),M&M,POWERGRID,0.07,False
+Neighbourhood selection (OR),M&M,RELIANCE,0.01,False
+Neighbourhood selection (OR),M&M,SBILIFE,0.0,False
+Neighbourhood selection (OR),M&M,SBIN,0.11,False
+Neighbourhood selection (OR),M&M,SHRIRAMFIN,0.22,False
+Neighbourhood selection (OR),M&M,SUNPHARMA,0.16,False
+Neighbourhood selection (OR),M&M,TATACONSUM,0.0,False
+Neighbourhood selection (OR),M&M,TATAMOTORS,0.72,False
+Neighbourhood selection (OR),M&M,TATASTEEL,0.27,False
+Neighbourhood selection (OR),M&M,TCS,0.07,False
+Neighbourhood selection (OR),M&M,TECHM,0.13,False
+Neighbourhood selection (OR),M&M,TITAN,0.17,False
+Neighbourhood selection (OR),M&M,TRENT,0.69,False
+Neighbourhood selection (OR),M&M,ULTRACEMCO,0.87,True
+Neighbourhood selection (OR),M&M,WIPRO,0.08,False
+Neighbourhood selection (OR),MARUTI,NESTLEIND,0.2,False
+Neighbourhood selection (OR),MARUTI,NTPC,0.01,False
+Neighbourhood selection (OR),MARUTI,ONGC,0.03,False
+Neighbourhood selection (OR),MARUTI,POWERGRID,0.39,False
+Neighbourhood selection (OR),MARUTI,RELIANCE,0.47,False
+Neighbourhood selection (OR),MARUTI,SBILIFE,0.19,False
+Neighbourhood selection (OR),MARUTI,SBIN,0.03,False
+Neighbourhood selection (OR),MARUTI,SHRIRAMFIN,0.0,False
+Neighbourhood selection (OR),MARUTI,SUNPHARMA,0.07,False
+Neighbourhood selection (OR),MARUTI,TATACONSUM,0.53,False
+Neighbourhood selection (OR),MARUTI,TATAMOTORS,0.88,True
+Neighbourhood selection (OR),MARUTI,TATASTEEL,0.03,False
+Neighbourhood selection (OR),MARUTI,TCS,0.03,False
+Neighbourhood selection (OR),MARUTI,TECHM,0.05,False
+Neighbourhood selection (OR),MARUTI,TITAN,0.47,False
+Neighbourhood selection (OR),MARUTI,TRENT,0.04,False
+Neighbourhood selection (OR),MARUTI,ULTRACEMCO,0.11,False
+Neighbourhood selection (OR),MARUTI,WIPRO,0.0,False
+Neighbourhood selection (OR),NESTLEIND,NTPC,0.01,False
+Neighbourhood selection (OR),NESTLEIND,ONGC,0.0,False
+Neighbourhood selection (OR),NESTLEIND,POWERGRID,0.75,False
+Neighbourhood selection (OR),NESTLEIND,RELIANCE,0.43,False
+Neighbourhood selection (OR),NESTLEIND,SBILIFE,0.06,False
+Neighbourhood selection (OR),NESTLEIND,SBIN,0.0,False
+Neighbourhood selection (OR),NESTLEIND,SHRIRAMFIN,0.06,False
+Neighbourhood selection (OR),NESTLEIND,SUNPHARMA,0.05,False
+Neighbourhood selection (OR),NESTLEIND,TATACONSUM,0.92,True
+Neighbourhood selection (OR),NESTLEIND,TATAMOTORS,0.0,False
+Neighbourhood selection (OR),NESTLEIND,TATASTEEL,0.0,False
+Neighbourhood selection (OR),NESTLEIND,TCS,0.0,False
+Neighbourhood selection (OR),NESTLEIND,TECHM,0.01,False
+Neighbourhood selection (OR),NESTLEIND,TITAN,0.64,False
+Neighbourhood selection (OR),NESTLEIND,TRENT,0.0,False
+Neighbourhood selection (OR),NESTLEIND,ULTRACEMCO,0.14,False
+Neighbourhood selection (OR),NESTLEIND,WIPRO,0.01,False
+Neighbourhood selection (OR),NTPC,ONGC,0.59,False
+Neighbourhood selection (OR),NTPC,POWERGRID,1.0,True
+Neighbourhood selection (OR),NTPC,RELIANCE,0.11,False
+Neighbourhood selection (OR),NTPC,SBILIFE,0.02,False
+Neighbourhood selection (OR),NTPC,SBIN,0.67,False
+Neighbourhood selection (OR),NTPC,SHRIRAMFIN,0.15,False
+Neighbourhood selection (OR),NTPC,SUNPHARMA,0.08,False
+Neighbourhood selection (OR),NTPC,TATACONSUM,0.01,False
+Neighbourhood selection (OR),NTPC,TATAMOTORS,0.16,False
+Neighbourhood selection (OR),NTPC,TATASTEEL,0.43,False
+Neighbourhood selection (OR),NTPC,TCS,0.0,False
+Neighbourhood selection (OR),NTPC,TECHM,0.05,False
+Neighbourhood selection (OR),NTPC,TITAN,0.16,False
+Neighbourhood selection (OR),NTPC,TRENT,0.0,False
+Neighbourhood selection (OR),NTPC,ULTRACEMCO,0.2,False
+Neighbourhood selection (OR),NTPC,WIPRO,0.04,False
+Neighbourhood selection (OR),ONGC,POWERGRID,0.03,False
+Neighbourhood selection (OR),ONGC,RELIANCE,0.87,True
+Neighbourhood selection (OR),ONGC,SBILIFE,0.5,False
+Neighbourhood selection (OR),ONGC,SBIN,0.62,False
+Neighbourhood selection (OR),ONGC,SHRIRAMFIN,0.0,False
+Neighbourhood selection (OR),ONGC,SUNPHARMA,0.01,False
+Neighbourhood selection (OR),ONGC,TATACONSUM,0.08,False
+Neighbourhood selection (OR),ONGC,TATAMOTORS,0.93,True
+Neighbourhood selection (OR),ONGC,TATASTEEL,0.21,False
+Neighbourhood selection (OR),ONGC,TCS,0.25,False
+Neighbourhood selection (OR),ONGC,TECHM,0.02,False
+Neighbourhood selection (OR),ONGC,TITAN,0.0,False
+Neighbourhood selection (OR),ONGC,TRENT,0.09,False
+Neighbourhood selection (OR),ONGC,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),ONGC,WIPRO,0.17,False
+Neighbourhood selection (OR),POWERGRID,RELIANCE,0.17,False
+Neighbourhood selection (OR),POWERGRID,SBILIFE,0.0,False
+Neighbourhood selection (OR),POWERGRID,SBIN,0.14,False
+Neighbourhood selection (OR),POWERGRID,SHRIRAMFIN,0.08,False
+Neighbourhood selection (OR),POWERGRID,SUNPHARMA,0.09,False
+Neighbourhood selection (OR),POWERGRID,TATACONSUM,0.0,False
+Neighbourhood selection (OR),POWERGRID,TATAMOTORS,0.05,False
+Neighbourhood selection (OR),POWERGRID,TATASTEEL,0.53,False
+Neighbourhood selection (OR),POWERGRID,TCS,0.04,False
+Neighbourhood selection (OR),POWERGRID,TECHM,0.06,False
+Neighbourhood selection (OR),POWERGRID,TITAN,0.03,False
+Neighbourhood selection (OR),POWERGRID,TRENT,0.11,False
+Neighbourhood selection (OR),POWERGRID,ULTRACEMCO,0.8,True
+Neighbourhood selection (OR),POWERGRID,WIPRO,0.03,False
+Neighbourhood selection (OR),RELIANCE,SBILIFE,0.46,False
+Neighbourhood selection (OR),RELIANCE,SBIN,0.45,False
+Neighbourhood selection (OR),RELIANCE,SHRIRAMFIN,0.0,False
+Neighbourhood selection (OR),RELIANCE,SUNPHARMA,0.27,False
+Neighbourhood selection (OR),RELIANCE,TATACONSUM,0.1,False
+Neighbourhood selection (OR),RELIANCE,TATAMOTORS,0.25,False
+Neighbourhood selection (OR),RELIANCE,TATASTEEL,0.24,False
+Neighbourhood selection (OR),RELIANCE,TCS,0.6,False
+Neighbourhood selection (OR),RELIANCE,TECHM,0.06,False
+Neighbourhood selection (OR),RELIANCE,TITAN,0.01,False
+Neighbourhood selection (OR),RELIANCE,TRENT,0.11,False
+Neighbourhood selection (OR),RELIANCE,ULTRACEMCO,0.02,False
+Neighbourhood selection (OR),RELIANCE,WIPRO,0.34,False
+Neighbourhood selection (OR),SBILIFE,SBIN,0.19,False
+Neighbourhood selection (OR),SBILIFE,SHRIRAMFIN,0.2,False
+Neighbourhood selection (OR),SBILIFE,SUNPHARMA,0.22,False
+Neighbourhood selection (OR),SBILIFE,TATACONSUM,0.0,False
+Neighbourhood selection (OR),SBILIFE,TATAMOTORS,0.21,False
+Neighbourhood selection (OR),SBILIFE,TATASTEEL,0.02,False
+Neighbourhood selection (OR),SBILIFE,TCS,0.02,False
+Neighbourhood selection (OR),SBILIFE,TECHM,0.02,False
+Neighbourhood selection (OR),SBILIFE,TITAN,0.05,False
+Neighbourhood selection (OR),SBILIFE,TRENT,0.0,False
+Neighbourhood selection (OR),SBILIFE,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),SBILIFE,WIPRO,0.0,False
+Neighbourhood selection (OR),SBIN,SHRIRAMFIN,0.82,True
+Neighbourhood selection (OR),SBIN,SUNPHARMA,0.0,False
+Neighbourhood selection (OR),SBIN,TATACONSUM,0.01,False
+Neighbourhood selection (OR),SBIN,TATAMOTORS,0.26,False
+Neighbourhood selection (OR),SBIN,TATASTEEL,0.08,False
+Neighbourhood selection (OR),SBIN,TCS,0.06,False
+Neighbourhood selection (OR),SBIN,TECHM,0.06,False
+Neighbourhood selection (OR),SBIN,TITAN,0.08,False
+Neighbourhood selection (OR),SBIN,TRENT,0.15,False
+Neighbourhood selection (OR),SBIN,ULTRACEMCO,0.03,False
+Neighbourhood selection (OR),SBIN,WIPRO,0.1,False
+Neighbourhood selection (OR),SHRIRAMFIN,SUNPHARMA,0.1,False
+Neighbourhood selection (OR),SHRIRAMFIN,TATACONSUM,0.0,False
+Neighbourhood selection (OR),SHRIRAMFIN,TATAMOTORS,0.06,False
+Neighbourhood selection (OR),SHRIRAMFIN,TATASTEEL,0.23,False
+Neighbourhood selection (OR),SHRIRAMFIN,TCS,0.0,False
+Neighbourhood selection (OR),SHRIRAMFIN,TECHM,0.0,False
+Neighbourhood selection (OR),SHRIRAMFIN,TITAN,0.02,False
+Neighbourhood selection (OR),SHRIRAMFIN,TRENT,0.06,False
+Neighbourhood selection (OR),SHRIRAMFIN,ULTRACEMCO,0.6,False
+Neighbourhood selection (OR),SHRIRAMFIN,WIPRO,0.17,False
+Neighbourhood selection (OR),SUNPHARMA,TATACONSUM,0.0,False
+Neighbourhood selection (OR),SUNPHARMA,TATAMOTORS,0.51,False
+Neighbourhood selection (OR),SUNPHARMA,TATASTEEL,0.17,False
+Neighbourhood selection (OR),SUNPHARMA,TCS,0.02,False
+Neighbourhood selection (OR),SUNPHARMA,TECHM,0.05,False
+Neighbourhood selection (OR),SUNPHARMA,TITAN,0.26,False
+Neighbourhood selection (OR),SUNPHARMA,TRENT,0.02,False
+Neighbourhood selection (OR),SUNPHARMA,ULTRACEMCO,0.47,False
+Neighbourhood selection (OR),SUNPHARMA,WIPRO,0.02,False
+Neighbourhood selection (OR),TATACONSUM,TATAMOTORS,0.01,False
+Neighbourhood selection (OR),TATACONSUM,TATASTEEL,0.01,False
+Neighbourhood selection (OR),TATACONSUM,TCS,0.07,False
+Neighbourhood selection (OR),TATACONSUM,TECHM,0.09,False
+Neighbourhood selection (OR),TATACONSUM,TITAN,0.99,True
+Neighbourhood selection (OR),TATACONSUM,TRENT,0.14,False
+Neighbourhood selection (OR),TATACONSUM,ULTRACEMCO,0.07,False
+Neighbourhood selection (OR),TATACONSUM,WIPRO,0.05,False
+Neighbourhood selection (OR),TATAMOTORS,TATASTEEL,0.86,True
+Neighbourhood selection (OR),TATAMOTORS,TCS,0.06,False
+Neighbourhood selection (OR),TATAMOTORS,TECHM,0.38,False
+Neighbourhood selection (OR),TATAMOTORS,TITAN,0.5,False
+Neighbourhood selection (OR),TATAMOTORS,TRENT,0.41,False
+Neighbourhood selection (OR),TATAMOTORS,ULTRACEMCO,0.24,False
+Neighbourhood selection (OR),TATAMOTORS,WIPRO,0.09,False
+Neighbourhood selection (OR),TATASTEEL,TCS,0.02,False
+Neighbourhood selection (OR),TATASTEEL,TECHM,0.08,False
+Neighbourhood selection (OR),TATASTEEL,TITAN,0.14,False
+Neighbourhood selection (OR),TATASTEEL,TRENT,0.56,False
+Neighbourhood selection (OR),TATASTEEL,ULTRACEMCO,0.35,False
+Neighbourhood selection (OR),TATASTEEL,WIPRO,0.21,False
+Neighbourhood selection (OR),TCS,TECHM,0.78,False
+Neighbourhood selection (OR),TCS,TITAN,0.05,False
+Neighbourhood selection (OR),TCS,TRENT,0.01,False
+Neighbourhood selection (OR),TCS,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),TCS,WIPRO,0.99,True
+Neighbourhood selection (OR),TECHM,TITAN,0.01,False
+Neighbourhood selection (OR),TECHM,TRENT,0.25,False
+Neighbourhood selection (OR),TECHM,ULTRACEMCO,0.0,False
+Neighbourhood selection (OR),TECHM,WIPRO,1.0,True
+Neighbourhood selection (OR),TITAN,TRENT,0.13,False
+Neighbourhood selection (OR),TITAN,ULTRACEMCO,0.29,False
+Neighbourhood selection (OR),TITAN,WIPRO,0.07,False
+Neighbourhood selection (OR),TRENT,ULTRACEMCO,0.26,False
+Neighbourhood selection (OR),TRENT,WIPRO,0.0,False
+Neighbourhood selection (OR),ULTRACEMCO,WIPRO,0.0,False

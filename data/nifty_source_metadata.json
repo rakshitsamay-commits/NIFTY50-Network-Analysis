@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox API (as reported by the dataset repository maintainer)",
+  "repository": "Kaldhen-Lepcha/Historical-Data",
+  "source_url": "https://github.com/Kaldhen-Lepcha/Historical-Data/tree/main/Assignment-2",
+  "readme_url": "https://github.com/Kaldhen-Lepcha/Historical-Data/blob/main/README.md",
+  "repository_data_period": "2020-10-01 to 2025-09-30",
+  "analysis_period": "2024-07-01 to 2025-06-30",
+  "price_field": "Daily close as provided in the source CSVs (not labelled adjusted close)",
+  "common_price_dates": 249,
+  "return_observations": 248,
+  "number_of_constituents": 50,
+  "tickers": "Source repository's 50-name NIFTY 50 basket, used as a fixed retrospective basket over the selected analysis period; this is not a point-in-time historical constituent reconstruction.",
+  "preprocessing": "Used the intersection of trading dates across all 50 price files; no missing values or nonpositive prices remained in the selected common panel; computed daily log returns and standardized each column.",
+  "corporate_action_caveat": "The source provides close prices, not an adjusted-close field. Corporate-action adjustments may therefore affect some daily returns; results should be interpreted with this data limitation.",
+  "retrieved_at": "2026-11-29",
+  "notes": "Data downloaded from the repository's 50 separate daily OHLCV constituent files. The repository README identifies Upstox API as the source and provides an educational/research-use disclaimer."
+}

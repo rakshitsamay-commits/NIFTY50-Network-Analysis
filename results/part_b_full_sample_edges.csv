@@ -1,0 +1,603 @@
+estimator,stock_i,stock_j
+Graphical Lasso,ADANIENT,ADANIPORTS
+Graphical Lasso,ADANIENT,BAJFINANCE
+Graphical Lasso,ADANIENT,COALINDIA
+Graphical Lasso,ADANIENT,ETERNAL
+Graphical Lasso,ADANIENT,JIOFIN
+Graphical Lasso,ADANIENT,MARUTI
+Graphical Lasso,ADANIENT,NTPC
+Graphical Lasso,ADANIENT,SBIN
+Graphical Lasso,ADANIENT,SHRIRAMFIN
+Graphical Lasso,ADANIENT,TRENT
+Graphical Lasso,ADANIPORTS,BEL
+Graphical Lasso,ADANIPORTS,COALINDIA
+Graphical Lasso,ADANIPORTS,DRREDDY
+Graphical Lasso,ADANIPORTS,ETERNAL
+Graphical Lasso,ADANIPORTS,HDFCBANK
+Graphical Lasso,ADANIPORTS,INDUSINDBK
+Graphical Lasso,ADANIPORTS,ITC
+Graphical Lasso,ADANIPORTS,JIOFIN
+Graphical Lasso,ADANIPORTS,M&M
+Graphical Lasso,ADANIPORTS,NTPC
+Graphical Lasso,ADANIPORTS,RELIANCE
+Graphical Lasso,ADANIPORTS,SBIN
+Graphical Lasso,ADANIPORTS,SHRIRAMFIN
+Graphical Lasso,ADANIPORTS,SUNPHARMA
+Graphical Lasso,ADANIPORTS,TATAMOTORS
+Graphical Lasso,ADANIPORTS,ULTRACEMCO
+Graphical Lasso,APOLLOHOSP,ASIANPAINT
+Graphical Lasso,APOLLOHOSP,BAJAJ-AUTO
+Graphical Lasso,APOLLOHOSP,BHARTIARTL
+Graphical Lasso,APOLLOHOSP,CIPLA
+Graphical Lasso,APOLLOHOSP,COALINDIA
+Graphical Lasso,APOLLOHOSP,DRREDDY
+Graphical Lasso,APOLLOHOSP,EICHERMOT
+Graphical Lasso,APOLLOHOSP,ETERNAL
+Graphical Lasso,APOLLOHOSP,HCLTECH
+Graphical Lasso,APOLLOHOSP,HDFCLIFE
+Graphical Lasso,APOLLOHOSP,HEROMOTOCO
+Graphical Lasso,APOLLOHOSP,ICICIBANK
+Graphical Lasso,APOLLOHOSP,LT
+Graphical Lasso,APOLLOHOSP,SHRIRAMFIN
+Graphical Lasso,APOLLOHOSP,TATACONSUM
+Graphical Lasso,APOLLOHOSP,ULTRACEMCO
+Graphical Lasso,ASIANPAINT,BAJAJFINSV
+Graphical Lasso,ASIANPAINT,EICHERMOT
+Graphical Lasso,ASIANPAINT,HEROMOTOCO
+Graphical Lasso,ASIANPAINT,HINDUNILVR
+Graphical Lasso,ASIANPAINT,ITC
+Graphical Lasso,ASIANPAINT,JIOFIN
+Graphical Lasso,ASIANPAINT,NESTLEIND
+Graphical Lasso,ASIANPAINT,NTPC
+Graphical Lasso,ASIANPAINT,RELIANCE
+Graphical Lasso,ASIANPAINT,SUNPHARMA
+Graphical Lasso,ASIANPAINT,TATACONSUM
+Graphical Lasso,ASIANPAINT,TITAN
+Graphical Lasso,AXISBANK,BAJAJ-AUTO
+Graphical Lasso,AXISBANK,BAJAJFINSV
+Graphical Lasso,AXISBANK,EICHERMOT
+Graphical Lasso,AXISBANK,GRASIM
+Graphical Lasso,AXISBANK,HDFCBANK
+Graphical Lasso,AXISBANK,ICICIBANK
+Graphical Lasso,AXISBANK,JIOFIN
+Graphical Lasso,AXISBANK,KOTAKBANK
+Graphical Lasso,AXISBANK,RELIANCE
+Graphical Lasso,AXISBANK,SBIN
+Graphical Lasso,AXISBANK,SHRIRAMFIN
+Graphical Lasso,BAJAJ-AUTO,BHARTIARTL
+Graphical Lasso,BAJAJ-AUTO,EICHERMOT
+Graphical Lasso,BAJAJ-AUTO,HEROMOTOCO
+Graphical Lasso,BAJAJ-AUTO,JSWSTEEL
+Graphical Lasso,BAJAJ-AUTO,M&M
+Graphical Lasso,BAJAJ-AUTO,MARUTI
+Graphical Lasso,BAJAJ-AUTO,NESTLEIND
+Graphical Lasso,BAJAJ-AUTO,RELIANCE
+Graphical Lasso,BAJAJ-AUTO,SBILIFE
+Graphical Lasso,BAJAJ-AUTO,SUNPHARMA
+Graphical Lasso,BAJAJ-AUTO,TATAMOTORS
+Graphical Lasso,BAJAJ-AUTO,TATASTEEL
+Graphical Lasso,BAJAJ-AUTO,TRENT
+Graphical Lasso,BAJAJ-AUTO,ULTRACEMCO
+Graphical Lasso,BAJAJFINSV,BAJFINANCE
+Graphical Lasso,BAJAJFINSV,EICHERMOT
+Graphical Lasso,BAJAJFINSV,GRASIM
+Graphical Lasso,BAJAJFINSV,HCLTECH
+Graphical Lasso,BAJAJFINSV,INDUSINDBK
+Graphical Lasso,BAJAJFINSV,INFY
+Graphical Lasso,BAJAJFINSV,KOTAKBANK
+Graphical Lasso,BAJAJFINSV,MARUTI
+Graphical Lasso,BAJAJFINSV,RELIANCE
+Graphical Lasso,BAJAJFINSV,SBILIFE
+Graphical Lasso,BAJAJFINSV,SBIN
+Graphical Lasso,BAJAJFINSV,SHRIRAMFIN
+Graphical Lasso,BAJAJFINSV,TATACONSUM
+Graphical Lasso,BAJAJFINSV,TATAMOTORS
+Graphical Lasso,BAJAJFINSV,TATASTEEL
+Graphical Lasso,BAJAJFINSV,TITAN
+Graphical Lasso,BAJAJFINSV,ULTRACEMCO
+Graphical Lasso,BAJFINANCE,GRASIM
+Graphical Lasso,BAJFINANCE,HDFCBANK
+Graphical Lasso,BAJFINANCE,KOTAKBANK
+Graphical Lasso,BAJFINANCE,M&M
+Graphical Lasso,BAJFINANCE,MARUTI
+Graphical Lasso,BAJFINANCE,SBILIFE
+Graphical Lasso,BAJFINANCE,SBIN
+Graphical Lasso,BAJFINANCE,SHRIRAMFIN
+Graphical Lasso,BAJFINANCE,WIPRO
+Graphical Lasso,BEL,COALINDIA
+Graphical Lasso,BEL,GRASIM
+Graphical Lasso,BEL,HDFCLIFE
+Graphical Lasso,BEL,JIOFIN
+Graphical Lasso,BEL,LT
+Graphical Lasso,BEL,ONGC
+Graphical Lasso,BEL,POWERGRID
+Graphical Lasso,BEL,SBIN
+Graphical Lasso,BEL,TATASTEEL
+Graphical Lasso,BEL,TRENT
+Graphical Lasso,BEL,ULTRACEMCO
+Graphical Lasso,BHARTIARTL,HCLTECH
+Graphical Lasso,BHARTIARTL,HDFCLIFE
+Graphical Lasso,BHARTIARTL,HINDUNILVR
+Graphical Lasso,BHARTIARTL,ICICIBANK
+Graphical Lasso,BHARTIARTL,INFY
+Graphical Lasso,BHARTIARTL,JSWSTEEL
+Graphical Lasso,BHARTIARTL,M&M
+Graphical Lasso,BHARTIARTL,MARUTI
+Graphical Lasso,BHARTIARTL,NESTLEIND
+Graphical Lasso,BHARTIARTL,POWERGRID
+Graphical Lasso,BHARTIARTL,RELIANCE
+Graphical Lasso,BHARTIARTL,SUNPHARMA
+Graphical Lasso,BHARTIARTL,TATACONSUM
+Graphical Lasso,BHARTIARTL,TECHM
+Graphical Lasso,BHARTIARTL,TITAN
+Graphical Lasso,CIPLA,DRREDDY
+Graphical Lasso,CIPLA,GRASIM
+Graphical Lasso,CIPLA,JIOFIN
+Graphical Lasso,CIPLA,JSWSTEEL
+Graphical Lasso,CIPLA,LT
+Graphical Lasso,CIPLA,M&M
+Graphical Lasso,CIPLA,NTPC
+Graphical Lasso,CIPLA,SHRIRAMFIN
+Graphical Lasso,CIPLA,SUNPHARMA
+Graphical Lasso,COALINDIA,DRREDDY
+Graphical Lasso,COALINDIA,ETERNAL
+Graphical Lasso,COALINDIA,HDFCLIFE
+Graphical Lasso,COALINDIA,HEROMOTOCO
+Graphical Lasso,COALINDIA,HINDALCO
+Graphical Lasso,COALINDIA,JIOFIN
+Graphical Lasso,COALINDIA,LT
+Graphical Lasso,COALINDIA,NTPC
+Graphical Lasso,COALINDIA,ONGC
+Graphical Lasso,COALINDIA,POWERGRID
+Graphical Lasso,COALINDIA,RELIANCE
+Graphical Lasso,COALINDIA,TATASTEEL
+Graphical Lasso,COALINDIA,TRENT
+Graphical Lasso,DRREDDY,ETERNAL
+Graphical Lasso,DRREDDY,HEROMOTOCO
+Graphical Lasso,DRREDDY,HINDALCO
+Graphical Lasso,DRREDDY,INFY
+Graphical Lasso,DRREDDY,JSWSTEEL
+Graphical Lasso,DRREDDY,M&M
+Graphical Lasso,DRREDDY,ONGC
+Graphical Lasso,DRREDDY,POWERGRID
+Graphical Lasso,DRREDDY,SUNPHARMA
+Graphical Lasso,DRREDDY,TRENT
+Graphical Lasso,DRREDDY,WIPRO
+Graphical Lasso,EICHERMOT,GRASIM
+Graphical Lasso,EICHERMOT,HEROMOTOCO
+Graphical Lasso,EICHERMOT,ICICIBANK
+Graphical Lasso,EICHERMOT,ITC
+Graphical Lasso,EICHERMOT,JSWSTEEL
+Graphical Lasso,EICHERMOT,KOTAKBANK
+Graphical Lasso,EICHERMOT,M&M
+Graphical Lasso,EICHERMOT,MARUTI
+Graphical Lasso,EICHERMOT,NTPC
+Graphical Lasso,EICHERMOT,RELIANCE
+Graphical Lasso,EICHERMOT,SBILIFE
+Graphical Lasso,EICHERMOT,SHRIRAMFIN
+Graphical Lasso,EICHERMOT,SUNPHARMA
+Graphical Lasso,EICHERMOT,TATASTEEL
+Graphical Lasso,EICHERMOT,TITAN
+Graphical Lasso,EICHERMOT,TRENT
+Graphical Lasso,EICHERMOT,WIPRO
+Graphical Lasso,ETERNAL,HDFCBANK
+Graphical Lasso,ETERNAL,JIOFIN
+Graphical Lasso,ETERNAL,M&M
+Graphical Lasso,ETERNAL,MARUTI
+Graphical Lasso,ETERNAL,SHRIRAMFIN
+Graphical Lasso,ETERNAL,TECHM
+Graphical Lasso,ETERNAL,TRENT
+Graphical Lasso,GRASIM,HDFCBANK
+Graphical Lasso,GRASIM,HDFCLIFE
+Graphical Lasso,GRASIM,HINDALCO
+Graphical Lasso,GRASIM,ICICIBANK
+Graphical Lasso,GRASIM,JSWSTEEL
+Graphical Lasso,GRASIM,NTPC
+Graphical Lasso,GRASIM,RELIANCE
+Graphical Lasso,GRASIM,SBIN
+Graphical Lasso,GRASIM,SHRIRAMFIN
+Graphical Lasso,GRASIM,SUNPHARMA
+Graphical Lasso,GRASIM,TATACONSUM
+Graphical Lasso,GRASIM,TATASTEEL
+Graphical Lasso,GRASIM,TITAN
+Graphical Lasso,GRASIM,TRENT
+Graphical Lasso,GRASIM,ULTRACEMCO
+Graphical Lasso,GRASIM,WIPRO
+Graphical Lasso,HCLTECH,INFY
+Graphical Lasso,HCLTECH,LT
+Graphical Lasso,HCLTECH,RELIANCE
+Graphical Lasso,HCLTECH,TCS
+Graphical Lasso,HCLTECH,TECHM
+Graphical Lasso,HCLTECH,TITAN
+Graphical Lasso,HCLTECH,WIPRO
+Graphical Lasso,HDFCBANK,ICICIBANK
+Graphical Lasso,HDFCBANK,JIOFIN
+Graphical Lasso,HDFCBANK,KOTAKBANK
+Graphical Lasso,HDFCBANK,LT
+Graphical Lasso,HDFCBANK,POWERGRID
+Graphical Lasso,HDFCBANK,SHRIRAMFIN
+Graphical Lasso,HDFCBANK,ULTRACEMCO
+Graphical Lasso,HDFCLIFE,ICICIBANK
+Graphical Lasso,HDFCLIFE,JIOFIN
+Graphical Lasso,HDFCLIFE,NTPC
+Graphical Lasso,HDFCLIFE,SBILIFE
+Graphical Lasso,HDFCLIFE,SBIN
+Graphical Lasso,HDFCLIFE,SHRIRAMFIN
+Graphical Lasso,HEROMOTOCO,JIOFIN
+Graphical Lasso,HEROMOTOCO,JSWSTEEL
+Graphical Lasso,HEROMOTOCO,LT
+Graphical Lasso,HEROMOTOCO,M&M
+Graphical Lasso,HEROMOTOCO,MARUTI
+Graphical Lasso,HEROMOTOCO,NESTLEIND
+Graphical Lasso,HEROMOTOCO,TATASTEEL
+Graphical Lasso,HEROMOTOCO,TITAN
+Graphical Lasso,HEROMOTOCO,TRENT
+Graphical Lasso,HEROMOTOCO,ULTRACEMCO
+Graphical Lasso,HINDALCO,JSWSTEEL
+Graphical Lasso,HINDALCO,LT
+Graphical Lasso,HINDALCO,ONGC
+Graphical Lasso,HINDALCO,POWERGRID
+Graphical Lasso,HINDALCO,RELIANCE
+Graphical Lasso,HINDALCO,SBILIFE
+Graphical Lasso,HINDALCO,SHRIRAMFIN
+Graphical Lasso,HINDALCO,SUNPHARMA
+Graphical Lasso,HINDALCO,TATAMOTORS
+Graphical Lasso,HINDALCO,TATASTEEL
+Graphical Lasso,HINDALCO,WIPRO
+Graphical Lasso,HINDUNILVR,ITC
+Graphical Lasso,HINDUNILVR,NESTLEIND
+Graphical Lasso,HINDUNILVR,TATACONSUM
+Graphical Lasso,ICICIBANK,KOTAKBANK
+Graphical Lasso,ICICIBANK,M&M
+Graphical Lasso,ICICIBANK,NESTLEIND
+Graphical Lasso,ICICIBANK,RELIANCE
+Graphical Lasso,ICICIBANK,SBILIFE
+Graphical Lasso,ICICIBANK,SBIN
+Graphical Lasso,ICICIBANK,SHRIRAMFIN
+Graphical Lasso,ICICIBANK,ULTRACEMCO
+Graphical Lasso,INDUSINDBK,JIOFIN
+Graphical Lasso,INDUSINDBK,M&M
+Graphical Lasso,INFY,M&M
+Graphical Lasso,INFY,TCS
+Graphical Lasso,INFY,TECHM
+Graphical Lasso,INFY,TITAN
+Graphical Lasso,INFY,WIPRO
+Graphical Lasso,ITC,KOTAKBANK
+Graphical Lasso,ITC,M&M
+Graphical Lasso,ITC,MARUTI
+Graphical Lasso,ITC,NESTLEIND
+Graphical Lasso,ITC,RELIANCE
+Graphical Lasso,ITC,TATACONSUM
+Graphical Lasso,ITC,TITAN
+Graphical Lasso,JIOFIN,LT
+Graphical Lasso,JIOFIN,ONGC
+Graphical Lasso,JIOFIN,RELIANCE
+Graphical Lasso,JIOFIN,SBIN
+Graphical Lasso,JIOFIN,SHRIRAMFIN
+Graphical Lasso,JIOFIN,TATAMOTORS
+Graphical Lasso,JIOFIN,TATASTEEL
+Graphical Lasso,JSWSTEEL,KOTAKBANK
+Graphical Lasso,JSWSTEEL,LT
+Graphical Lasso,JSWSTEEL,M&M
+Graphical Lasso,JSWSTEEL,NTPC
+Graphical Lasso,JSWSTEEL,POWERGRID
+Graphical Lasso,JSWSTEEL,SHRIRAMFIN
+Graphical Lasso,JSWSTEEL,TATASTEEL
+Graphical Lasso,JSWSTEEL,TECHM
+Graphical Lasso,JSWSTEEL,TITAN
+Graphical Lasso,JSWSTEEL,ULTRACEMCO
+Graphical Lasso,JSWSTEEL,WIPRO
+Graphical Lasso,KOTAKBANK,NTPC
+Graphical Lasso,KOTAKBANK,RELIANCE
+Graphical Lasso,KOTAKBANK,SBIN
+Graphical Lasso,KOTAKBANK,TATACONSUM
+Graphical Lasso,KOTAKBANK,ULTRACEMCO
+Graphical Lasso,LT,NTPC
+Graphical Lasso,LT,ONGC
+Graphical Lasso,LT,POWERGRID
+Graphical Lasso,LT,RELIANCE
+Graphical Lasso,LT,SBILIFE
+Graphical Lasso,LT,SBIN
+Graphical Lasso,LT,TATAMOTORS
+Graphical Lasso,LT,TATASTEEL
+Graphical Lasso,LT,WIPRO
+Graphical Lasso,M&M,MARUTI
+Graphical Lasso,M&M,NESTLEIND
+Graphical Lasso,M&M,SHRIRAMFIN
+Graphical Lasso,M&M,SUNPHARMA
+Graphical Lasso,M&M,TATAMOTORS
+Graphical Lasso,M&M,TRENT
+Graphical Lasso,M&M,ULTRACEMCO
+Graphical Lasso,MARUTI,NESTLEIND
+Graphical Lasso,MARUTI,POWERGRID
+Graphical Lasso,MARUTI,RELIANCE
+Graphical Lasso,MARUTI,TATACONSUM
+Graphical Lasso,MARUTI,TATAMOTORS
+Graphical Lasso,MARUTI,TITAN
+Graphical Lasso,NESTLEIND,POWERGRID
+Graphical Lasso,NESTLEIND,RELIANCE
+Graphical Lasso,NESTLEIND,TATACONSUM
+Graphical Lasso,NESTLEIND,TITAN
+Graphical Lasso,NTPC,ONGC
+Graphical Lasso,NTPC,POWERGRID
+Graphical Lasso,NTPC,SBIN
+Graphical Lasso,NTPC,SUNPHARMA
+Graphical Lasso,NTPC,TATASTEEL
+Graphical Lasso,NTPC,ULTRACEMCO
+Graphical Lasso,ONGC,RELIANCE
+Graphical Lasso,ONGC,SBILIFE
+Graphical Lasso,ONGC,SBIN
+Graphical Lasso,ONGC,TATAMOTORS
+Graphical Lasso,ONGC,TATASTEEL
+Graphical Lasso,ONGC,TCS
+Graphical Lasso,ONGC,WIPRO
+Graphical Lasso,POWERGRID,RELIANCE
+Graphical Lasso,POWERGRID,TATASTEEL
+Graphical Lasso,POWERGRID,ULTRACEMCO
+Graphical Lasso,RELIANCE,SBILIFE
+Graphical Lasso,RELIANCE,SBIN
+Graphical Lasso,RELIANCE,SUNPHARMA
+Graphical Lasso,RELIANCE,TATAMOTORS
+Graphical Lasso,RELIANCE,TATASTEEL
+Graphical Lasso,RELIANCE,TCS
+Graphical Lasso,SBILIFE,SBIN
+Graphical Lasso,SBILIFE,SHRIRAMFIN
+Graphical Lasso,SBILIFE,SUNPHARMA
+Graphical Lasso,SBILIFE,TATAMOTORS
+Graphical Lasso,SBIN,SHRIRAMFIN
+Graphical Lasso,SBIN,TATAMOTORS
+Graphical Lasso,SHRIRAMFIN,TATASTEEL
+Graphical Lasso,SHRIRAMFIN,ULTRACEMCO
+Graphical Lasso,SUNPHARMA,TATAMOTORS
+Graphical Lasso,SUNPHARMA,TITAN
+Graphical Lasso,SUNPHARMA,ULTRACEMCO
+Graphical Lasso,TATACONSUM,TITAN
+Graphical Lasso,TATAMOTORS,TATASTEEL
+Graphical Lasso,TATAMOTORS,TECHM
+Graphical Lasso,TATAMOTORS,TITAN
+Graphical Lasso,TATAMOTORS,TRENT
+Graphical Lasso,TATAMOTORS,ULTRACEMCO
+Graphical Lasso,TATASTEEL,TRENT
+Graphical Lasso,TATASTEEL,ULTRACEMCO
+Graphical Lasso,TATASTEEL,WIPRO
+Graphical Lasso,TCS,TECHM
+Graphical Lasso,TCS,WIPRO
+Graphical Lasso,TECHM,TRENT
+Graphical Lasso,TECHM,WIPRO
+Graphical Lasso,TITAN,ULTRACEMCO
+Graphical Lasso,TRENT,ULTRACEMCO
+Neighbourhood selection (OR),ADANIENT,ADANIPORTS
+Neighbourhood selection (OR),ADANIENT,JIOFIN
+Neighbourhood selection (OR),ADANIENT,NTPC
+Neighbourhood selection (OR),ADANIPORTS,BEL
+Neighbourhood selection (OR),ADANIPORTS,COALINDIA
+Neighbourhood selection (OR),ADANIPORTS,DRREDDY
+Neighbourhood selection (OR),ADANIPORTS,HDFCBANK
+Neighbourhood selection (OR),ADANIPORTS,INDUSINDBK
+Neighbourhood selection (OR),ADANIPORTS,ITC
+Neighbourhood selection (OR),ADANIPORTS,JIOFIN
+Neighbourhood selection (OR),ADANIPORTS,M&M
+Neighbourhood selection (OR),ADANIPORTS,NTPC
+Neighbourhood selection (OR),ADANIPORTS,RELIANCE
+Neighbourhood selection (OR),ADANIPORTS,SBIN
+Neighbourhood selection (OR),ADANIPORTS,SHRIRAMFIN
+Neighbourhood selection (OR),ADANIPORTS,TATAMOTORS
+Neighbourhood selection (OR),APOLLOHOSP,ASIANPAINT
+Neighbourhood selection (OR),APOLLOHOSP,BHARTIARTL
+Neighbourhood selection (OR),APOLLOHOSP,COALINDIA
+Neighbourhood selection (OR),APOLLOHOSP,EICHERMOT
+Neighbourhood selection (OR),APOLLOHOSP,ETERNAL
+Neighbourhood selection (OR),APOLLOHOSP,HDFCLIFE
+Neighbourhood selection (OR),APOLLOHOSP,LT
+Neighbourhood selection (OR),APOLLOHOSP,SHRIRAMFIN
+Neighbourhood selection (OR),APOLLOHOSP,ULTRACEMCO
+Neighbourhood selection (OR),ASIANPAINT,BAJAJFINSV
+Neighbourhood selection (OR),ASIANPAINT,HINDUNILVR
+Neighbourhood selection (OR),ASIANPAINT,ITC
+Neighbourhood selection (OR),ASIANPAINT,NESTLEIND
+Neighbourhood selection (OR),ASIANPAINT,NTPC
+Neighbourhood selection (OR),ASIANPAINT,RELIANCE
+Neighbourhood selection (OR),AXISBANK,BAJAJ-AUTO
+Neighbourhood selection (OR),AXISBANK,BAJAJFINSV
+Neighbourhood selection (OR),AXISBANK,EICHERMOT
+Neighbourhood selection (OR),AXISBANK,HDFCBANK
+Neighbourhood selection (OR),AXISBANK,ICICIBANK
+Neighbourhood selection (OR),AXISBANK,JIOFIN
+Neighbourhood selection (OR),AXISBANK,KOTAKBANK
+Neighbourhood selection (OR),AXISBANK,RELIANCE
+Neighbourhood selection (OR),AXISBANK,SBIN
+Neighbourhood selection (OR),AXISBANK,SHRIRAMFIN
+Neighbourhood selection (OR),BAJAJ-AUTO,BHARTIARTL
+Neighbourhood selection (OR),BAJAJ-AUTO,EICHERMOT
+Neighbourhood selection (OR),BAJAJ-AUTO,HEROMOTOCO
+Neighbourhood selection (OR),BAJAJ-AUTO,M&M
+Neighbourhood selection (OR),BAJAJ-AUTO,MARUTI
+Neighbourhood selection (OR),BAJAJ-AUTO,NESTLEIND
+Neighbourhood selection (OR),BAJAJ-AUTO,SBILIFE
+Neighbourhood selection (OR),BAJAJ-AUTO,TRENT
+Neighbourhood selection (OR),BAJAJFINSV,BAJFINANCE
+Neighbourhood selection (OR),BAJAJFINSV,EICHERMOT
+Neighbourhood selection (OR),BAJAJFINSV,HCLTECH
+Neighbourhood selection (OR),BAJAJFINSV,INDUSINDBK
+Neighbourhood selection (OR),BAJAJFINSV,RELIANCE
+Neighbourhood selection (OR),BAJAJFINSV,SBILIFE
+Neighbourhood selection (OR),BAJAJFINSV,SHRIRAMFIN
+Neighbourhood selection (OR),BAJAJFINSV,TATASTEEL
+Neighbourhood selection (OR),BAJFINANCE,HDFCBANK
+Neighbourhood selection (OR),BAJFINANCE,KOTAKBANK
+Neighbourhood selection (OR),BAJFINANCE,MARUTI
+Neighbourhood selection (OR),BAJFINANCE,SBILIFE
+Neighbourhood selection (OR),BAJFINANCE,SHRIRAMFIN
+Neighbourhood selection (OR),BEL,COALINDIA
+Neighbourhood selection (OR),BEL,HDFCLIFE
+Neighbourhood selection (OR),BEL,JIOFIN
+Neighbourhood selection (OR),BEL,LT
+Neighbourhood selection (OR),BEL,POWERGRID
+Neighbourhood selection (OR),BEL,SBIN
+Neighbourhood selection (OR),BEL,TATASTEEL
+Neighbourhood selection (OR),BEL,TRENT
+Neighbourhood selection (OR),BEL,ULTRACEMCO
+Neighbourhood selection (OR),BHARTIARTL,HCLTECH
+Neighbourhood selection (OR),BHARTIARTL,HDFCLIFE
+Neighbourhood selection (OR),BHARTIARTL,HINDUNILVR
+Neighbourhood selection (OR),BHARTIARTL,ICICIBANK
+Neighbourhood selection (OR),BHARTIARTL,JSWSTEEL
+Neighbourhood selection (OR),BHARTIARTL,M&M
+Neighbourhood selection (OR),BHARTIARTL,MARUTI
+Neighbourhood selection (OR),BHARTIARTL,SUNPHARMA
+Neighbourhood selection (OR),BHARTIARTL,TATACONSUM
+Neighbourhood selection (OR),BHARTIARTL,TITAN
+Neighbourhood selection (OR),CIPLA,DRREDDY
+Neighbourhood selection (OR),CIPLA,JIOFIN
+Neighbourhood selection (OR),CIPLA,LT
+Neighbourhood selection (OR),CIPLA,M&M
+Neighbourhood selection (OR),CIPLA,NTPC
+Neighbourhood selection (OR),CIPLA,SUNPHARMA
+Neighbourhood selection (OR),COALINDIA,LT
+Neighbourhood selection (OR),COALINDIA,NTPC
+Neighbourhood selection (OR),COALINDIA,ONGC
+Neighbourhood selection (OR),COALINDIA,POWERGRID
+Neighbourhood selection (OR),COALINDIA,RELIANCE
+Neighbourhood selection (OR),COALINDIA,TATASTEEL
+Neighbourhood selection (OR),COALINDIA,TRENT
+Neighbourhood selection (OR),DRREDDY,HEROMOTOCO
+Neighbourhood selection (OR),DRREDDY,HINDALCO
+Neighbourhood selection (OR),DRREDDY,ONGC
+Neighbourhood selection (OR),DRREDDY,SUNPHARMA
+Neighbourhood selection (OR),EICHERMOT,GRASIM
+Neighbourhood selection (OR),EICHERMOT,HEROMOTOCO
+Neighbourhood selection (OR),EICHERMOT,ICICIBANK
+Neighbourhood selection (OR),EICHERMOT,ITC
+Neighbourhood selection (OR),EICHERMOT,JSWSTEEL
+Neighbourhood selection (OR),EICHERMOT,KOTAKBANK
+Neighbourhood selection (OR),EICHERMOT,M&M
+Neighbourhood selection (OR),EICHERMOT,MARUTI
+Neighbourhood selection (OR),EICHERMOT,NTPC
+Neighbourhood selection (OR),EICHERMOT,RELIANCE
+Neighbourhood selection (OR),EICHERMOT,SHRIRAMFIN
+Neighbourhood selection (OR),EICHERMOT,TITAN
+Neighbourhood selection (OR),EICHERMOT,TRENT
+Neighbourhood selection (OR),ETERNAL,HDFCBANK
+Neighbourhood selection (OR),ETERNAL,JIOFIN
+Neighbourhood selection (OR),ETERNAL,SHRIRAMFIN
+Neighbourhood selection (OR),ETERNAL,TRENT
+Neighbourhood selection (OR),GRASIM,HDFCLIFE
+Neighbourhood selection (OR),GRASIM,HINDALCO
+Neighbourhood selection (OR),GRASIM,JSWSTEEL
+Neighbourhood selection (OR),GRASIM,NTPC
+Neighbourhood selection (OR),GRASIM,RELIANCE
+Neighbourhood selection (OR),GRASIM,TATACONSUM
+Neighbourhood selection (OR),GRASIM,TRENT
+Neighbourhood selection (OR),GRASIM,ULTRACEMCO
+Neighbourhood selection (OR),HCLTECH,INFY
+Neighbourhood selection (OR),HCLTECH,LT
+Neighbourhood selection (OR),HCLTECH,RELIANCE
+Neighbourhood selection (OR),HCLTECH,TCS
+Neighbourhood selection (OR),HCLTECH,TECHM
+Neighbourhood selection (OR),HCLTECH,WIPRO
+Neighbourhood selection (OR),HDFCBANK,ICICIBANK
+Neighbourhood selection (OR),HDFCBANK,KOTAKBANK
+Neighbourhood selection (OR),HDFCBANK,LT
+Neighbourhood selection (OR),HDFCBANK,POWERGRID
+Neighbourhood selection (OR),HDFCBANK,SHRIRAMFIN
+Neighbourhood selection (OR),HDFCLIFE,JIOFIN
+Neighbourhood selection (OR),HDFCLIFE,SBILIFE
+Neighbourhood selection (OR),HDFCLIFE,SHRIRAMFIN
+Neighbourhood selection (OR),HEROMOTOCO,JIOFIN
+Neighbourhood selection (OR),HEROMOTOCO,JSWSTEEL
+Neighbourhood selection (OR),HEROMOTOCO,LT
+Neighbourhood selection (OR),HEROMOTOCO,M&M
+Neighbourhood selection (OR),HEROMOTOCO,MARUTI
+Neighbourhood selection (OR),HEROMOTOCO,NESTLEIND
+Neighbourhood selection (OR),HEROMOTOCO,TITAN
+Neighbourhood selection (OR),HEROMOTOCO,TRENT
+Neighbourhood selection (OR),HINDALCO,JSWSTEEL
+Neighbourhood selection (OR),HINDALCO,LT
+Neighbourhood selection (OR),HINDALCO,ONGC
+Neighbourhood selection (OR),HINDALCO,POWERGRID
+Neighbourhood selection (OR),HINDALCO,RELIANCE
+Neighbourhood selection (OR),HINDALCO,SBILIFE
+Neighbourhood selection (OR),HINDALCO,SHRIRAMFIN
+Neighbourhood selection (OR),HINDALCO,SUNPHARMA
+Neighbourhood selection (OR),HINDALCO,TATASTEEL
+Neighbourhood selection (OR),HINDUNILVR,ITC
+Neighbourhood selection (OR),HINDUNILVR,NESTLEIND
+Neighbourhood selection (OR),HINDUNILVR,TATACONSUM
+Neighbourhood selection (OR),ICICIBANK,KOTAKBANK
+Neighbourhood selection (OR),ICICIBANK,M&M
+Neighbourhood selection (OR),ICICIBANK,RELIANCE
+Neighbourhood selection (OR),ICICIBANK,SBIN
+Neighbourhood selection (OR),ICICIBANK,SHRIRAMFIN
+Neighbourhood selection (OR),INDUSINDBK,JIOFIN
+Neighbourhood selection (OR),INDUSINDBK,M&M
+Neighbourhood selection (OR),INFY,M&M
+Neighbourhood selection (OR),INFY,TCS
+Neighbourhood selection (OR),INFY,TECHM
+Neighbourhood selection (OR),INFY,TITAN
+Neighbourhood selection (OR),INFY,WIPRO
+Neighbourhood selection (OR),ITC,KOTAKBANK
+Neighbourhood selection (OR),ITC,NESTLEIND
+Neighbourhood selection (OR),ITC,RELIANCE
+Neighbourhood selection (OR),ITC,TATACONSUM
+Neighbourhood selection (OR),ITC,TITAN
+Neighbourhood selection (OR),JIOFIN,RELIANCE
+Neighbourhood selection (OR),JIOFIN,SBIN
+Neighbourhood selection (OR),JIOFIN,SHRIRAMFIN
+Neighbourhood selection (OR),JIOFIN,TATAMOTORS
+Neighbourhood selection (OR),JIOFIN,TATASTEEL
+Neighbourhood selection (OR),JSWSTEEL,KOTAKBANK
+Neighbourhood selection (OR),JSWSTEEL,LT
+Neighbourhood selection (OR),JSWSTEEL,TATASTEEL
+Neighbourhood selection (OR),JSWSTEEL,TITAN
+Neighbourhood selection (OR),JSWSTEEL,WIPRO
+Neighbourhood selection (OR),KOTAKBANK,NTPC
+Neighbourhood selection (OR),KOTAKBANK,SBIN
+Neighbourhood selection (OR),KOTAKBANK,TATACONSUM
+Neighbourhood selection (OR),LT,NTPC
+Neighbourhood selection (OR),LT,ONGC
+Neighbourhood selection (OR),LT,RELIANCE
+Neighbourhood selection (OR),LT,SBIN
+Neighbourhood selection (OR),LT,TATAMOTORS
+Neighbourhood selection (OR),LT,TATASTEEL
+Neighbourhood selection (OR),LT,WIPRO
+Neighbourhood selection (OR),M&M,MARUTI
+Neighbourhood selection (OR),M&M,NESTLEIND
+Neighbourhood selection (OR),M&M,TATAMOTORS
+Neighbourhood selection (OR),M&M,TRENT
+Neighbourhood selection (OR),M&M,ULTRACEMCO
+Neighbourhood selection (OR),MARUTI,RELIANCE
+Neighbourhood selection (OR),MARUTI,TATACONSUM
+Neighbourhood selection (OR),MARUTI,TATAMOTORS
+Neighbourhood selection (OR),MARUTI,TITAN
+Neighbourhood selection (OR),NESTLEIND,POWERGRID
+Neighbourhood selection (OR),NESTLEIND,RELIANCE
+Neighbourhood selection (OR),NESTLEIND,TATACONSUM
+Neighbourhood selection (OR),NESTLEIND,TITAN
+Neighbourhood selection (OR),NTPC,ONGC
+Neighbourhood selection (OR),NTPC,POWERGRID
+Neighbourhood selection (OR),NTPC,SBIN
+Neighbourhood selection (OR),NTPC,TATASTEEL
+Neighbourhood selection (OR),ONGC,RELIANCE
+Neighbourhood selection (OR),ONGC,SBILIFE
+Neighbourhood selection (OR),ONGC,SBIN
+Neighbourhood selection (OR),ONGC,TATAMOTORS
+Neighbourhood selection (OR),POWERGRID,TATASTEEL
+Neighbourhood selection (OR),POWERGRID,ULTRACEMCO
+Neighbourhood selection (OR),RELIANCE,SBILIFE
+Neighbourhood selection (OR),RELIANCE,SBIN
+Neighbourhood selection (OR),RELIANCE,TCS
+Neighbourhood selection (OR),SBIN,SHRIRAMFIN
+Neighbourhood selection (OR),SHRIRAMFIN,ULTRACEMCO
+Neighbourhood selection (OR),SUNPHARMA,TATAMOTORS
+Neighbourhood selection (OR),SUNPHARMA,ULTRACEMCO
+Neighbourhood selection (OR),TATACONSUM,TITAN
+Neighbourhood selection (OR),TATAMOTORS,TATASTEEL
+Neighbourhood selection (OR),TATAMOTORS,TECHM
+Neighbourhood selection (OR),TATAMOTORS,TITAN
+Neighbourhood selection (OR),TATAMOTORS,TRENT
+Neighbourhood selection (OR),TATAMOTORS,ULTRACEMCO
+Neighbourhood selection (OR),TATASTEEL,TRENT
+Neighbourhood selection (OR),TATASTEEL,WIPRO
+Neighbourhood selection (OR),TCS,TECHM
+Neighbourhood selection (OR),TCS,WIPRO
+Neighbourhood selection (OR),TECHM,WIPRO

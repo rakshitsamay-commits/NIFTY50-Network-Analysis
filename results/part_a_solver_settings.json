@@ -1,0 +1,20 @@
+{
+  "graphical_lasso_primary": {
+    "mode": "cd",
+    "tol": 0.0001,
+    "enet_tol": 1e-05,
+    "max_iter": 1000,
+    "eps": 0.001
+  },
+  "graphical_lasso_retry": {
+    "mode": "cd",
+    "tol": 1e-05,
+    "enet_tol": 1e-06,
+    "max_iter": 3000,
+    "eps": 0.0001
+  },
+  "convergence_policy": "ConvergenceWarning is escalated to an exception; a warned fit is retried once with stricter settings; a second warning aborts the run.",
+  "neighbourhood_selection_max_iter": 5000,
+  "neighbourhood_selection_tolerance": 0.0001,
+  "lambda_grid": "8 fixed relative multipliers from 0.95 to 0.20 times each sample's lambda_max"
+}

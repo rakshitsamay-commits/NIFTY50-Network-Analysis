@@ -1,0 +1,38 @@
+{
+  "p": 40,
+  "N": 160,
+  "true_edges": 82,
+  "lambda_glasso": 0.16945032034176094,
+  "glasso_edges": 85,
+  "lambda_logsum": 0.012916412055445787,
+  "logsum_edges": 85,
+  "glasso_signed_bias_on_true_edges": -0.10112171280788268,
+  "logsum_signed_bias_on_true_edges": 0.0031396711034508925,
+  "glasso_objective_logsum_at_solution": -728.3825841153346,
+  "logsum_objective_initial": -15.364842255059045,
+  "logsum_objective_final": -24.0114769796797,
+  "mm_objective_history": [
+    -15.364842255059045,
+    -23.11813766096462,
+    -23.793145768996965,
+    -23.92116440416217,
+    -23.9680410344428,
+    -24.000827369571297,
+    -24.0114769796797
+  ],
+  "admm_converged_final_subproblem": true,
+  "admm_all_mm_subproblems_converged": true,
+  "admm_mm_subproblem_iterations": [
+    35,
+    22,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "admm_final_iterations": 20,
+  "admm_vs_sklearn_uniform_weight_frobenius_difference": 0.0009599255611973861,
+  "admm_uniform_edge_count": 85,
+  "admm_uniform_converged": true
+}

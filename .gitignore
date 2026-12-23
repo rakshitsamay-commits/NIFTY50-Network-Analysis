@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+.idea/
+.vscode/
+.DS_Store
+data/*.csv
+results/*.npy
+results/part_b_trust_simulated_sample.csv
+results/part_a_all_repetitions.csv
